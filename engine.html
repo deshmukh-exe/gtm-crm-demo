@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Engine · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
+
+<header>
+  <span class="brand">CFOLogic GTM CRM</span>
+  
+  <nav>
+    <a href="index.html" class="">Dashboard</a>
+    <a href="calls.html" class="">Call list</a>
+    <a href="approvals.html" class="">Approvals</a>
+    <a href="pipeline.html" class="">Pipeline</a>
+    <a href="accounts.html" class="">Companies</a>
+    <a href="activity.html" class="">Activity</a>
+    <span class="navsep">|</span>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="communities.html" class="">Communities</a>
+    <a href="landing-pages.html" class="">Landing pages</a>
+    <a href="case-studies.html" class="">Case studies</a>
+    <span class="navsep">|</span><a href="engine.html" class="on">Engine</a>
+    <a href="settings.html" class="">Settings</a>
+  </nav>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
+    <span>Kalpesh <span class="pill">Admin</span></span>
+    <button class="ghost small-btn">Log out</button>
+  </form>
+</header>
+<main>
+
+
+
+<h1>Engine</h1>
+<p class="small"><a href="#">Runs, credits and opt-outs</a> · <a href="outbox.html">Outbox</a></p>
+<div class="card">
+  <h2>Run the engine</h2>
+  <p class="small muted">n8n runs these on a schedule. You can also run them here by hand. In test mode nothing leaves this system.</p>
+  <div class="row">
+    <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/run/all"><button>Run all steps</button></form>
+    
+    <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/run/find"><button class="ghost">1. Find</button></form>
+    
+    <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/run/score"><button class="ghost">2. Score</button></form>
+    
+    <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/run/brief"><button class="ghost">3. Brief</button></form>
+    
+    <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/run/draft"><button class="ghost">4. Draft</button></form>
+    
+    <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/run/send"><button class="ghost">5. Send</button></form>
+    
+    <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/run/recheck"><button class="ghost">Weekly recheck</button></form>
+    
+  </div>
+  <p class="small muted" style="margin-top:10px"><b>Find</b> companies and signals, <b>Score</b> them and set each one's awareness stage and lane, <b>Brief</b> (then Lily accepts or rejects each company), <b>Draft</b> the email and call notes (then Lily approves each email), <b>Send</b> (test: to the Outbox) and add Lily's call task. <b>Weekly recheck</b> re-scores everything so Nurture companies move up when a signal appears.</p>
+  <p class="small">Apollo credits used: <b>0 / 20</b></p>
+</div>
+<div class="card">
+  <h2>Last runs</h2>
+  <table><tr><th>Step</th><th>When</th><th>Mode</th><th>Result</th><th>Problems</th></tr>
+  <tr><td>W6 send</td><td class="small">14 Dec 2026, 11:55 UTC</td><td>test</td>
+  <td class="small">sent dry run: 5<br>call tasks: 5<br></td>
+  <td class="small"></td></tr>
+  <tr><td>W4 draft</td><td class="small">14 Dec 2026, 11:55 UTC</td><td>test</td>
+  <td class="small">drafts: 14<br></td>
+  <td class="small"></td></tr>
+  <tr><td>W3 brief</td><td class="small">14 Dec 2026, 11:55 UTC</td><td>test</td>
+  <td class="small">briefs: 8<br></td>
+  <td class="small"></td></tr>
+  <tr><td>W2 score</td><td class="small">14 Dec 2026, 11:55 UTC</td><td>test</td>
+  <td class="small">scored: 24<br>shortlisted: 5<br>below threshold: 5<br>target list to nurture: 7<br>waiting for tomorrow cap: 7<br></td>
+  <td class="small"></td></tr>
+  
+  </table>
+</div>
+
+</main>
+</body></html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pipeline · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
+
+<header>
+  <span class="brand">CFOLogic GTM CRM</span>
+  
+  <nav>
+    <a href="index.html" class="">Dashboard</a>
+    <a href="calls.html" class="">Call list</a>
+    <a href="approvals.html" class="">Approvals</a>
+    <a href="pipeline.html" class="on">Pipeline</a>
+    <a href="accounts.html" class="">Companies</a>
+    <a href="activity.html" class="">Activity</a>
+    <span class="navsep">|</span>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="communities.html" class="">Communities</a>
+    <a href="landing-pages.html" class="">Landing pages</a>
+    <a href="case-studies.html" class="">Case studies</a>
+    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
+    <a href="settings.html" class="">Settings</a>
+  </nav>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
+    <span>Kalpesh <span class="pill">Admin</span></span>
+    <button class="ghost small-btn">Log out</button>
+  </form>
+</header>
+<main>
+
+
+
+<h1>Pipeline</h1>
+<p class="small"><a href="#" class="on">By lane</a> · <a href="#">By stage</a></p>
+<div class="board">
+
+<div class="col"><h3>Call now (4)</h3>
+<div class="item"><a href="accounts-1.html"><b>Keystone Mechanical Group</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 175 · Most Aware · Replied</span></div><div class="item"><a href="accounts-2.html"><b>Harborline Builders</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 150 · Most Aware · Replied</span></div><div class="item"><a href="accounts-3.html"><b>Granite State Electric</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 120 · Product Aware · Diagnostic/Trial</span></div><div class="item"><a href="accounts-4.html"><b>Brightwater Plumbing &amp; Heating</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 120 · Most Aware · Diagnostic/Trial</span></div>
+</div>
+
+<div class="col"><h3>Outbound (6)</h3>
+<div class="item"><a href="accounts-5.html"><b>Tri-County HVAC Services</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 95 · Solution Aware · Meeting booked</span></div><div class="item"><a href="accounts-8.html"><b>Liberty Concrete Partners</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 95 · Solution Aware · Brief ready</span></div><div class="item"><a href="accounts-9.html"><b>Pioneer Climate Systems</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 95 · Solution Aware · Brief ready</span></div><div class="item"><a href="accounts-6.html"><b>Hudson Valley Site Works</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 75 · Solution Aware · Replied</span></div><div class="item"><a href="accounts-7.html"><b>Summit Roofing Co.</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 75 · Solution Aware · Contacted</span></div><div class="item"><a href="accounts-10.html"><b>Coastal Home Comfort</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 75 · Solution Aware · Brief ready</span></div>
+</div>
+
+<div class="col"><h3>Nurture (11)</h3>
+<div class="item"><a href="accounts-13.html"><b>Bayside Restoration Group</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 95 · Problem Aware · Signal found</span></div><div class="item"><a href="accounts-15.html"><b>Cedar Ridge Home Services</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 85 · Problem Aware · Signal found</span></div><div class="item"><a href="accounts-14.html"><b>Northfield Paving</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 75 · Problem Aware · Signal found</span></div><div class="item"><a href="accounts-16.html"><b>Metro Glass &amp; Glazing</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 75 · Problem Aware · Signal found</span></div><div class="item"><a href="accounts-17.html"><b>Clearview Insulation</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 60 · Problem Aware · Signal found</span></div><div class="item"><a href="accounts-18.html"><b>Blue Hill Electrical</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 60 · Problem Aware · Signal found</span></div><div class="item"><a href="accounts-19.html"><b>Old Mill Carpentry</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 50 · Unaware · Signal found</span></div><div class="item"><a href="accounts-20.html"><b>Sterling Fire Protection</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 50 · Unaware · Signal found</span></div><div class="item"><a href="accounts-21.html"><b>Lakeshore Heating &amp; Air</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 50 · Unaware · Signal found</span></div><div class="item"><a href="accounts-23.html"><b>Hilltop Masonry</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 50 · Unaware · Signal found</span></div><div class="item"><a href="accounts-22.html"><b>Greenway Landscape Builders</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 40 · Unaware · Signal found</span></div>
+</div>
+
+<div class="col"><h3>Not a fit (1)</h3>
+<div class="item"><a href="accounts-24.html"><b>Corner Shop Handyman</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 10 · Unaware · Signal found</span></div>
+</div>
+
+<div class="col"><h3>Closed (won or lost) (2)</h3>
+<div class="item"><a href="accounts-11.html"><b>Riverbend Contractors</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 95 · Solution Aware · Won</span></div><div class="item"><a href="accounts-12.html"><b>Ironwood Framing</b></a> <span class="pill warn">sample</span><br><span class="muted">priority 75 · Solution Aware · Lost</span><br><span class="pill warn">need solved</span></div>
+</div>
+
+</div>
+
+</main>
+</body></html>

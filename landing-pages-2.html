@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HVAC owners roundtable invite (sample) · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
+
+<header>
+  <span class="brand">CFOLogic GTM CRM</span>
+  
+  <nav>
+    <a href="index.html" class="">Dashboard</a>
+    <a href="calls.html" class="">Call list</a>
+    <a href="approvals.html" class="">Approvals</a>
+    <a href="pipeline.html" class="">Pipeline</a>
+    <a href="accounts.html" class="">Companies</a>
+    <a href="activity.html" class="">Activity</a>
+    <span class="navsep">|</span>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="communities.html" class="">Communities</a>
+    <a href="landing-pages.html" class="on">Landing pages</a>
+    <a href="case-studies.html" class="">Case studies</a>
+    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
+    <a href="settings.html" class="">Settings</a>
+  </nav>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
+    <span>Kalpesh <span class="pill">Admin</span></span>
+    <button class="ghost small-btn">Log out</button>
+  </form>
+</header>
+<main>
+
+
+
+<p class="small"><a href="landing-pages.html">Landing pages</a></p>
+<h1>HVAC owners roundtable invite (sample) <span class="pill warn">draft</span> <span class="pill warn">sample</span></h1>
+
+<div class="two">
+<div class="card">
+<form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/landing-pages/2">
+  <fieldset  style="border:0;padding:0;margin:0">
+  <label>Title (internal)</label><input name="title" value="HVAC owners roundtable invite (sample)" required>
+  <label>Web address: /p/...</label><input name="slug" value="hvac-owners-roundtable" required placeholder="construction-finance-capacity">
+  <div class="row"><div style="flex:1"><label>Segment</label><select name="segment_id"><option value="S2" selected>CFO Success Partners</option><option value="S1" >CEO Navigator</option></select></div>
+  <div style="flex:1"><label>Written for</label><select name="awareness_stage"><option >Unaware</option><option selected>Problem Aware</option><option >Solution Aware</option><option >Product Aware</option><option >Most Aware</option></select></div></div>
+  <label>Headline</label><input name="headline" value="A monthly roundtable for HVAC and home services owners" required>
+  <label>Body (plain text; a blank line starts a new paragraph; lines starting with "- " become bullets)</label><textarea name="body" rows="12" required>One finance topic a month, from owners who run businesses like yours: cash flow between jobs, pricing service agreements, and when to add finance help.
+
+Owners only. No sales pitches.</textarea>
+  <div class="row"><div style="flex:1"><label>Button text</label><input name="cta_label" value="Request an invite" required></div>
+  <div style="flex:1"><label>The form records it as</label><select name="cta_kind"><option value="demo_request" >Asked for a call or demo</option><option value="referral" >Referred by a client or partner</option><option value="trial" >Started a Navigator trial or Health Check</option><option value="diagnostic" >Completed a free diagnostic (FFIS / FIQ / FinQ)</option><option value="content_download" >Downloaded a guide or case study from a landing page</option><option value="replied_later" >Replied or said not now but open later</option><option value="community_event" selected>Attended a community roundtable or event</option><option value="newsletter_signup" >Subscribed to the newsletter</option></select></div></div>
+  <br><button>Save as draft</button>
+  </fieldset>
+</form>
+</div>
+<div class="card">
+  <h2>Approval</h2>
+  
+    <p class="small">Waiting for Prasad (or Kalpesh) to approve.</p>
+      <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/landing-pages/2/status"><button name="status" value="approved">Approve</button></form>
+    
+    <h3>Preview</h3><div class="preview"><h2>A monthly roundtable for HVAC and home services owners</h2><p class="small">One finance topic a month, from owners who run businesses like yours: cash flow between jobs, pricing service agreements, and when to add finance help.</p><p class="small">Owners only. No sales pitches.</p><span class="btn">Request an invite</span></div>
+  
+</div>
+</div>
+
+</main>
+</body></html>

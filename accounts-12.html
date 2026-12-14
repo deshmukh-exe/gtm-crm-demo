@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ironwood Framing · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
+
+<header>
+  <span class="brand">CFOLogic GTM CRM</span>
+  
+  <nav>
+    <a href="index.html" class="">Dashboard</a>
+    <a href="calls.html" class="">Call list</a>
+    <a href="approvals.html" class="">Approvals</a>
+    <a href="pipeline.html" class="">Pipeline</a>
+    <a href="accounts.html" class="on">Companies</a>
+    <a href="activity.html" class="">Activity</a>
+    <span class="navsep">|</span>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="communities.html" class="">Communities</a>
+    <a href="landing-pages.html" class="">Landing pages</a>
+    <a href="case-studies.html" class="">Case studies</a>
+    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
+    <a href="settings.html" class="">Settings</a>
+  </nav>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
+    <span>Kalpesh <span class="pill">Admin</span></span>
+    <button class="ghost small-btn">Log out</button>
+  </form>
+</header>
+<main>
+
+
+
+<div class="row" style="justify-content:space-between">
+  <h1>Ironwood Framing 
+  <span class="pill">Solution Aware</span> <span class="pill">Lost</span> <span class="pill">priority 75</span>
+  <span class="pill warn">made-up sample company</span></h1>
+</div>
+<p class="muted" style="margin-top:-8px">Construction - framing · Scranton, Pennsylvania · about 70 employees · <a href="https://ironwood-framing.example">ironwood-framing.example</a>
+
+<br><span class="pill warn">reason: need solved</span>
+</p>
+
+<div class="two">
+<div>
+
+
+<div class="card">
+  <h2>Log a call</h2>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/accounts/12/call">
+    <label>Person</label><select name="contact_id"><option value="12">Skyler Fairbanks (VP Finance)</option></select>
+    <label>Outcome</label><select name="outcome"><option value="no_answer">No answer</option><option value="voicemail">Left a voicemail</option><option value="gatekeeper">Spoke to someone else (gatekeeper)</option><option value="interested">Spoke: interested</option><option value="meeting_booked">Spoke: meeting booked</option><option value="not_now">Spoke: not now</option><option value="wrong_person">Wrong person</option><option value="not_interested">Spoke: not interested</option><option value="do_not_call">Asked us not to contact them</option><option value="bad_number">Wrong or dead number</option></select>
+    <label>Notes</label><textarea name="notes"></textarea>
+    <div class="row" style="margin-top:6px">
+      <div style="flex:1"><label>Next step agreed</label><select name="next_step_id"><option value="">none</option><option value="NS-FFIS">Free Finance Function Impact Score (15-minute diagnostic)</option><option value="NS-PRIORITY">Call: first-90-days priority assessment</option><option value="NS-PILOT">Call to scope a paid pilot on one initiative</option></select></div>
+      <div style="flex:1"><label>Follow up on</label><input type="date" name="follow_up_at"></div>
+    </div><br><button class="ghost">Save call</button>
+  </form>
+</div>
+
+
+<div class="card">
+  <h2>Brief</h2>
+  <p class="muted">No brief yet. It is written after the company is shortlisted.</p>
+</div>
+
+<div class="card">
+  <h2>Emails</h2>
+  
+  
+  <p class="muted">No email yet.</p>
+</div>
+</div>
+
+<div>
+<div class="card">
+  <h2>Why now</h2>
+  <p class="small" style="margin:4px 0"><span class="pill">Finance job (controller / senior accountant / FP&amp;A) open 30+ days</span><br>Senior Accountant job open 41 days (sample job board listing) <span class="muted">· found 14 days ago</span></p>
+  
+  <details><summary class="small">Add a signal you found (job post, news, PE deal, loan)</summary>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/accounts/12/signal">
+    <label>Type</label><select name="signal_id"><option value="SIG-NEWCFO">New CFO or finance head in the last 6 months</option><option value="SIG-JOBPOST">Finance job (controller / senior accountant / FP&amp;A) open 30+ days</option><option value="SIG-ERP">ERP change (NetSuite or similar named in job posts)</option><option value="SIG-PE">PE-owned or new platform company</option><option value="SIG-MULTI">Multi-entity growth or acquisition</option><option value="SIG-DEBT">Debt raise or lender covenants</option></select>
+    <label>What you saw</label><input name="evidence" required placeholder="e.g. Senior Staff Accountant job, re-posted on ZipRecruiter">
+    <label>Link (optional)</label><input name="url">
+    <label>Posted or seen on (optional; freshness counts from this date)</label><input type="date" name="seen_on"><br><br><button class="ghost">Add signal</button>
+  </form></details>
+</div>
+
+<div class="card"><h2>Scorecard</h2>
+<div class="scorecard mini">
+  <div class="sc"><div class="sc-label">Fit</div><div class="sc-num">50 <span class="muted">/ 50</span></div></div>
+  <div class="sc"><div class="sc-label">Signals</div><div class="sc-num">25 <span class="muted">/ 50</span></div></div>
+  <div class="sc"><div class="sc-label">Intent</div><div class="sc-num">0 <span class="muted">/ 100</span></div></div>
+  <div class="sc ok"><div class="sc-label">Priority</div><div class="sc-num">75</div></div>
+</div>
+<p class="small">size +15 · state +10 · industry +15 · title +10 · Finance job (controller / senior accountant / FP&amp;A) open 30+ days +25.0 · </p>
+<p class="small muted">Awareness: <b>Solution Aware</b>. </p>
+</div>
+
+<div class="card"><h2>Inbound</h2>
+<p class="muted small">No inbound actions yet.</p>
+
+</div>
+
+<div class="card"><h2>People</h2>
+<p class="small" style="margin:6px 0"><b>Skyler Fairbanks</b>, VP Finance <span class="pill">champion</span><br>
+skyler.fairbanks@ironwood-framing.example <span class="pill ok">verified</span> · +1 555-0211-2162
+
+<br><span class="muted">source: sample data</span></p>
+</div>
+
+
+
+<div class="card"><h2>Activity</h2>
+<details><summary class="small">Log something you did (meeting, email by hand, note)</summary>
+<form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/accounts/12/activity">
+  <label>What</label><select name="kind"><option value="meeting">Meeting</option><option value="email_sent">Email sent by hand</option><option value="community">Community</option><option value="note">Note</option></select>
+  <label>Person</label><select name="contact_id"><option value="">-</option><option value="12">Skyler Fairbanks</option></select>
+  <label>Outcome (for a meeting: booked, held or no-show)</label><input name="outcome" placeholder="e.g. booked">
+  <label>Notes</label><textarea name="notes"></textarea><br><button class="ghost">Log it</button>
+</form></details>
+<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>wrong person</b> · Skyler · Lily · <span class="muted">07 Dec 2026, 21:41 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>voicemail</b> · Skyler · Lily · <span class="muted">07 Dec 2026, 16:07 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>gatekeeper</b> · Skyler · Lily · <span class="muted">07 Dec 2026, 13:12 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>no answer</b> · Skyler · Lily · <span class="muted">02 Dec 2026, 17:16 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Skyler · Engine · <span class="muted">01 Dec 2026, 13:15 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Skyler · Engine · <span class="muted">30 Nov 2026, 13:50 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>voicemail</b> · Skyler · Lily · <span class="muted">26 Nov 2026, 13:32 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>no answer</b> · Skyler · Lily · <span class="muted">24 Nov 2026, 15:42 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>voicemail</b> · Skyler · Lily · <span class="muted">24 Nov 2026, 15:27 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>voicemail</b> · Skyler · Lily · <span class="muted">20 Nov 2026, 15:53 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>no answer</b> · Skyler · Lily · <span class="muted">18 Nov 2026, 19:07 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>wrong person</b> · Skyler · Lily · <span class="muted">13 Nov 2026, 17:17 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Skyler · Engine · <span class="muted">09 Nov 2026, 13:43 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Skyler · Engine · <span class="muted">09 Nov 2026, 13:13 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>voicemail</b> · Skyler · Lily · <span class="muted">06 Nov 2026, 20:14 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Skyler · Engine · <span class="muted">05 Nov 2026, 13:53 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Skyler · Engine · <span class="muted">04 Nov 2026, 13:22 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Skyler · Engine · <span class="muted">28 Oct 2026, 13:58 UTC</span><br>sample history</p>
+<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>no answer</b> · Skyler · Lily · <span class="muted">27 Oct 2026, 18:13 UTC</span><br>sample history</p>
+
+</div>
+
+<div class="card"><h2>Move stage</h2>
+<form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/accounts/12/stage">
+<select name="stage"><option >Signal found</option><option >Shortlisted</option><option >Brief ready</option><option >Approved</option><option >Contacted</option><option >Replied</option><option >Meeting booked</option><option >Diagnostic/Trial</option><option >Proposal/Pilot</option><option >Won</option><option selected>Lost</option><option >Nurture</option></select>
+<label>Note</label><input name="note">
+<label>Loss reason (if Lost)</label><select name="lost_reason"><option value="">-</option><option>need solved</option><option>price-led</option><option>no budget</option><option>timing</option><option>no response</option><option>wrong fit</option><option>other</option></select><br><br>
+<button class="ghost">Save</button></form></div>
+
+<div class="card"><h2>History</h2>
+<p class="small" style="margin:3px 0">05 Dec 2026, 15:46 UTC · Contacted → <b>Lost</b> · Lily · chose to hire in-house</p><p class="small" style="margin:3px 0">14 Dec 2026, 11:55 UTC · Signal found → <b>Contacted</b> · Lily</p><p class="small" style="margin:3px 0">24 Nov 2026, 15:24 UTC · new → <b>Signal found</b> · engine · sample data</p>
+
+</div>
+</div>
+</div>
+
+</main>
+</body></html>

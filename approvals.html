@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Approvals · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
+
+<header>
+  <span class="brand">CFOLogic GTM CRM</span>
+  
+  <nav>
+    <a href="index.html" class="">Dashboard</a>
+    <a href="calls.html" class="">Call list</a>
+    <a href="approvals.html" class="on">Approvals</a>
+    <a href="pipeline.html" class="">Pipeline</a>
+    <a href="accounts.html" class="">Companies</a>
+    <a href="activity.html" class="">Activity</a>
+    <span class="navsep">|</span>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="communities.html" class="">Communities</a>
+    <a href="landing-pages.html" class="">Landing pages</a>
+    <a href="case-studies.html" class="">Case studies</a>
+    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
+    <a href="settings.html" class="">Settings</a>
+  </nav>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
+    <span>Kalpesh <span class="pill">Admin</span></span>
+    <button class="ghost small-btn">Log out</button>
+  </form>
+</header>
+<main>
+
+
+
+<h1>Approvals</h1>
+
+
+
+<div class="card">
+<h2>1. Companies to accept (1)</h2>
+<p class="small muted">Is this company worth pursuing? Accepting lets the engine look up emails (Apollo credits) and write drafts.</p>
+
+<div style="border-top:1px solid #dfe3e8;padding:12px 0">
+  <div class="row"><b><a href="accounts-10.html">Coastal Home Comfort</a></b> <span class="pill">score 75</span>
+  <span class="pill ok">confidence 65%</span>
+  <span class="small muted">Portland, Maine · 75 employees</span></div>
+  <p class="small">Coastal Home Comfort is a Construction - HVAC and home services business in Maine with about 75 employees. Why now: Senior Accountant job open 41 days (sample job board listing). Likely pain: finance can&#39;t hire its way to capacity.</p>
+  <p class="small"><span class="pill">Finance can&#39;t hire its way to capacity</span> </p>
+  
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/accounts/10/review" class="row">
+    <input name="note" placeholder="Note (optional, e.g. reason for reject)" style="width:320px">
+    <button name="decision" value="accepted">Accept</button>
+    <button name="decision" value="rejected" class="bad">Reject</button>
+  </form>
+</div>
+
+</div>
+
+<div class="card">
+<h2>2. Emails to approve (2)</h2>
+<p class="small muted">Lily approves every email. Nothing is sent without that. You can edit the text; it is checked again when you approve. The footer (sender, postal address, opt-out line) is added at send time.</p>
+
+<div style="border-top:1px solid #dfe3e8;padding:12px 0">
+  <div class="row"><span><b>To Jamie Brook</b>, Controller at <a href="accounts-8.html">Liberty Concrete Partners</a> · <span class="small muted">jamie.brook@liberty-concrete-partners.example</span></span>
+  <span class="pill ok">check: pass</span></div>
+  
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/drafts/9/decide">
+    <label>Subject</label><input name="subject" value="The open finance role at Liberty Concrete Partners">
+    <label>Email</label><textarea name="body" rows="11">Hi Jamie,
+
+I saw Liberty Concrete Partners has been hiring for finance for a while (Senior Accountant job open 41 days (sample job board listing)).
+
+When finance can&#39;t hire its way to capacity, the close gets managed and the bigger priorities stall. CFO Success Partners is a retained execution team that works alongside the CFO and owns delivery of two or three priority initiatives, on a monthly retainer.
+
+A simple first step is the free Finance Function Impact Score (15-minute diagnostic): https://ffis.cfologic.com
+
+Would it be worth a 20-minute call to see if it fits?</textarea>
+    <p class="small muted">Written by mock (rule-based, no AI) · rule-based_v1</p>
+    <div class="row"><input name="note" placeholder="Note (optional)" style="width:320px">
+    <button name="decision" value="approved">Approve</button>
+    <button name="decision" value="rejected" class="bad">Reject</button></div>
+  </form>
+</div>
+
+<div style="border-top:1px solid #dfe3e8;padding:12px 0">
+  <div class="row"><span><b>To Quinn Ingram</b>, VP Finance at <a href="accounts-9.html">Pioneer Climate Systems</a> · <span class="small muted">quinn.ingram@pioneer-climate-systems.example</span></span>
+  <span class="pill ok">check: pass</span></div>
+  
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/drafts/11/decide">
+    <label>Subject</label><input name="subject" value="The open finance role at Pioneer Climate Systems">
+    <label>Email</label><textarea name="body" rows="11">Hi Quinn,
+
+I saw Pioneer Climate Systems has been hiring for finance for a while (Senior Accountant job open 41 days (sample job board listing)).
+
+When finance can&#39;t hire its way to capacity, the close gets managed and the bigger priorities stall. CFO Success Partners is a retained execution team that works alongside the CFO and owns delivery of two or three priority initiatives, on a monthly retainer.
+
+A simple first step is the free Finance Function Impact Score (15-minute diagnostic): https://ffis.cfologic.com
+
+Would it be worth a 20-minute call to see if it fits?</textarea>
+    <p class="small muted">Written by mock (rule-based, no AI) · rule-based_v1</p>
+    <div class="row"><input name="note" placeholder="Note (optional)" style="width:320px">
+    <button name="decision" value="approved">Approve</button>
+    <button name="decision" value="rejected" class="bad">Reject</button></div>
+  </form>
+</div>
+
+</div>
+
+<div class="card" id="content">
+<h2>3. Content waiting for Prasad (3)</h2>
+<p class="small muted">Newsletter issues, landing pages and case studies are used only after Prasad (or Kalpesh) approves them.</p>
+<table><tr><th>Type</th><th>Title</th><th>Check</th><th></th></tr>
+<tr><td>Newsletter</td><td>Finance notes for owners and CFOs: December 2026</td><td><span class="pill ok">pass</span></td><td><a class="btn" href="newsletter-2.html">Review</a></td></tr>
+<tr><td>Landing page</td><td>HVAC owners roundtable invite (sample)</td><td><span class="pill ok">pass</span></td><td><a class="btn" href="landing-pages-2.html">Review</a></td></tr>
+<tr><td>Case study</td><td>An HVAC company moves to NetSuite without losing a month</td><td><span class="pill ok">pass</span></td><td><a class="btn" href="#">Review</a></td></tr>
+
+</table>
+</div>
+
+</main>
+</body></html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Communities · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
+
+<header>
+  <span class="brand">CFOLogic GTM CRM</span>
+  
+  <nav>
+    <a href="index.html" class="">Dashboard</a>
+    <a href="calls.html" class="">Call list</a>
+    <a href="approvals.html" class="">Approvals</a>
+    <a href="pipeline.html" class="">Pipeline</a>
+    <a href="accounts.html" class="">Companies</a>
+    <a href="activity.html" class="">Activity</a>
+    <span class="navsep">|</span>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="communities.html" class="on">Communities</a>
+    <a href="landing-pages.html" class="">Landing pages</a>
+    <a href="case-studies.html" class="">Case studies</a>
+    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
+    <a href="settings.html" class="">Settings</a>
+  </nav>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
+    <span>Kalpesh <span class="pill">Admin</span></span>
+    <button class="ghost small-btn">Log out</button>
+  </form>
+</header>
+<main>
+
+
+
+<h1>Communities</h1>
+<p class="small muted">Owner-only groups by sector (construction, HVAC, home services) to build trust, plus outside groups we take part in. Attending an event counts as intent on the person's company page.</p>
+<div class="card"><table>
+<tr><th>Community</th><th>Type</th><th>Sector</th><th>Platform</th><th>Status</th><th>Members</th><th>Last event</th></tr>
+<tr><td><a href="communities-2.html">HVAC and Home Services Owners Group (sample)</a> <span class="pill warn">sample</span></td>
+<td>Ours</td><td class="small">HVAC, home services</td><td class="small">not chosen yet</td>
+<td><span class="pill warn">planned</span></td><td>2</td><td class="small"></td></tr>
+<tr><td><a href="communities-1.html">Northeast Contractors Owners Circle (sample)</a> <span class="pill warn">sample</span></td>
+<td>Ours</td><td class="small">Construction</td><td class="small">Monthly video roundtable (platform not chosen yet)</td>
+<td><span class="pill ok">active</span></td><td>7</td><td class="small">2026-12-09</td></tr>
+
+</table></div>
+
+<div class="card"><h2>Add a community</h2>
+<form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/communities" class="formgrid">
+  <div><label>Name</label><input name="name" required placeholder="Northeast Contractors Finance Circle"></div>
+  <div><label>Sector</label><input name="sector" placeholder="Construction"></div>
+  <div><label>Type</label><select name="kind"><option value="own">Ours (owners only)</option><option value="external">Outside group</option></select></div>
+  <div><label>Platform</label><input name="platform" placeholder="e.g. Circle, Slack, WhatsApp, in person"></div>
+  <div><label>Status</label><select name="status"><option>planned</option><option>active</option><option>paused</option></select></div>
+  <div class="wide"><label>What it is for</label><input name="description"></div>
+  <div><br><button>Add</button></div>
+</form></div>
+
+
+</main>
+</body></html>

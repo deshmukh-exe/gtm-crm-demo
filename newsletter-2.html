@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finance notes for owners and CFOs: December 2026 · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
+
+<header>
+  <span class="brand">CFOLogic GTM CRM</span>
+  
+  <nav>
+    <a href="index.html" class="">Dashboard</a>
+    <a href="calls.html" class="">Call list</a>
+    <a href="approvals.html" class="">Approvals</a>
+    <a href="pipeline.html" class="">Pipeline</a>
+    <a href="accounts.html" class="">Companies</a>
+    <a href="activity.html" class="">Activity</a>
+    <span class="navsep">|</span>
+    <a href="newsletter.html" class="on">Newsletter</a>
+    <a href="communities.html" class="">Communities</a>
+    <a href="landing-pages.html" class="">Landing pages</a>
+    <a href="case-studies.html" class="">Case studies</a>
+    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
+    <a href="settings.html" class="">Settings</a>
+  </nav>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
+    <span>Kalpesh <span class="pill">Admin</span></span>
+    <button class="ghost small-btn">Log out</button>
+  </form>
+</header>
+<main>
+
+
+
+<p class="small"><a href="newsletter.html">Newsletter</a></p>
+<h1>December 2026 issue <span class="pill warn">draft</span> <span class="pill warn">sample</span></h1>
+
+<div class="two">
+<div class="card">
+  
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/newsletter/2/save">
+    <label>Subject</label><input name="subject" value="Finance notes for owners and CFOs: December 2026">
+    <label>Body (the sending tool fills in the first name and unsubscribe link placeholders)</label>
+    <textarea name="body" rows="22">CFOLogic notes for owners and finance leaders: December 2026
+
+Hi {{first_name}},
+
+Three problems that hold back many finance teams, with the source for each:
+
+- Finance can&#39;t hire its way to capacity. Source: CFO Success Partners deck p3: 93% of finance leaders reported difficulty hiring qualified finance and accounting professionals in 2025
+- New finance leader with an agenda and a thin team. Source: CFO Success Partners deck p2: the CFO knows what needs to change, but the team is thin
+- Execution is judged by the PE sponsor. Source: CFO Success Partners deck p4: 74% of PE sponsors are dissatisfied with portfolio CFOs on execution, not strategy
+
+From the field: A mechanical contractor gets month-end back on schedule (sample)
+The problem: The controller role was open for four months and the month-end close kept slipping.
+What we did: A CFOLogic team took over the close checklist, job-cost reviews and the lender report, working alongside the CFO.
+What changed: The CFO had a predictable close calendar again and time back for the bank and the owners. (Sample text for the demo.)
+
+Owner roundtable: our next community call is listed on the communities page. Reply to this email if you&#39;d like an invite.
+
+If one of these sounds familiar, our free 15-minute diagnostic is a quick way to see where you stand.
+
+You get this because you subscribed. Unsubscribe any time: {{unsubscribe_link}}</textarea><br><br>
+    <button class="ghost">Save (goes back to draft)</button>
+  </form>
+  
+</div>
+<div class="card">
+  <h2>Approval and export</h2>
+  
+    <p class="small">Waiting for Prasad (or Kalpesh) to approve. The claims check runs again on approval.</p>
+    <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/newsletter/2/approve"><button>Approve this issue</button></form>
+  
+</div>
+</div>
+
+</main>
+</body></html>

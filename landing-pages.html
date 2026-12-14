@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Landing pages · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
+
+<header>
+  <span class="brand">CFOLogic GTM CRM</span>
+  
+  <nav>
+    <a href="index.html" class="">Dashboard</a>
+    <a href="calls.html" class="">Call list</a>
+    <a href="approvals.html" class="">Approvals</a>
+    <a href="pipeline.html" class="">Pipeline</a>
+    <a href="accounts.html" class="">Companies</a>
+    <a href="activity.html" class="">Activity</a>
+    <span class="navsep">|</span>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="communities.html" class="">Communities</a>
+    <a href="landing-pages.html" class="on">Landing pages</a>
+    <a href="case-studies.html" class="">Case studies</a>
+    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
+    <a href="settings.html" class="">Settings</a>
+  </nav>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
+    <span>Kalpesh <span class="pill">Admin</span></span>
+    <button class="ghost small-btn">Log out</button>
+  </form>
+</header>
+<main>
+
+
+
+<h1>Landing pages</h1>
+<p class="small muted">One page per buyer and awareness stage, each with one call to action. Every form submission becomes an inbound lead with consent recorded. Published pages are public at /p/&lt;address&gt;; everything else needs a login.</p>
+<p><a class="btn" href="landing-pages-0.html">New page</a></p>
+<div class="card"><table>
+<tr><th>Page</th><th>Address</th><th>For</th><th>Call to action</th><th>Status</th><th>Views</th><th>Leads</th></tr>
+<tr><td><a href="landing-pages-2.html">HVAC owners roundtable invite (sample)</a> <span class="pill warn">sample</span></td>
+<td class="small">/p/hvac-owners-roundtable</td>
+<td class="small">Problem Aware</td><td class="small">Request an invite</td>
+<td><span class="pill warn">draft</span></td>
+<td>0</td><td>0</td></tr>
+<tr><td><a href="landing-pages-1.html">Construction CFOs: finance capacity (sample)</a> <span class="pill warn">sample</span></td>
+<td class="small"><a href="p-construction-finance-capacity.html" target="_blank">/p/construction-finance-capacity</a></td>
+<td class="small">Solution Aware</td><td class="small">Book a 20-minute call</td>
+<td><span class="pill ok">published</span></td>
+<td>65</td><td>1</td></tr>
+
+</table></div>
+
+</main>
+</body></html>

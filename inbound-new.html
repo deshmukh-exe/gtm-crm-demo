@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Add inbound lead · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
+
+<header>
+  <span class="brand">CFOLogic GTM CRM</span>
+  
+  <nav>
+    <a href="index.html" class="">Dashboard</a>
+    <a href="calls.html" class="">Call list</a>
+    <a href="approvals.html" class="">Approvals</a>
+    <a href="pipeline.html" class="">Pipeline</a>
+    <a href="accounts.html" class="">Companies</a>
+    <a href="activity.html" class="">Activity</a>
+    <span class="navsep">|</span>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="communities.html" class="">Communities</a>
+    <a href="landing-pages.html" class="">Landing pages</a>
+    <a href="case-studies.html" class="">Case studies</a>
+    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
+    <a href="settings.html" class="">Settings</a>
+  </nav>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
+    <span>Kalpesh <span class="pill">Admin</span></span>
+    <button class="ghost small-btn">Log out</button>
+  </form>
+</header>
+<main>
+
+
+
+<h1>Add an inbound lead</h1>
+<p class="small muted">Someone raised their hand: asked for a call, was referred, started a trial, finished a diagnostic or downloaded something. Most and Product Aware leads go straight to the top of the call list. Landing-page forms add these automatically.</p>
+<div class="card">
+<form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/inbound/new" class="formgrid">
+  <div class="wide"><label>What did they do?</label><select name="kind" required><option value="demo_request">Asked for a call or demo (Most Aware, +100)</option><option value="referral">Referred by a client or partner (Most Aware, +90)</option><option value="trial">Started a Navigator trial or Health Check (Most Aware, +80)</option><option value="diagnostic">Completed a free diagnostic (FFIS / FIQ / FinQ) (Product Aware, +70)</option><option value="content_download">Downloaded a guide or case study from a landing page (Product Aware, +35)</option><option value="replied_later">Replied or said not now but open later (Solution Aware, +30)</option><option value="community_event">Attended a community roundtable or event (Problem Aware, +20)</option><option value="newsletter_signup">Subscribed to the newsletter (Problem Aware, +10)</option></select></div>
+  <div><label>Company *</label><input name="company" required></div>
+  <div><label>Website</label><input name="domain" placeholder="example.com"></div>
+  <div><label>State</label><input name="state" placeholder="New Jersey"></div>
+  <div><label>Industry</label><input name="industry" placeholder="Construction"></div>
+  <div><label>Employees</label><input name="employees" inputmode="numeric"></div>
+  <div><label>First name</label><input name="first_name"></div>
+  <div><label>Last name</label><input name="last_name"></div>
+  <div><label>Title</label><input name="title"></div>
+  <div><label>Work email</label><input name="email" type="email"></div>
+  <div><label>Phone</label><input name="phone"></div>
+  <div><label>Where it came from</label><input name="source" placeholder="e.g. referral from a client, FFIS result, website form" value="manual"></div>
+  <div class="wide"><label>Details</label><input name="detail" placeholder="e.g. FFIS score 42; asked about month-end close"></div>
+  <div><br><button>Add lead</button></div>
+</form>
+</div>
+
+</main>
+</body></html>

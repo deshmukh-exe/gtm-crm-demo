@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Case studies · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
+
+<header>
+  <span class="brand">CFOLogic GTM CRM</span>
+  
+  <nav>
+    <a href="index.html" class="">Dashboard</a>
+    <a href="calls.html" class="">Call list</a>
+    <a href="approvals.html" class="">Approvals</a>
+    <a href="pipeline.html" class="">Pipeline</a>
+    <a href="accounts.html" class="">Companies</a>
+    <a href="activity.html" class="">Activity</a>
+    <span class="navsep">|</span>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="communities.html" class="">Communities</a>
+    <a href="landing-pages.html" class="">Landing pages</a>
+    <a href="case-studies.html" class="on">Case studies</a>
+    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
+    <a href="settings.html" class="">Settings</a>
+  </nav>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
+    <span>Kalpesh <span class="pill">Admin</span></span>
+    <button class="ghost small-btn">Log out</button>
+  </form>
+</header>
+<main>
+
+
+
+<h1>Case studies</h1>
+<p class="small muted">Proof for Product Aware buyers. A case study can be used in emails, pages or the newsletter only when the client gave written permission and Prasad (or Kalpesh) approved it. No savings, ROI or accuracy numbers unless a project document backs them; the claims check blocks them.</p>
+
+<div class="card" id="cs2">
+  <div class="row"><h2 style="margin:0">An HVAC company moves to NetSuite without losing a month</h2>
+  <span class="pill warn">draft</span>
+  <span class="pill warn">permission: pending</span>
+  <span class="pill warn">sample, made up</span></div>
+  <p class="small muted">A 150-person HVAC company in New Jersey (sample, made up) · Construction</p>
+  
+  <p class="small"><b>Problem:</b> An ERP move to NetSuite landed on a two-person finance team in peak season.</p><p class="small"><b>What we did:</b> We mapped the chart of accounts, cleaned vendor and job data, and ran the old and new close side by side for one month.</p><p class="small"><b>What changed:</b> The team closed on the new system on time and kept job-cost reports running. (Sample text for the demo.)</p>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/case-studies/2/approve"><button>Approve</button></form>
+  
+  <details><summary class="small">Edit</summary><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/case-studies/2" class="formgrid">
+  <div class="wide"><label>Title</label><input name="title" value="An HVAC company moves to NetSuite without losing a month" required></div>
+  <div><label>Client (as it may be shown)</label><input name="client_label" value="A 150-person HVAC company in New Jersey (sample, made up)" required placeholder="e.g. a 180-person HVAC contractor in New Jersey"></div>
+  <div><label>Industry</label><input name="industry" value="Construction"></div>
+  <div><label>Segment</label><select name="segment_id"><option value="S2" selected>CFO Success Partners</option><option value="S1" >CEO Navigator</option></select></div>
+  <div><label>Client permission</label><select name="permission"><option selected>pending</option><option >yes</option><option >no</option></select></div>
+  <div class="wide"><label>Problem</label><textarea name="problem" required>An ERP move to NetSuite landed on a two-person finance team in peak season.</textarea></div>
+  <div class="wide"><label>What we did</label><textarea name="approach" required>We mapped the chart of accounts, cleaned vendor and job data, and ran the old and new close side by side for one month.</textarea></div>
+  <div class="wide"><label>What changed (facts the client confirmed)</label><textarea name="result" required>The team closed on the new system on time and kept job-cost reports running. (Sample text for the demo.)</textarea></div>
+  <div><button class="ghost">Save as draft</button></div>
+</form></details>
+</div>
+
+<div class="card" id="cs1">
+  <div class="row"><h2 style="margin:0">A mechanical contractor gets month-end back on schedule</h2>
+  <span class="pill ok">approved</span>
+  <span class="pill warn">permission: pending</span>
+  <span class="pill warn">sample, made up</span></div>
+  <p class="small muted">A 200-person mechanical contractor in Pennsylvania (sample, made up) · Construction</p>
+  
+  <p class="small"><b>Problem:</b> The controller role was open for four months and the month-end close kept slipping.</p><p class="small"><b>What we did:</b> A CFOLogic team took over the close checklist, job-cost reviews and the lender report, working alongside the CFO.</p><p class="small"><b>What changed:</b> The CFO had a predictable close calendar again and time back for the bank and the owners. (Sample text for the demo.)</p>
+  
+  <p class="small muted">Approved by Prasad · 14 Dec 2026, 11:55 UTC</p>
+  <details><summary class="small">Edit</summary><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/case-studies/1" class="formgrid">
+  <div class="wide"><label>Title</label><input name="title" value="A mechanical contractor gets month-end back on schedule" required></div>
+  <div><label>Client (as it may be shown)</label><input name="client_label" value="A 200-person mechanical contractor in Pennsylvania (sample, made up)" required placeholder="e.g. a 180-person HVAC contractor in New Jersey"></div>
+  <div><label>Industry</label><input name="industry" value="Construction"></div>
+  <div><label>Segment</label><select name="segment_id"><option value="S2" selected>CFO Success Partners</option><option value="S1" >CEO Navigator</option></select></div>
+  <div><label>Client permission</label><select name="permission"><option selected>pending</option><option >yes</option><option >no</option></select></div>
+  <div class="wide"><label>Problem</label><textarea name="problem" required>The controller role was open for four months and the month-end close kept slipping.</textarea></div>
+  <div class="wide"><label>What we did</label><textarea name="approach" required>A CFOLogic team took over the close checklist, job-cost reviews and the lender report, working alongside the CFO.</textarea></div>
+  <div class="wide"><label>What changed (facts the client confirmed)</label><textarea name="result" required>The CFO had a predictable close calendar again and time back for the bank and the owners. (Sample text for the demo.)</textarea></div>
+  <div><button class="ghost">Save as draft</button></div>
+</form></details>
+</div>
+
+<div class="card"><h2>New case study</h2><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/case-studies/0" class="formgrid">
+  <div class="wide"><label>Title</label><input name="title" value="" required></div>
+  <div><label>Client (as it may be shown)</label><input name="client_label" value="" required placeholder="e.g. a 180-person HVAC contractor in New Jersey"></div>
+  <div><label>Industry</label><input name="industry" value=""></div>
+  <div><label>Segment</label><select name="segment_id"><option value="S2" >CFO Success Partners</option><option value="S1" >CEO Navigator</option></select></div>
+  <div><label>Client permission</label><select name="permission"><option >pending</option><option >yes</option><option >no</option></select></div>
+  <div class="wide"><label>Problem</label><textarea name="problem" required></textarea></div>
+  <div class="wide"><label>What we did</label><textarea name="approach" required></textarea></div>
+  <div class="wide"><label>What changed (facts the client confirmed)</label><textarea name="result" required></textarea></div>
+  <div><button class="ghost">Save as draft</button></div>
+</form></div>
+
+</main>
+</body></html>

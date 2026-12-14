@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Newsletter · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
+
+<header>
+  <span class="brand">CFOLogic GTM CRM</span>
+  
+  <nav>
+    <a href="index.html" class="">Dashboard</a>
+    <a href="calls.html" class="">Call list</a>
+    <a href="approvals.html" class="">Approvals</a>
+    <a href="pipeline.html" class="">Pipeline</a>
+    <a href="accounts.html" class="">Companies</a>
+    <a href="activity.html" class="">Activity</a>
+    <span class="navsep">|</span>
+    <a href="newsletter.html" class="on">Newsletter</a>
+    <a href="communities.html" class="">Communities</a>
+    <a href="landing-pages.html" class="">Landing pages</a>
+    <a href="case-studies.html" class="">Case studies</a>
+    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
+    <a href="settings.html" class="">Settings</a>
+  </nav>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
+    <span>Kalpesh <span class="pill">Admin</span></span>
+    <button class="ghost small-btn">Log out</button>
+  </form>
+</header>
+<main>
+
+
+
+<h1>Newsletter</h1>
+<p class="small muted">A monthly issue that keeps CFOLogic in mind until a company is ready. Only people who opted in get it, and it is sent from a separate newsletter tool, never from the cold-email domains. Here we write, approve and export it.</p>
+<div class="two">
+<div class="card">
+  <h2>Issues</h2>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/newsletter/new" class="row"><input name="month" value="December 2026" style="width:180px"><button>Draft this month's issue</button></form>
+  <table><tr><th>Month</th><th>Subject</th><th>Status</th></tr>
+  <tr><td>December 2026</td><td><a href="newsletter-2.html">Finance notes for owners and CFOs: December 2026</a> <span class="pill warn">sample</span></td>
+  <td><span class="pill warn">draft</span></td></tr>
+  <tr><td>November 2026</td><td><a href="newsletter-1.html">Finance notes for owners and CFOs: November 2026</a> <span class="pill warn">sample</span></td>
+  <td><span class="pill ok">exported</span></td></tr>
+  </table>
+</div>
+<div class="card">
+  <h2>Subscribers (9 subscribed)</h2>
+  <p class="small muted">Added only through a consent box: "Yes, send me the monthly CFOLogic newsletter. I can unsubscribe at any time with the link in every issue."</p>
+  <table><tr><th>Email</th><th>Company</th><th>Source</th><th>Since</th><th></th></tr>
+  <tr><td class="small">emerson.calder@cedar-ridge-home-services.example <span class="pill warn">sample</span></td><td class="small"><a href="accounts-15.html">Cedar Ridge Home Services</a></td>
+  <td class="small">roundtable sign-up</td><td class="small">2 days ago</td>
+  <td><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/subscribers/3/unsubscribe"><button class="bad small-btn">Unsubscribe</button></form></td></tr>
+  <tr><td class="small">hayden.marlow@bayside-restoration-group.example <span class="pill warn">sample</span></td><td class="small"><a href="accounts-13.html">Bayside Restoration Group</a></td>
+  <td class="small">roundtable sign-up</td><td class="small">11 days ago</td>
+  <td><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/subscribers/1/unsubscribe"><button class="bad small-btn">Unsubscribe</button></form></td></tr>
+  <tr><td class="small">blake.quill@clearview-insulation.example <span class="pill warn">sample</span></td><td class="small"><a href="accounts-17.html">Clearview Insulation</a></td>
+  <td class="small">roundtable sign-up</td><td class="small">16 days ago</td>
+  <td><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/subscribers/5/unsubscribe"><button class="bad small-btn">Unsubscribe</button></form></td></tr>
+  <tr><td class="small">morgan.hollis@harborline-builders.example <span class="pill warn">sample</span></td><td class="small"><a href="accounts-2.html">Harborline Builders</a></td>
+  <td class="small">landing page: hvac-owners-roundtable</td><td class="small">19 days ago</td>
+  <td><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/subscribers/6/unsubscribe"><button class="bad small-btn">Unsubscribe</button></form></td></tr>
+  <tr><td class="small">jordan.oakes@granite-state-electric.example <span class="pill warn">sample</span></td><td class="small"><a href="accounts-3.html">Granite State Electric</a></td>
+  <td class="small">landing page: hvac-owners-roundtable</td><td class="small">20 days ago</td>
+  <td><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/subscribers/8/unsubscribe"><button class="bad small-btn">Unsubscribe</button></form></td></tr>
+  <tr><td class="small">elliot.norcross@sterling-fire-protection.example <span class="pill warn">sample</span></td><td class="small"><a href="accounts-20.html">Sterling Fire Protection</a></td>
+  <td class="small">roundtable sign-up</td><td class="small">23 days ago</td>
+  <td><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/subscribers/9/unsubscribe"><button class="bad small-btn">Unsubscribe</button></form></td></tr>
+  <tr><td class="small">parker.tremont@northfield-paving.example <span class="pill warn">sample</span></td><td class="small"><a href="accounts-14.html">Northfield Paving</a></td>
+  <td class="small">landing page: hvac-owners-roundtable</td><td class="small">37 days ago</td>
+  <td><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/subscribers/2/unsubscribe"><button class="bad small-btn">Unsubscribe</button></form></td></tr>
+  <tr><td class="small">finley.jessup@metro-glass--glazing.example <span class="pill warn">sample</span></td><td class="small"><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td>
+  <td class="small">landing page: hvac-owners-roundtable</td><td class="small">38 days ago</td>
+  <td><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/subscribers/4/unsubscribe"><button class="bad small-btn">Unsubscribe</button></form></td></tr>
+  <tr><td class="small">cameron.yardley@blue-hill-electrical.example <span class="pill warn">sample</span></td><td class="small"><a href="accounts-18.html">Blue Hill Electrical</a></td>
+  <td class="small">roundtable sign-up</td><td class="small">39 days ago</td>
+  <td><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/subscribers/7/unsubscribe"><button class="bad small-btn">Unsubscribe</button></form></td></tr>
+  </table>
+</div>
+</div>
+
+</main>
+</body></html>

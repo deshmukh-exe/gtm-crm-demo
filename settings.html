@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Settings · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
+
+<header>
+  <span class="brand">CFOLogic GTM CRM</span>
+  
+  <nav>
+    <a href="index.html" class="">Dashboard</a>
+    <a href="calls.html" class="">Call list</a>
+    <a href="approvals.html" class="">Approvals</a>
+    <a href="pipeline.html" class="">Pipeline</a>
+    <a href="accounts.html" class="">Companies</a>
+    <a href="activity.html" class="">Activity</a>
+    <span class="navsep">|</span>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="communities.html" class="">Communities</a>
+    <a href="landing-pages.html" class="">Landing pages</a>
+    <a href="case-studies.html" class="">Case studies</a>
+    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
+    <a href="settings.html" class="on">Settings</a>
+  </nav>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
+    <span>Kalpesh <span class="pill">Admin</span></span>
+    <button class="ghost small-btn">Log out</button>
+  </form>
+</header>
+<main>
+
+
+
+<h1>Settings</h1>
+<div class="two">
+<div class="card"><h2>Scorecard targets</h2>
+<p class="small muted">Placeholders until Prasad sets real numbers. Only "4 new clients a month" comes from the strategy docs.</p>
+<form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/settings/targets">
+<table><tr><th>Metric</th><th>Per</th><th>Target</th><th>Set by</th></tr>
+<tr><td>Emails sent<br><span class="small muted">approved emails sent (test mode: written to the outbox)</span></td><td>week</td>
+<td><input name="emails_sent" value="25" style="width:80px" ></td><td class="small">placeholder</td></tr><tr><td>Calls made<br><span class="small muted">every call Lily logs, any outcome</span></td><td>week</td>
+<td><input name="calls" value="40" style="width:80px" ></td><td class="small">placeholder</td></tr><tr><td>Conversations<br><span class="small muted">calls where Lily spoke to the person</span></td><td>week</td>
+<td><input name="conversations" value="10" style="width:80px" ></td><td class="small">placeholder</td></tr><tr><td>Meetings booked<br><span class="small muted">meetings booked from calls, inbound or by hand</span></td><td>week</td>
+<td><input name="meetings" value="3" style="width:80px" ></td><td class="small">placeholder</td></tr><tr><td>Inbound leads<br><span class="small muted">demo requests, referrals, trials, diagnostics, downloads</span></td><td>week</td>
+<td><input name="inbound_leads" value="5" style="width:80px" ></td><td class="small">placeholder</td></tr><tr><td>New newsletter subscribers<br><span class="small muted">people who opted in this month</span></td><td>month</td>
+<td><input name="new_subscribers" value="20" style="width:80px" ></td><td class="small">placeholder</td></tr><tr><td>New clients<br><span class="small muted">companies moved to Won this month (target from the strategy docs)</span></td><td>month</td>
+<td><input name="new_clients" value="4" style="width:80px" ></td><td class="small">placeholder</td></tr>
+</table><br><button>Save targets</button></form></div>
+
+
+<div class="card"><h2>Logins</h2>
+<table><tr><th>Name</th><th>Email</th><th>Role</th><th>Last login</th><th></th></tr>
+<tr><td>Kalpesh</td><td class="small">kalpesh@demo.example</td><td>Admin</td><td class="small"></td>
+<td></td></tr><tr><td>Lily</td><td class="small">lily@demo.example</td><td>Caller</td><td class="small"></td>
+<td><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/settings/users/2/active"><input type="hidden" name="active" value="0"><button class="ghost small-btn">Switch off</button></form></td></tr><tr><td>Prasad</td><td class="small">prasad@demo.example</td><td>Reviewer</td><td class="small"></td>
+<td><form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/settings/users/3/active"><input type="hidden" name="active" value="0"><button class="ghost small-btn">Switch off</button></form></td></tr>
+</table>
+<h3>Add a login or reset a password</h3>
+<form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/settings/users" class="formgrid">
+<div><label>Name</label><input name="name" required></div><div><label>Email</label><input name="email" type="email" required></div>
+<div><label>Role</label><select name="role"><option value="admin">Admin</option><option value="caller">Caller</option><option value="reviewer">Reviewer</option></select></div>
+<div><label>Password (10+ characters)</label><input name="password" type="password" minlength="10" required></div>
+<div><br><button class="ghost">Save login</button></div></form>
+<p class="small muted">Admin: everything. Caller: call list, email approvals, companies, activity, inbound leads, community members. Reviewer: read-only dashboard and pipeline, approves newsletter issues, landing pages and case studies, sets targets.</p>
+</div>
+
+</div>
+
+<div class="card"><h2>Rule book (read-only here; edit the CSV files in rulebook/)</h2>
+<div class="two"><div>
+<h3>Inbound actions (intent)</h3><table><tr><th>Action</th><th>Stage</th><th>Points</th><th>Fresh for</th></tr>
+<tr><td class="small">Asked for a call or demo</td><td class="small">Most Aware</td><td>100</td><td class="small">60 days</td></tr><tr><td class="small">Referred by a client or partner</td><td class="small">Most Aware</td><td>90</td><td class="small">90 days</td></tr><tr><td class="small">Started a Navigator trial or Health Check</td><td class="small">Most Aware</td><td>80</td><td class="small">60 days</td></tr><tr><td class="small">Completed a free diagnostic (FFIS / FIQ / FinQ)</td><td class="small">Product Aware</td><td>70</td><td class="small">90 days</td></tr><tr><td class="small">Downloaded a guide or case study from a landing page</td><td class="small">Product Aware</td><td>35</td><td class="small">60 days</td></tr><tr><td class="small">Replied or said not now but open later</td><td class="small">Solution Aware</td><td>30</td><td class="small">120 days</td></tr><tr><td class="small">Attended a community roundtable or event</td><td class="small">Problem Aware</td><td>20</td><td class="small">120 days</td></tr><tr><td class="small">Subscribed to the newsletter</td><td class="small">Problem Aware</td><td>10</td><td class="small">180 days</td></tr></table>
+</div><div>
+<h3>Signals</h3><table><tr><th>Signal</th><th>Stage</th><th>Points</th><th>Fresh for</th></tr>
+<tr><td class="small">New CFO or finance head in the last 6 months</td><td class="small">Problem Aware</td><td>30</td><td class="small">180 days</td></tr><tr><td class="small">Finance job (controller / senior accountant / FP&amp;A) open 30+ days</td><td class="small">Solution Aware</td><td>25</td><td class="small">90 days</td></tr><tr><td class="small">ERP change (NetSuite or similar named in job posts)</td><td class="small">Solution Aware</td><td>20</td><td class="small">120 days</td></tr><tr><td class="small">PE-owned or new platform company</td><td class="small">Problem Aware</td><td>25</td><td class="small">365 days</td></tr><tr><td class="small">Multi-entity growth or acquisition</td><td class="small">Problem Aware</td><td>15</td><td class="small">365 days</td></tr><tr><td class="small">Debt raise or lender covenants</td><td class="small">Problem Aware</td><td>15</td><td class="small">365 days</td></tr></table>
+<h3>Limits</h3><table><tr><td class="small">sending_enabled</td><td>no</td></tr><tr><td class="small">daily_send_cap</td><td>10</td></tr><tr><td class="small">call_delay_days_test</td><td>0</td></tr><tr><td class="small">call_delay_days_live</td><td>3</td></tr><tr><td class="small">recontact_block_days</td><td>90</td></tr><tr><td class="small">apollo_credit_budget</td><td>20</td></tr><tr><td class="small">apollo_max_enrich_per_run</td><td>5</td></tr><tr><td class="small">apollo_search_pages_per_run</td><td>1</td></tr><tr><td class="small">apollo_per_page</td><td>25</td></tr><tr><td class="small">apollo_job_postings</td><td>off</td></tr><tr><td class="small">brief_min_confidence</td><td>0.5</td></tr><tr><td class="small">call_now_due_hours</td><td>24</td></tr><tr><td class="small">nurture_fit_min</td><td>40</td></tr></table>
+</div></div></div>
+
+<div class="card"><h2>Audit log</h2>
+<table><tr><th>When</th><th>Who</th><th>Action</th><th>Detail</th></tr>
+<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">demo data loaded</td><td class="small">sample records only</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">newsletter drafted · newsletter 2</td><td class="small">December 2026</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">newsletter exported · newsletter 1</td><td class="small">9 subscribers</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Prasad</td><td class="small">newsletter approved · newsletter 1</td><td class="small"></td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">newsletter drafted · newsletter 1</td><td class="small">November 2026</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">landing page published · landing_page 1</td><td class="small"></td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Prasad</td><td class="small">landing page approved · landing_page 1</td><td class="small"></td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">landing page saved (back to draft) · landing_page 2</td><td class="small">hvac-owners-roundtable</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">landing page saved (back to draft) · landing_page 1</td><td class="small">construction-finance-capacity</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Prasad</td><td class="small">case study approved · case_study 1</td><td class="small"></td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">case study saved · case_study 2</td><td class="small">An HVAC company moves to NetSuite without losing a month</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">case study saved · case_study 1</td><td class="small">A mechanical contractor gets month-end back on schedule</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">inbound lead added · account 16</td><td class="small">community_event</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">inbound lead added · account 18</td><td class="small">community_event</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">inbound lead added · account 15</td><td class="small">community_event</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">inbound lead added · account 13</td><td class="small">community_event</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">inbound lead added · account 2</td><td class="small">community_event</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">inbound lead added · account 14</td><td class="small">community_event</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">inbound lead added · account 13</td><td class="small">community_event</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">community member added · community 2</td><td class="small"></td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">community member added · community 2</td><td class="small"></td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">community member added · community 1</td><td class="small"></td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">community member added · community 1</td><td class="small"></td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">community member added · community 1</td><td class="small"></td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">community member added · community 1</td><td class="small"></td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">community member added · community 1</td><td class="small"></td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">community member added · community 1</td><td class="small"></td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Kalpesh</td><td class="small">community member added · community 1</td><td class="small"></td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td class="small">inbound lead added · account 17</td><td class="small">newsletter_signup</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td class="small">inbound lead added · account 4</td><td class="small">trial</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>engine</td><td class="small">lane changed · account 4</td><td class="small">Nurture -&gt; Call now</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td class="small">inbound lead added · account 3</td><td class="small">diagnostic</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>engine</td><td class="small">lane changed · account 3</td><td class="small">Nurture -&gt; Call now</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td class="small">inbound lead added · account 2</td><td class="small">referral</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>engine</td><td class="small">lane changed · account 2</td><td class="small">Nurture -&gt; Call now</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td class="small">inbound lead added · account 1</td><td class="small">demo_request</td></tr><tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>engine</td><td class="small">lane changed · account 1</td><td class="small">Outbound -&gt; Call now</td></tr>
+</table></div>
+
+</main>
+</body></html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
+
+<header>
+  <span class="brand">CFOLogic GTM CRM</span>
+  
+  <nav>
+    <a href="index.html" class="on">Dashboard</a>
+    <a href="calls.html" class="">Call list</a>
+    <a href="approvals.html" class="">Approvals</a>
+    <a href="pipeline.html" class="">Pipeline</a>
+    <a href="accounts.html" class="">Companies</a>
+    <a href="activity.html" class="">Activity</a>
+    <span class="navsep">|</span>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="communities.html" class="">Communities</a>
+    <a href="landing-pages.html" class="">Landing pages</a>
+    <a href="case-studies.html" class="">Case studies</a>
+    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
+    <a href="settings.html" class="">Settings</a>
+  </nav>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
+    <span>Kalpesh <span class="pill">Admin</span></span>
+    <button class="ghost small-btn">Log out</button>
+  </form>
+</header>
+<main>
+
+
+
+<h1>Dashboard <span class="muted small">week of 14 Dec 2026</span></h1>
+
+<div class="grid" style="margin-bottom:16px">
+  <a class="stat" href="calls.html"><b>4</b><span>calls due now</span></a>
+  <a class="stat" href="approvals.html"><b>2</b><span>emails waiting for Lily's approval</span></a>
+  <a class="stat" href="approvals.html"><b>1</b><span>companies waiting to be accepted</span></a>
+  <a class="stat" href="#"><b>3</b><span>newsletter, pages or case studies waiting for Prasad</span></a>
+</div>
+
+<div class="card">
+  <h2>Scorecard</h2>
+  <p class="small muted">Counted from the activity log. Green: on pace for the period. Amber: behind. Red: well behind. Targets marked <span class="pill warn">placeholder</span> are waiting for Prasad's numbers (Settings).</p>
+  <div class="scorecard">
+  
+    <div class="sc ok">
+      <div class="sc-label">Emails sent <span class="muted">this week</span></div>
+      <div class="sc-num">4 <span class="muted">/ 25</span></div>
+      <div class="bar"><div style="width:16%"></div></div>
+      <span class="pill warn">placeholder</span>
+    </div>
+  
+    <div class="sc ok">
+      <div class="sc-label">Calls made <span class="muted">this week</span></div>
+      <div class="sc-num">8 <span class="muted">/ 40</span></div>
+      <div class="bar"><div style="width:20%"></div></div>
+      <span class="pill warn">placeholder</span>
+    </div>
+  
+    <div class="sc ok">
+      <div class="sc-label">Conversations <span class="muted">this week</span></div>
+      <div class="sc-num">3 <span class="muted">/ 10</span></div>
+      <div class="bar"><div style="width:30%"></div></div>
+      <span class="pill warn">placeholder</span>
+    </div>
+  
+    <div class="sc bad">
+      <div class="sc-label">Meetings booked <span class="muted">this week</span></div>
+      <div class="sc-num">0 <span class="muted">/ 3</span></div>
+      <div class="bar"><div style="width:0%"></div></div>
+      <span class="pill warn">placeholder</span>
+    </div>
+  
+    <div class="sc ok">
+      <div class="sc-label">Inbound leads <span class="muted">this week</span></div>
+      <div class="sc-num">1 <span class="muted">/ 5</span></div>
+      <div class="bar"><div style="width:20%"></div></div>
+      <span class="pill warn">placeholder</span>
+    </div>
+  
+    <div class="sc bad">
+      <div class="sc-label">New newsletter subscribers <span class="muted">this month</span></div>
+      <div class="sc-num">2 <span class="muted">/ 20</span></div>
+      <div class="bar"><div style="width:10%"></div></div>
+      <span class="pill warn">placeholder</span>
+    </div>
+  
+    <div class="sc bad">
+      <div class="sc-label">New clients <span class="muted">this month</span></div>
+      <div class="sc-num">1 <span class="muted">/ 4</span></div>
+      <div class="bar"><div style="width:25%"></div></div>
+      
+    </div>
+  
+  </div>
+</div>
+
+<div class="two">
+<div class="card">
+  <h2>Last 8 weeks</h2>
+  <table class="trend">
+  <tr><th>Week of</th><th>Emails</th><th>Calls</th><th>Conversations</th><th>Meetings</th><th>Inbound</th></tr>
+  <tr>
+    <td class="small">26 Oct</td>
+    <td><div class="hbar e" style="width:69.0%"></div><span class="small">22</span></td>
+    <td><div class="hbar c" style="width:88.0%"></div><span class="small">28</span></td>
+    <td>4</td><td>2</td><td>1</td></tr><tr>
+    <td class="small">02 Nov</td>
+    <td><div class="hbar e" style="width:53.0%"></div><span class="small">17</span></td>
+    <td><div class="hbar c" style="width:75.0%"></div><span class="small">24</span></td>
+    <td>4</td><td>1</td><td>1</td></tr><tr>
+    <td class="small">09 Nov</td>
+    <td><div class="hbar e" style="width:59.0%"></div><span class="small">19</span></td>
+    <td><div class="hbar c" style="width:78.0%"></div><span class="small">25</span></td>
+    <td>7</td><td>1</td><td>5</td></tr><tr>
+    <td class="small">16 Nov</td>
+    <td><div class="hbar e" style="width:53.0%"></div><span class="small">17</span></td>
+    <td><div class="hbar c" style="width:91.0%"></div><span class="small">29</span></td>
+    <td>7</td><td>0</td><td>1</td></tr><tr>
+    <td class="small">23 Nov</td>
+    <td><div class="hbar e" style="width:44.0%"></div><span class="small">14</span></td>
+    <td><div class="hbar c" style="width:69.0%"></div><span class="small">22</span></td>
+    <td>7</td><td>1</td><td>0</td></tr><tr>
+    <td class="small">30 Nov</td>
+    <td><div class="hbar e" style="width:69.0%"></div><span class="small">22</span></td>
+    <td><div class="hbar c" style="width:100.0%"></div><span class="small">32</span></td>
+    <td>6</td><td>1</td><td>1</td></tr><tr>
+    <td class="small">07 Dec</td>
+    <td><div class="hbar e" style="width:62.0%"></div><span class="small">20</span></td>
+    <td><div class="hbar c" style="width:100.0%"></div><span class="small">32</span></td>
+    <td>9</td><td>2</td><td>8</td></tr><tr>
+    <td class="small">14 Dec</td>
+    <td><div class="hbar e" style="width:12.0%"></div><span class="small">4</span></td>
+    <td><div class="hbar c" style="width:25.0%"></div><span class="small">8</span></td>
+    <td>3</td><td>0</td><td>1</td></tr>
+  </table>
+</div>
+<div class="card">
+  <h2>Where buyers are</h2>
+  <p class="small muted">Awareness stage of every open company. We focus on Solution Aware and up, and nurture the rest.</p>
+  
+  
+  <div class="funnel"><span class="fl">Most Aware</span><div class="fb som" style="width:49.0%">3</div></div>
+  
+  <div class="funnel"><span class="fl">Product Aware</span><div class="fb som" style="width:22.0%">1</div></div>
+  
+  <div class="funnel"><span class="fl">Solution Aware</span><div class="fb som" style="width:90.0%">6</div></div>
+  
+  <div class="funnel"><span class="fl">Problem Aware</span><div class="fb " style="width:90.0%">6</div></div>
+  
+  <div class="funnel"><span class="fl">Unaware</span><div class="fb " style="width:90.0%">6</div></div>
+  
+  <h3>Lanes</h3>
+  <div class="row">
+    <a class="pill lane-call" href="accounts-lane-Call-now.html">Call now 4</a>
+    <a class="pill lane-out" href="accounts-lane-Outbound.html">Outbound 6</a>
+    <a class="pill lane-nur" href="accounts-lane-Nurture.html">Nurture 11</a>
+    <a class="pill" href="accounts-lane-Not-a-fit.html">Not a fit 1</a>
+  </div>
+  <h3>Pipeline stages</h3>
+  <p class="small"><span class="pill">Signal found 12</span> <span class="pill">Brief ready 3</span> <span class="pill">Contacted 1</span> <span class="pill">Replied 3</span> <span class="pill">Meeting booked 1</span> <span class="pill">Diagnostic/Trial 2</span> <span class="pill">Won 1</span> <span class="pill">Lost 1</span> </p>
+</div>
+</div>
+
+<div class="card">
+  <h2>Status of each company</h2>
+  <p class="small muted">Call now first, then Outbound, then Nurture, highest priority first.</p>
+  <table>
+  <tr><th>Company</th><th>Lane</th><th>Awareness</th><th>Stage</th><th>Priority</th><th>Emails</th><th>Calls</th><th>Last activity</th><th>Next call</th></tr>
+  <tr>
+    <td><a href="accounts-1.html">Keystone Mechanical Group</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-call">Call now</span></td>
+    <td class="small">Most Aware</td><td class="small">Replied</td><td>175</td>
+    <td>4</td><td>8</td>
+    <td class="small">email sent: test outbox · today</td>
+    <td class="small">today</td></tr>
+  <tr>
+    <td><a href="accounts-2.html">Harborline Builders</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-call">Call now</span></td>
+    <td class="small">Most Aware</td><td class="small">Replied</td><td>150</td>
+    <td>11</td><td>12</td>
+    <td class="small">note · today</td>
+    <td class="small">today</td></tr>
+  <tr>
+    <td><a href="accounts-3.html">Granite State Electric</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-call">Call now</span></td>
+    <td class="small">Product Aware</td><td class="small">Diagnostic/Trial</td><td>120</td>
+    <td>6</td><td>18</td>
+    <td class="small">call: interested · today</td>
+    <td class="small">today</td></tr>
+  <tr>
+    <td><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-call">Call now</span></td>
+    <td class="small">Most Aware</td><td class="small">Diagnostic/Trial</td><td>120</td>
+    <td>9</td><td>9</td>
+    <td class="small">inbound: trial · 2 days ago</td>
+    <td class="small">today</td></tr>
+  <tr>
+    <td><a href="accounts-5.html">Tri-County HVAC Services</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-out">Outbound</span></td>
+    <td class="small">Solution Aware</td><td class="small">Meeting booked</td><td>95</td>
+    <td>8</td><td>15</td>
+    <td class="small">email sent: test outbox · today</td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-8.html">Liberty Concrete Partners</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-out">Outbound</span></td>
+    <td class="small">Solution Aware</td><td class="small">Brief ready</td><td>95</td>
+    <td>7</td><td>9</td>
+    <td class="small">call: wrong person · 3 days ago</td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-9.html">Pioneer Climate Systems</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-out">Outbound</span></td>
+    <td class="small">Solution Aware</td><td class="small">Brief ready</td><td>95</td>
+    <td>7</td><td>12</td>
+    <td class="small">call: voicemail · today</td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-6.html">Hudson Valley Site Works</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-out">Outbound</span></td>
+    <td class="small">Solution Aware</td><td class="small">Replied</td><td>75</td>
+    <td>4</td><td>17</td>
+    <td class="small">email sent: test outbox · today</td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-7.html">Summit Roofing Co.</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-out">Outbound</span></td>
+    <td class="small">Solution Aware</td><td class="small">Contacted</td><td>75</td>
+    <td>14</td><td>16</td>
+    <td class="small">email sent: test outbox · today</td>
+    <td class="small">in 2 days</td></tr>
+  <tr>
+    <td><a href="accounts-10.html">Coastal Home Comfort</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-out">Outbound</span></td>
+    <td class="small">Solution Aware</td><td class="small">Brief ready</td><td>75</td>
+    <td>8</td><td>10</td>
+    <td class="small">call: voicemail · today</td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-13.html">Bayside Restoration Group</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-nur">Nurture</span></td>
+    <td class="small">Problem Aware</td><td class="small">Signal found</td><td>95</td>
+    <td>8</td><td>6</td>
+    <td class="small">email sent: test outbox · 2 days ago</td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-15.html">Cedar Ridge Home Services</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-nur">Nurture</span></td>
+    <td class="small">Problem Aware</td><td class="small">Signal found</td><td>85</td>
+    <td>8</td><td>10</td>
+    <td class="small">call: voicemail · today</td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-14.html">Northfield Paving</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-nur">Nurture</span></td>
+    <td class="small">Problem Aware</td><td class="small">Signal found</td><td>75</td>
+    <td>7</td><td>12</td>
+    <td class="small">call: wrong person · 10 days ago</td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-nur">Nurture</span></td>
+    <td class="small">Problem Aware</td><td class="small">Signal found</td><td>75</td>
+    <td>11</td><td>6</td>
+    <td class="small">call: interested · today</td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-17.html">Clearview Insulation</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-nur">Nurture</span></td>
+    <td class="small">Problem Aware</td><td class="small">Signal found</td><td>60</td>
+    <td>10</td><td>19</td>
+    <td class="small">call: gatekeeper · 3 days ago</td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-18.html">Blue Hill Electrical</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-nur">Nurture</span></td>
+    <td class="small">Problem Aware</td><td class="small">Signal found</td><td>60</td>
+    <td>0</td><td>0</td>
+    <td class="small">inbound: community event · 4 days ago</td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-19.html">Old Mill Carpentry</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-nur">Nurture</span></td>
+    <td class="small">Unaware</td><td class="small">Signal found</td><td>50</td>
+    <td>0</td><td>0</td>
+    <td class="small"><span class="muted">none yet</span></td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-20.html">Sterling Fire Protection</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-nur">Nurture</span></td>
+    <td class="small">Unaware</td><td class="small">Signal found</td><td>50</td>
+    <td>0</td><td>0</td>
+    <td class="small">community: joined · 22 days ago</td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-21.html">Lakeshore Heating &amp; Air</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-nur">Nurture</span></td>
+    <td class="small">Unaware</td><td class="small">Signal found</td><td>50</td>
+    <td>0</td><td>0</td>
+    <td class="small">community: joined · 44 days ago</td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-23.html">Hilltop Masonry</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-nur">Nurture</span></td>
+    <td class="small">Unaware</td><td class="small">Signal found</td><td>50</td>
+    <td>0</td><td>0</td>
+    <td class="small"><span class="muted">none yet</span></td>
+    <td class="small"></td></tr>
+  <tr>
+    <td><a href="accounts-22.html">Greenway Landscape Builders</a> <span class="pill warn">sample</span></td>
+    <td><span class="pill lane-nur">Nurture</span></td>
+    <td class="small">Unaware</td><td class="small">Signal found</td><td>40</td>
+    <td>0</td><td>0</td>
+    <td class="small"><span class="muted">none yet</span></td>
+    <td class="small"></td></tr>
+  
+  </table>
+</div>
+
+<div class="two">
+<div class="card">
+  <h2>This week by person</h2>
+  <table><tr><th>Who</th><th>Calls</th><th>Conversations</th><th>Meetings</th><th>Inbound added</th></tr>
+  <tr><td>Lily</td><td>8</td><td>3</td><td>0</td><td>1</td></tr>
+  </table>
+</div>
+<div class="card">
+  <h2>Latest activity</h2>
+  <p class="small" style="margin:4px 0"><span class="pill">email sent</span> test outbox · <a href="accounts-1.html">Keystone Mechanical Group</a> · Engine · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">email sent</span> test outbox · <a href="accounts-5.html">Tri-County HVAC Services</a> · Engine · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">email sent</span> test outbox · <a href="accounts-11.html">Riverbend Contractors</a> · Engine · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">email sent</span> test outbox · <a href="accounts-7.html">Summit Roofing Co.</a> · Engine · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">call</span> voicemail · <a href="accounts-7.html">Summit Roofing Co.</a> · Lily · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">inbound</span> demo request · <a href="accounts-1.html">Keystone Mechanical Group</a> · Lily · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">call</span> interested · <a href="accounts-11.html">Riverbend Contractors</a> · Lily · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">call</span> no answer · <a href="accounts-7.html">Summit Roofing Co.</a> · Lily · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">call</span> voicemail · <a href="accounts-10.html">Coastal Home Comfort</a> · Lily · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">call</span> voicemail · <a href="accounts-9.html">Pioneer Climate Systems</a> · Lily · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">call</span> interested · <a href="accounts-7.html">Summit Roofing Co.</a> · Lily · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">call</span> interested · <a href="accounts-3.html">Granite State Electric</a> · Lily · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">call</span> voicemail · <a href="accounts-15.html">Cedar Ridge Home Services</a> · Lily · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">call</span> interested · <a href="accounts-16.html">Metro Glass &amp; Glazing</a> · Lily · <span class="muted">today</span></p>
+  <p class="small" style="margin:4px 0"><span class="pill">email sent</span> test outbox · <a href="accounts-6.html">Hudson Valley Site Works</a> · Engine · <span class="muted">today</span></p>
+  
+  <p class="small"><a href="activity.html">All activity</a></p>
+</div>
+</div>
+
+</main>
+</body></html>
