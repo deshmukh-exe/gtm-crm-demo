@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pipeline · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+
+
+<div class="shell">
+  <aside class="side" aria-label="Main navigation">
+    <div class="brand"><span class="mark">C</span><span>CFOLogic GTM<small>Pipeline CRM</small></span></div>
+    <div class="navgroup">Work</div>
+    <a class="nav" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span>Dashboard</span></a>
+    <a class="nav" href="calls.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span>Call list</span><span class="count" title="4 waiting">4</span></a>
+    <a class="nav" href="approvals.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span>Approvals</span><span class="count" title="6 waiting">6</span></a>
+    <a class="nav on" href="pipeline.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="11" rx="1"/><rect x="17" y="4" width="4" height="7" rx="1"/></svg><span>Pipeline</span></a>
+    <a class="nav" href="accounts.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg><span>Companies</span></a>
+    <a class="nav" href="activity.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Activity</span></a>
+    <div class="navgroup">Nurture</div>
+    <a class="nav" href="newsletter.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Newsletter</span></a>
+    <a class="nav" href="communities.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15 14a5 5 0 016 6"/></svg><span>Communities</span></a>
+    <a class="nav" href="landing-pages.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg><span>Landing pages</span></a>
+    <a class="nav" href="case-studies.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><span>Case studies</span></a>
+    <div class="navgroup">Admin</div>
+    <a class="nav" href="engine.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span>Engine</span></a>
+    <a class="nav" href="settings.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><span>Settings</span></a>
+    <div class="me">
+      <span class="avatar" aria-hidden="true">K</span>
+      <span>Kalpesh<br><span class="xs muted">Admin</span></span>
+      <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" data-no-busy><button class="ghost sm" title="Log out">Log out</button></form>
+    </div>
+  </aside>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="mainwrap">
+    <div class="topbar">
+      <button class="ghost sm" type="button" data-nav-toggle aria-label="Open menu">☰ Menu</button>
+      <span class="strong">CFOLogic GTM</span>
+      <span class="avatar" style="margin-left:auto" title="Kalpesh">K</span>
+    </div>
+    
+    <div class="banner"><b>Test mode (dry run).</b> Nothing leaves this system: emails go to the Outbox and the newsletter is export-only. Records marked <span class="badge sample">sample</span> are made up for the demo.</div>
+    
+    <main>
+    
+    
+    
+<div class="ph">
+  <div>
+    
+    <h1>Pipeline</h1>
+    <div class="sub">Every company by lane. Open a card for the full record.</div>
+  </div>
+  <div class="actions">
+  <nav class="seg" aria-label="View"><a href="pipeline-view-lanes.html" class="on">By lane</a><a href="pipeline-view-stages.html" class="">By stage</a></nav>
+</div>
+</div>
+<div class="board">
+
+<div class="col"><h3><span class="badge dot lane-call">Call now</span> <span class="tnum">4</span></h3>
+<div class="item"><a href="accounts-1.html">Keystone Mechanical Group</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Most Aware · Replied</span><span class="tnum strong" title="Priority">175</span></div>
+  </div>
+<div class="item"><a href="accounts-2.html">Harborline Builders</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Most Aware · Replied</span><span class="tnum strong" title="Priority">150</span></div>
+  </div>
+<div class="item"><a href="accounts-3.html">Granite State Electric</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Product Aware · Diagnostic/Trial</span><span class="tnum strong" title="Priority">120</span></div>
+  </div>
+<div class="item"><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Most Aware · Diagnostic/Trial</span><span class="tnum strong" title="Priority">120</span></div>
+  </div>
+
+</div>
+
+<div class="col"><h3><span class="badge dot lane-out">Outbound</span> <span class="tnum">6</span></h3>
+<div class="item"><a href="accounts-5.html">Tri-County HVAC Services</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Solution Aware · Meeting booked</span><span class="tnum strong" title="Priority">95</span></div>
+  </div>
+<div class="item"><a href="accounts-8.html">Liberty Concrete Partners</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Solution Aware · Brief ready</span><span class="tnum strong" title="Priority">95</span></div>
+  </div>
+<div class="item"><a href="accounts-9.html">Pioneer Climate Systems</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Solution Aware · Brief ready</span><span class="tnum strong" title="Priority">95</span></div>
+  </div>
+<div class="item"><a href="accounts-6.html">Hudson Valley Site Works</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Solution Aware · Replied</span><span class="tnum strong" title="Priority">75</span></div>
+  </div>
+<div class="item"><a href="accounts-7.html">Summit Roofing Co.</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Solution Aware · Contacted</span><span class="tnum strong" title="Priority">75</span></div>
+  </div>
+<div class="item"><a href="accounts-10.html">Coastal Home Comfort</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Solution Aware · Brief ready</span><span class="tnum strong" title="Priority">75</span></div>
+  </div>
+
+</div>
+
+<div class="col"><h3><span class="badge dot lane-nur">Nurture</span> <span class="tnum">11</span></h3>
+<div class="item"><a href="accounts-13.html">Bayside Restoration Group</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Problem Aware · Signal found</span><span class="tnum strong" title="Priority">95</span></div>
+  </div>
+<div class="item"><a href="accounts-15.html">Cedar Ridge Home Services</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Problem Aware · Signal found</span><span class="tnum strong" title="Priority">85</span></div>
+  </div>
+<div class="item"><a href="accounts-14.html">Northfield Paving</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Problem Aware · Signal found</span><span class="tnum strong" title="Priority">75</span></div>
+  </div>
+<div class="item"><a href="accounts-16.html">Metro Glass &amp; Glazing</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Problem Aware · Signal found</span><span class="tnum strong" title="Priority">75</span></div>
+  </div>
+<div class="item"><a href="accounts-17.html">Clearview Insulation</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Problem Aware · Signal found</span><span class="tnum strong" title="Priority">60</span></div>
+  </div>
+<div class="item"><a href="accounts-18.html">Blue Hill Electrical</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Problem Aware · Signal found</span><span class="tnum strong" title="Priority">60</span></div>
+  </div>
+<div class="item"><a href="accounts-19.html">Old Mill Carpentry</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Unaware · Signal found</span><span class="tnum strong" title="Priority">50</span></div>
+  </div>
+<div class="item"><a href="accounts-20.html">Sterling Fire Protection</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Unaware · Signal found</span><span class="tnum strong" title="Priority">50</span></div>
+  </div>
+<div class="item"><a href="accounts-21.html">Lakeshore Heating &amp; Air</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Unaware · Signal found</span><span class="tnum strong" title="Priority">50</span></div>
+  </div>
+<div class="item"><a href="accounts-23.html">Hilltop Masonry</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Unaware · Signal found</span><span class="tnum strong" title="Priority">50</span></div>
+  </div>
+<div class="item"><a href="accounts-22.html">Greenway Landscape Builders</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Unaware · Signal found</span><span class="tnum strong" title="Priority">40</span></div>
+  </div>
+
+</div>
+
+<div class="col"><h3><span class="badge dot ">Not a fit</span> <span class="tnum">1</span></h3>
+<div class="item"><a href="accounts-24.html">Corner Shop Handyman</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Unaware · Signal found</span><span class="tnum strong" title="Priority">10</span></div>
+  </div>
+
+</div>
+
+<div class="col"><h3><span class="badge dot ">Closed (won or lost)</span> <span class="tnum">2</span></h3>
+<div class="item"><a href="accounts-11.html">Riverbend Contractors</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Solution Aware · Won</span><span class="tnum strong" title="Priority">95</span></div>
+  </div>
+<div class="item"><a href="accounts-12.html">Ironwood Framing</a> <span class="badge sample" title="Made-up demo record">sample</span>
+  <div class="meta"><span>Solution Aware · Lost</span><span class="tnum strong" title="Priority">75</span></div>
+  <div style="margin-top:4px"><span class="badge warn">need solved</span></div></div>
+
+</div>
+
+</div>
+
+    </main>
+  </div>
+</div>
+<script src="app.js" defer></script>
+</body></html>

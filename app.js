@@ -17,7 +17,8 @@
       th.setAttribute('tabindex', '0');
       function go() {
         var idx = Array.prototype.indexOf.call(th.parentNode.children, th);
-        var dir = th.getAttribute('data-dir') === 'asc' ? 'desc' : 'asc';
+        var cur = th.getAttribute('data-dir'), first = th.getAttribute('data-sort') === 'num' ? 'desc' : 'asc';
+        var dir = cur ? (cur === 'asc' ? 'desc' : 'asc') : first;
         table.querySelectorAll('th[data-sort]').forEach(function (o) { o.removeAttribute('data-dir'); });
         th.setAttribute('data-dir', dir);
         var kind = th.getAttribute('data-sort');
