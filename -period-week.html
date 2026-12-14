@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
+
+
+
+<div class="shell">
+  <aside class="side" aria-label="Main navigation">
+    <div class="brand"><span class="mark">C</span><span>CFOLogic GTM<small>Pipeline CRM</small></span></div>
+    <div class="navgroup">Work</div>
+    <a class="nav on" href="index.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span>Dashboard</span></a>
+    <a class="nav" href="calls.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span>Call list</span><span class="count" title="4 waiting">4</span></a>
+    <a class="nav" href="approvals.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span>Approvals</span><span class="count" title="6 waiting">6</span></a>
+    <a class="nav" href="pipeline.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="11" rx="1"/><rect x="17" y="4" width="4" height="7" rx="1"/></svg><span>Pipeline</span></a>
+    <a class="nav" href="accounts.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg><span>Companies</span></a>
+    <a class="nav" href="activity.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Activity</span></a>
+    <div class="navgroup">Nurture</div>
+    <a class="nav" href="newsletter.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Newsletter</span></a>
+    <a class="nav" href="communities.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15 14a5 5 0 016 6"/></svg><span>Communities</span></a>
+    <a class="nav" href="landing-pages.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg><span>Landing pages</span></a>
+    <a class="nav" href="case-studies.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><span>Case studies</span></a>
+    <div class="navgroup">Admin</div>
+    <a class="nav" href="engine.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span>Engine</span></a>
+    <a class="nav" href="settings.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><span>Settings</span></a>
+    <div class="me">
+      <span class="avatar" aria-hidden="true">K</span>
+      <span>Kalpesh<br><span class="xs muted">Admin</span></span>
+      <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" data-no-busy><button class="ghost sm" title="Log out">Log out</button></form>
+    </div>
+  </aside>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="mainwrap">
+    <div class="topbar">
+      <button class="ghost sm" type="button" data-nav-toggle aria-label="Open menu">☰ Menu</button>
+      <span class="strong">CFOLogic GTM</span>
+      <span class="avatar" style="margin-left:auto" title="Kalpesh">K</span>
+    </div>
+    
+    <div class="banner"><b>Test mode (dry run).</b> Nothing leaves this system: emails go to the Outbox and the newsletter is export-only. Records marked <span class="badge sample">sample</span> are made up for the demo.</div>
+    
+    <main>
+    
+    
+    
+<div class="ph">
+  <div>
+    
+    <h1>Dashboard</h1>
+    <div class="sub">This week: Dec 14, 2026 – Dec 14, 2026. Every number is counted from the activity log.</div>
+  </div>
+  <div class="actions">
+  <nav class="seg" aria-label="Period"><a href="-period-week.html" class="on">This week</a><a href="-period-last_week.html" class="">Last week</a><a href="-period-month.html" class="">This month</a><a href="-period-last_month.html" class="">Last month</a></nav>
+</div>
+</div>
+
+
+<div class="kpis">
+  <a class="kpi secondary" href="calls.html"><div class="k-label">Calls due now <span class="tip" tabindex="0" data-tip="Open call tasks whose due time has passed." aria-label="Open call tasks whose due time has passed.">?</span></div><div class="k-value">4</div><div class="k-foot"><span>Lily's call list</span><span class="badge neg">Action</span></div></a>
+  <a class="kpi secondary" href="approvals.html"><div class="k-label">Emails to approve <span class="tip" tabindex="0" data-tip="Email drafts waiting for Lily. Nothing is sent before approval." aria-label="Email drafts waiting for Lily. Nothing is sent before approval.">?</span></div><div class="k-value">2</div><div class="k-foot"><span>Lily approves</span><span class="badge warn">Waiting</span></div></a>
+  <a class="kpi secondary" href="approvals.html"><div class="k-label">Companies to accept <span class="tip" tabindex="0" data-tip="New shortlisted companies waiting for a yes or no before outreach." aria-label="New shortlisted companies waiting for a yes or no before outreach.">?</span></div><div class="k-value">1</div><div class="k-foot"><span>Review queue</span><span class="badge warn">Waiting</span></div></a>
+  <a class="kpi secondary" href="#"><div class="k-label">Content to review <span class="tip" tabindex="0" data-tip="Newsletter issues, landing pages and case studies in draft, waiting for Prasad." aria-label="Newsletter issues, landing pages and case studies in draft, waiting for Prasad.">?</span></div><div class="k-value">3</div><div class="k-foot"><span>Prasad reviews</span><span class="badge warn">Waiting</span></div></a>
+</div>
+
+
+<div class="card">
+  <div class="card-h"><h2>Scorecard</h2><span class="hint">Actual / target for this week. Change is against the same number of days in the period before.</span></div>
+  <div class="kpis" style="margin-bottom:0">
+    <div class="kpi">
+  <div class="k-label">Calls made <span class="tip" tabindex="0" data-tip="every call Lily logs, any outcome. Target 40 (placeholder until Prasad sets it)." aria-label="every call Lily logs, any outcome. Target 40 (placeholder until Prasad sets it).">?</span></div>
+  <div class="k-value">8 <small>/ 40</small></div>
+  <div class="meter ok" title="20% of target"><i style="width:20%"></i></div>
+  <div class="k-foot"><span>20% of target · placeholder</span><span class="delta down" title="vs same days last period: 9">▼ 11%</span></div>
+</div><div class="kpi">
+  <div class="k-label">Conversations <span class="tip" tabindex="0" data-tip="calls where Lily spoke to the person. Target 10 (placeholder until Prasad sets it)." aria-label="calls where Lily spoke to the person. Target 10 (placeholder until Prasad sets it).">?</span></div>
+  <div class="k-value">3 <small>/ 10</small></div>
+  <div class="meter ok" title="30% of target"><i style="width:30%"></i></div>
+  <div class="k-foot"><span>30% of target · placeholder</span><span class="delta up" title="vs same days last period: 1">▲ 200%</span></div>
+</div><div class="kpi">
+  <div class="k-label">Meetings booked <span class="tip" tabindex="0" data-tip="meetings booked from calls, inbound or by hand. Target 3 (placeholder until Prasad sets it)." aria-label="meetings booked from calls, inbound or by hand. Target 3 (placeholder until Prasad sets it).">?</span></div>
+  <div class="k-value">0 <small>/ 3</small></div>
+  <div class="meter bad" title="0% of target"><i style="width:0%"></i></div>
+  <div class="k-foot"><span>0% of target · placeholder</span><span class="delta flat" title="Nothing in either period">–</span></div>
+</div><div class="kpi">
+  <div class="k-label">Inbound leads <span class="tip" tabindex="0" data-tip="demo requests, referrals, trials, diagnostics, downloads. Target 5 (placeholder until Prasad sets it)." aria-label="demo requests, referrals, trials, diagnostics, downloads. Target 5 (placeholder until Prasad sets it).">?</span></div>
+  <div class="k-value">1 <small>/ 5</small></div>
+  <div class="meter ok" title="20% of target"><i style="width:20%"></i></div>
+  <div class="k-foot"><span>20% of target · placeholder</span><span class="delta flat" title="No data for the previous period">new</span></div>
+</div>
+  </div>
+  <div class="kpis three" style="margin:12px 0 0">
+    <div class="kpi secondary">
+  <div class="k-label">Emails sent <span class="tip" tabindex="0" data-tip="approved emails sent (test mode: written to the outbox). Target 25 (placeholder until Prasad sets it)." aria-label="approved emails sent (test mode: written to the outbox). Target 25 (placeholder until Prasad sets it).">?</span></div>
+  <div class="k-value">4 <small>/ 25</small></div>
+  <div class="meter ok" title="16% of target"><i style="width:16%"></i></div>
+  <div class="k-foot"><span>16% of target · placeholder</span><span class="delta up" title="vs same days last period: 3">▲ 33%</span></div>
+</div><div class="kpi secondary">
+  <div class="k-label">New newsletter subscribers <span class="tip" tabindex="0" data-tip="people who opted in this month. Target 5 (placeholder until Prasad sets it)." aria-label="people who opted in this month. Target 5 (placeholder until Prasad sets it).">?</span></div>
+  <div class="k-value">0 <small>/ 5</small></div>
+  <div class="meter bad" title="0% of target"><i style="width:0%"></i></div>
+  <div class="k-foot"><span>0% of target · placeholder</span><span class="delta flat" title="Nothing in either period">–</span></div>
+</div><div class="kpi secondary">
+  <div class="k-label">New clients <span class="tip" tabindex="0" data-tip="companies moved to Won this month (target from the strategy docs). Target 1." aria-label="companies moved to Won this month (target from the strategy docs). Target 1.">?</span></div>
+  <div class="k-value">0 <small>/ 1</small></div>
+  <div class="meter bad" title="0% of target"><i style="width:0%"></i></div>
+  <div class="k-foot"><span>0% of target</span><span class="delta flat" title="Nothing in either period">–</span></div>
+</div>
+  </div>
+  
+  <p class="xs muted" style="margin:12px 0 0">6 of 7 targets are placeholders until Prasad sets them in Settings. New clients (4 a month) comes from the strategy docs. Bar colour: green on pace, amber behind, red well behind.</p>
+</div>
+
+<div class="two">
+  <div class="card">
+    <div class="card-h"><h2>Funnel</h2><span class="hint">All time, open companies</span></div>
+    <div class="funnel-steps five">
+      
+      
+      <div title="Companies in Call now, Outbound or Nurture"><div class="fs-l">In play</div><div class="fs-v">21</div>
+        <div class="fs-c">&nbsp;</div></div>
+      
+      <div title="Emailed or called at least once"><div class="fs-l">Contacted</div><div class="fs-v">17</div>
+        <div class="fs-c">81% of previous</div></div>
+      
+      <div title="Spoke with interest, or came in inbound"><div class="fs-l">Engaged</div><div class="fs-v">17</div>
+        <div class="fs-c">100% of previous</div></div>
+      
+      <div title="Companies with a meeting logged"><div class="fs-l">Meetings</div><div class="fs-v">7</div>
+        <div class="fs-c">41% of previous</div></div>
+      
+      <div title="Companies moved to Won"><div class="fs-l">Won</div><div class="fs-v">1</div>
+        <div class="fs-c">14% of previous</div></div>
+      
+    </div>
+    <div class="row" style="margin-top:14px;gap:24px">
+      <div><div class="xs muted">Connect rate <span class="tip" tabindex="0" data-tip="Conversations ÷ calls in the selected period." aria-label="Conversations ÷ calls in the selected period.">?</span></div><div class="strong tnum">38%</div></div>
+      <div><div class="xs muted">Meeting rate <span class="tip" tabindex="0" data-tip="Meetings booked ÷ conversations in the selected period." aria-label="Meetings booked ÷ conversations in the selected period.">?</span></div><div class="strong tnum">0%</div></div>
+    </div>
+    <h3>Lanes</h3>
+    <div class="lanes four">
+      
+      <a class="lane" href="accounts-lane-Call20now.html"><span class="badge dot lane-call">Call now</span><div class="l-v">4</div><div class="l-d">Ready to talk</div></a>
+      
+      <a class="lane" href="accounts-lane-Outbound.html"><span class="badge dot lane-out">Outbound</span><div class="l-v">6</div><div class="l-d">Email and call</div></a>
+      
+      <a class="lane" href="accounts-lane-Nurture.html"><span class="badge dot lane-nur">Nurture</span><div class="l-v">11</div><div class="l-d">Newsletter, community</div></a>
+      
+      <a class="lane" href="accounts-lane-Not20a20fit.html"><span class="badge dot ">Not a fit</span><div class="l-v">1</div><div class="l-d">Parked</div></a>
+      
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-h"><h2>Where buyers are</h2><span class="hint">Awareness stage, open companies</span></div>
+    
+    <div class="hbars">
+      
+      <div class="hbar-row" title="3 of 22 companies (14%)">
+        <span class="lbl">Most Aware</span><div class="hbar-track"><i class="focus" style="width:50.0%"></i></div><span class="val">3</span>
+      </div>
+      <div class="hbar-row" title="1 of 22 companies (5%)">
+        <span class="lbl">Product Aware</span><div class="hbar-track"><i class="focus" style="width:17.0%"></i></div><span class="val">1</span>
+      </div>
+      <div class="hbar-row" title="6 of 22 companies (27%)">
+        <span class="lbl">Solution Aware</span><div class="hbar-track"><i class="focus" style="width:100.0%"></i></div><span class="val">6</span>
+      </div>
+      <div class="hbar-row" title="6 of 22 companies (27%)">
+        <span class="lbl">Problem Aware</span><div class="hbar-track"><i class="" style="width:100.0%"></i></div><span class="val">6</span>
+      </div>
+      <div class="hbar-row" title="6 of 22 companies (27%)">
+        <span class="lbl">Unaware</span><div class="hbar-track"><i class="" style="width:100.0%"></i></div><span class="val">6</span>
+      </div>
+    </div>
+    <div class="legend" style="margin-top:12px"><span><i style="background:var(--brand)"></i>Focus: Solution Aware and up</span><span><i style="background:#cbd5e1"></i>Nurture</span></div>
+  </div>
+</div>
+
+<div class="two">
+  <div class="card">
+    <div class="card-h"><h2>Emails and calls, last 8 weeks</h2>
+      <div class="legend"><span><i style="background:#8b5cf6"></i>Emails sent</span><span><i style="background:var(--brand)"></i>Calls made</span></div></div>
+    
+    
+    
+    <svg class="chart" viewBox="0 0 640 220" role="img" aria-label="Weekly emails sent and calls made over the last 8 weeks">
+      <g class="grid"><line x1="34" x2="640" y1="10.0" y2="10.0"/><text x="28" y="14.0" text-anchor="end">40</text><line x1="34" x2="640" y1="56.0" y2="56.0"/><text x="28" y="60.0" text-anchor="end">30</text><line x1="34" x2="640" y1="102.0" y2="102.0"/><text x="28" y="106.0" text-anchor="end">20</text><line x1="34" x2="640" y1="148.0" y2="148.0"/><text x="28" y="152.0" text-anchor="end">10</text><line x1="34" x2="640" y1="194.0" y2="194.0"/><text x="28" y="198.0" text-anchor="end">0</text></g>
+      
+        
+        <rect x="47.635" y="92.8" width="22.724999999999998" height="101.2" rx="2" fill="#8b5cf6"><title>Week of 26 Oct: 22 emails</title></rect>
+        <rect x="72.36" y="65.19999999999999" width="22.724999999999998" height="128.8" rx="2" fill="#2f5bd3"><title>Week of 26 Oct: 28 calls</title></rect>
+        <text x="71.36" y="212" text-anchor="middle">26 Oct</text>
+      
+        
+        <rect x="123.385" y="115.8" width="22.724999999999998" height="78.2" rx="2" fill="#8b5cf6"><title>Week of 02 Nov: 17 emails</title></rect>
+        <rect x="148.11" y="83.6" width="22.724999999999998" height="110.4" rx="2" fill="#2f5bd3"><title>Week of 02 Nov: 24 calls</title></rect>
+        <text x="147.11" y="212" text-anchor="middle">02 Nov</text>
+      
+        
+        <rect x="199.135" y="106.6" width="22.724999999999998" height="87.4" rx="2" fill="#8b5cf6"><title>Week of 09 Nov: 19 emails</title></rect>
+        <rect x="223.85999999999999" y="79.0" width="22.724999999999998" height="115.0" rx="2" fill="#2f5bd3"><title>Week of 09 Nov: 25 calls</title></rect>
+        <text x="222.85999999999999" y="212" text-anchor="middle">09 Nov</text>
+      
+        
+        <rect x="274.885" y="115.8" width="22.724999999999998" height="78.2" rx="2" fill="#8b5cf6"><title>Week of 16 Nov: 17 emails</title></rect>
+        <rect x="299.61" y="60.599999999999994" width="22.724999999999998" height="133.4" rx="2" fill="#2f5bd3"><title>Week of 16 Nov: 29 calls</title></rect>
+        <text x="298.61" y="212" text-anchor="middle">16 Nov</text>
+      
+        
+        <rect x="350.635" y="129.6" width="22.724999999999998" height="64.4" rx="2" fill="#8b5cf6"><title>Week of 23 Nov: 14 emails</title></rect>
+        <rect x="375.36" y="92.8" width="22.724999999999998" height="101.2" rx="2" fill="#2f5bd3"><title>Week of 23 Nov: 22 calls</title></rect>
+        <text x="374.36" y="212" text-anchor="middle">23 Nov</text>
+      
+        
+        <rect x="426.385" y="92.8" width="22.724999999999998" height="101.2" rx="2" fill="#8b5cf6"><title>Week of 30 Nov: 22 emails</title></rect>
+        <rect x="451.11" y="46.80000000000001" width="22.724999999999998" height="147.2" rx="2" fill="#2f5bd3"><title>Week of 30 Nov: 32 calls</title></rect>
+        <text x="450.11" y="212" text-anchor="middle">30 Nov</text>
+      
+        
+        <rect x="502.135" y="102.0" width="22.724999999999998" height="92.0" rx="2" fill="#8b5cf6"><title>Week of 07 Dec: 20 emails</title></rect>
+        <rect x="526.86" y="46.80000000000001" width="22.724999999999998" height="147.2" rx="2" fill="#2f5bd3"><title>Week of 07 Dec: 32 calls</title></rect>
+        <text x="525.86" y="212" text-anchor="middle">07 Dec</text>
+      
+        
+        <rect x="577.885" y="175.6" width="22.724999999999998" height="18.4" rx="2" fill="#8b5cf6"><title>Week of 14 Dec: 4 emails</title></rect>
+        <rect x="602.61" y="157.2" width="22.724999999999998" height="36.8" rx="2" fill="#2f5bd3"><title>Week of 14 Dec: 8 calls</title></rect>
+        <text x="601.61" y="212" text-anchor="middle">14 Dec</text>
+      
+    </svg>
+    <details style="margin-top:8px"><summary>Show as a table</summary>
+      <div class="tablewrap"><table class="compact plain"><thead><tr><th>Week of</th><th class="n">Emails</th><th class="n">Calls</th><th class="n">Conversations</th><th class="n">Meetings</th><th class="n">Inbound</th></tr></thead><tbody>
+      <tr><td>26 Oct</td><td class="n">22</td><td class="n">28</td><td class="n">4</td><td class="n">2</td><td class="n">1</td></tr><tr><td>02 Nov</td><td class="n">17</td><td class="n">24</td><td class="n">4</td><td class="n">1</td><td class="n">1</td></tr><tr><td>09 Nov</td><td class="n">19</td><td class="n">25</td><td class="n">7</td><td class="n">1</td><td class="n">5</td></tr><tr><td>16 Nov</td><td class="n">17</td><td class="n">29</td><td class="n">7</td><td class="n">0</td><td class="n">1</td></tr><tr><td>23 Nov</td><td class="n">14</td><td class="n">22</td><td class="n">7</td><td class="n">1</td><td class="n">0</td></tr><tr><td>30 Nov</td><td class="n">22</td><td class="n">32</td><td class="n">6</td><td class="n">1</td><td class="n">1</td></tr><tr><td>07 Dec</td><td class="n">20</td><td class="n">32</td><td class="n">9</td><td class="n">2</td><td class="n">8</td></tr><tr><td>14 Dec</td><td class="n">4</td><td class="n">8</td><td class="n">3</td><td class="n">0</td><td class="n">1</td></tr>
+      </tbody></table></div></details>
+  </div>
+
+  <div class="card">
+    <div class="card-h"><h2>Team</h2><span class="hint">This week</span></div>
+    
+    <div class="tablewrap"><table class="compact plain"><thead><tr><th>Person</th><th class="n">Calls</th><th class="n">Conversations</th><th class="n">Meetings</th><th class="n">Inbound</th></tr></thead><tbody>
+    <tr><td><span class="row" style="flex-wrap:nowrap"><span class="avatar">L</span>Lily</span></td><td class="n">8</td><td class="n">3</td><td class="n">0</td><td class="n">1</td></tr>
+    </tbody></table></div>
+    
+    <h3>Latest activity</h3>
+    <ul class="feed">
+      <li><span class="ico email_sent">E</span>
+        <span class="what">Email sent: test outbox · <a href="accounts-1.html">Keystone Mechanical Group</a><span class="sub xs muted">Engine</span></span>
+        <span class="when" title="Dec 14, 2026 · 12:12 UTC">today</span></li><li><span class="ico email_sent">E</span>
+        <span class="what">Email sent: test outbox · <a href="accounts-5.html">Tri-County HVAC Services</a><span class="sub xs muted">Engine</span></span>
+        <span class="when" title="Dec 14, 2026 · 12:12 UTC">today</span></li><li><span class="ico email_sent">E</span>
+        <span class="what">Email sent: test outbox · <a href="accounts-7.html">Summit Roofing Co.</a><span class="sub xs muted">Engine</span></span>
+        <span class="when" title="Dec 14, 2026 · 12:12 UTC">today</span></li><li><span class="ico email_sent">E</span>
+        <span class="what">Email sent: test outbox · <a href="accounts-11.html">Riverbend Contractors</a><span class="sub xs muted">Engine</span></span>
+        <span class="when" title="Dec 14, 2026 · 12:12 UTC">today</span></li><li><span class="ico call">C</span>
+        <span class="what">Call: voicemail · <a href="accounts-7.html">Summit Roofing Co.</a><span class="sub xs muted">Lily</span></span>
+        <span class="when" title="Dec 14, 2026 · 12:12 UTC">today</span></li><li><span class="ico inbound">IN</span>
+        <span class="what">Inbound: demo request · <a href="accounts-1.html">Keystone Mechanical Group</a><span class="sub xs muted">Lily</span></span>
+        <span class="when" title="Dec 14, 2026 · 12:12 UTC">today</span></li><li><span class="ico call">C</span>
+        <span class="what">Call: interested · <a href="accounts-11.html">Riverbend Contractors</a><span class="sub xs muted">Lily</span></span>
+        <span class="when" title="Dec 14, 2026 · 12:12 UTC">today</span></li>
+    </ul><p class="small" style="margin-top:8px"><a href="activity.html">All activity →</a></p>
+    
+  </div>
+</div>
+
+<div class="card flush">
+  <div class="card-h" style="padding-bottom:12px"><h2>Status of each company</h2>
+    <div class="toolbar" style="margin:0"><input type="search" class="search" placeholder="Search companies" data-filter="status-table" aria-label="Search companies"><span class="count" data-count-for="status-table">21 rows</span></div></div>
+  <div class="tablewrap"><table id="status-table" data-table>
+  <thead><tr><th data-sort="text">Company</th><th data-sort="text">Lane</th><th data-sort="text">Awareness</th><th data-sort="text">Stage</th><th class="n" data-sort="num">Priority</th><th class="n" data-sort="num">Emails</th><th class="n" data-sort="num">Calls</th><th data-sort="num">Last activity</th><th data-sort="num">Next call</th></tr></thead>
+  <tbody>
+  <tr>
+    <td><a href="accounts-1.html" class="strong">Keystone Mechanical Group</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-call">Call now</span></td>
+    <td class="small">Most Aware</td><td class="small">Replied</td>
+    <td class="n strong" data-v="175">175</td>
+    <td class="n">4</td><td class="n">8</td>
+    <td class="small" data-v="2026-12-14T12:12:53+00:00">email sent: test outbox<span class="sub">today</span></td>
+    <td class="small" data-v="2026-12-14T12:12:53+00:00">today</td></tr>
+  <tr>
+    <td><a href="accounts-2.html" class="strong">Harborline Builders</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-call">Call now</span></td>
+    <td class="small">Most Aware</td><td class="small">Replied</td>
+    <td class="n strong" data-v="150">150</td>
+    <td class="n">11</td><td class="n">12</td>
+    <td class="small" data-v="2026-12-13T15:02:00+00:00">note<span class="sub">today</span></td>
+    <td class="small" data-v="2026-12-14T12:12:53+00:00">today</td></tr>
+  <tr>
+    <td><a href="accounts-3.html" class="strong">Granite State Electric</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-call">Call now</span></td>
+    <td class="small">Product Aware</td><td class="small">Diagnostic/Trial</td>
+    <td class="n strong" data-v="120">120</td>
+    <td class="n">6</td><td class="n">18</td>
+    <td class="small" data-v="2026-12-14T12:12:53+00:00">call: interested<span class="sub">today</span></td>
+    <td class="small" data-v="2026-12-14T12:12:53+00:00">today</td></tr>
+  <tr>
+    <td><a href="accounts-4.html" class="strong">Brightwater Plumbing &amp; Heating</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-call">Call now</span></td>
+    <td class="small">Most Aware</td><td class="small">Diagnostic/Trial</td>
+    <td class="n strong" data-v="120">120</td>
+    <td class="n">9</td><td class="n">9</td>
+    <td class="small" data-v="2026-12-11T14:12:00+00:00">inbound: trial<span class="sub">2 days ago</span></td>
+    <td class="small" data-v="2026-12-14T12:12:53+00:00">today</td></tr>
+  <tr>
+    <td><a href="accounts-5.html" class="strong">Tri-County HVAC Services</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-out">Outbound</span></td>
+    <td class="small">Solution Aware</td><td class="small">Meeting booked</td>
+    <td class="n strong" data-v="95">95</td>
+    <td class="n">8</td><td class="n">15</td>
+    <td class="small" data-v="2026-12-14T12:12:53+00:00">email sent: test outbox<span class="sub">today</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-8.html" class="strong">Liberty Concrete Partners</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-out">Outbound</span></td>
+    <td class="small">Solution Aware</td><td class="small">Brief ready</td>
+    <td class="n strong" data-v="95">95</td>
+    <td class="n">7</td><td class="n">9</td>
+    <td class="small" data-v="2026-12-10T19:28:00+00:00">call: wrong person<span class="sub">3 days ago</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-9.html" class="strong">Pioneer Climate Systems</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-out">Outbound</span></td>
+    <td class="small">Solution Aware</td><td class="small">Brief ready</td>
+    <td class="n strong" data-v="95">95</td>
+    <td class="n">7</td><td class="n">12</td>
+    <td class="small" data-v="2026-12-14T12:12:53+00:00">call: voicemail<span class="sub">today</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-6.html" class="strong">Hudson Valley Site Works</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-out">Outbound</span></td>
+    <td class="small">Solution Aware</td><td class="small">Replied</td>
+    <td class="n strong" data-v="75">75</td>
+    <td class="n">4</td><td class="n">17</td>
+    <td class="small" data-v="2026-12-13T15:18:00+00:00">email sent: test outbox<span class="sub">today</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-7.html" class="strong">Summit Roofing Co.</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-out">Outbound</span></td>
+    <td class="small">Solution Aware</td><td class="small">Contacted</td>
+    <td class="n strong" data-v="75">75</td>
+    <td class="n">14</td><td class="n">16</td>
+    <td class="small" data-v="2026-12-14T12:12:53+00:00">email sent: test outbox<span class="sub">today</span></td>
+    <td class="small" data-v="2026-12-16T12:12:53+00:00">in 2 days</td></tr>
+  <tr>
+    <td><a href="accounts-10.html" class="strong">Coastal Home Comfort</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-out">Outbound</span></td>
+    <td class="small">Solution Aware</td><td class="small">Brief ready</td>
+    <td class="n strong" data-v="75">75</td>
+    <td class="n">8</td><td class="n">10</td>
+    <td class="small" data-v="2026-12-14T12:12:53+00:00">call: voicemail<span class="sub">today</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-13.html" class="strong">Bayside Restoration Group</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-nur">Nurture</span></td>
+    <td class="small">Problem Aware</td><td class="small">Signal found</td>
+    <td class="n strong" data-v="95">95</td>
+    <td class="n">8</td><td class="n">6</td>
+    <td class="small" data-v="2026-12-11T13:40:00+00:00">email sent: test outbox<span class="sub">2 days ago</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-15.html" class="strong">Cedar Ridge Home Services</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-nur">Nurture</span></td>
+    <td class="small">Problem Aware</td><td class="small">Signal found</td>
+    <td class="n strong" data-v="85">85</td>
+    <td class="n">8</td><td class="n">10</td>
+    <td class="small" data-v="2026-12-14T12:12:53+00:00">call: voicemail<span class="sub">today</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-14.html" class="strong">Northfield Paving</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-nur">Nurture</span></td>
+    <td class="small">Problem Aware</td><td class="small">Signal found</td>
+    <td class="n strong" data-v="75">75</td>
+    <td class="n">7</td><td class="n">12</td>
+    <td class="small" data-v="2026-12-03T16:42:00+00:00">call: wrong person<span class="sub">10 days ago</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-16.html" class="strong">Metro Glass &amp; Glazing</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-nur">Nurture</span></td>
+    <td class="small">Problem Aware</td><td class="small">Signal found</td>
+    <td class="n strong" data-v="75">75</td>
+    <td class="n">11</td><td class="n">6</td>
+    <td class="small" data-v="2026-12-13T15:21:00+00:00">call: interested<span class="sub">today</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-17.html" class="strong">Clearview Insulation</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-nur">Nurture</span></td>
+    <td class="small">Problem Aware</td><td class="small">Signal found</td>
+    <td class="n strong" data-v="60">60</td>
+    <td class="n">10</td><td class="n">19</td>
+    <td class="small" data-v="2026-12-10T14:33:00+00:00">call: gatekeeper<span class="sub">3 days ago</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-18.html" class="strong">Blue Hill Electrical</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-nur">Nurture</span></td>
+    <td class="small">Problem Aware</td><td class="small">Signal found</td>
+    <td class="n strong" data-v="60">60</td>
+    <td class="n">0</td><td class="n">0</td>
+    <td class="small" data-v="2026-12-09T17:23:00+00:00">inbound: community event<span class="sub">4 days ago</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-19.html" class="strong">Old Mill Carpentry</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-nur">Nurture</span></td>
+    <td class="small">Unaware</td><td class="small">Signal found</td>
+    <td class="n strong" data-v="50">50</td>
+    <td class="n">0</td><td class="n">0</td>
+    <td class="small" data-v=""><span class="faint">none yet</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-20.html" class="strong">Sterling Fire Protection</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-nur">Nurture</span></td>
+    <td class="small">Unaware</td><td class="small">Signal found</td>
+    <td class="n strong" data-v="50">50</td>
+    <td class="n">0</td><td class="n">0</td>
+    <td class="small" data-v="2026-11-21T15:23:00+00:00">community: joined<span class="sub">22 days ago</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-21.html" class="strong">Lakeshore Heating &amp; Air</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-nur">Nurture</span></td>
+    <td class="small">Unaware</td><td class="small">Signal found</td>
+    <td class="n strong" data-v="50">50</td>
+    <td class="n">0</td><td class="n">0</td>
+    <td class="small" data-v="2026-10-30T15:19:00+00:00">community: joined<span class="sub">44 days ago</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-23.html" class="strong">Hilltop Masonry</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-nur">Nurture</span></td>
+    <td class="small">Unaware</td><td class="small">Signal found</td>
+    <td class="n strong" data-v="50">50</td>
+    <td class="n">0</td><td class="n">0</td>
+    <td class="small" data-v=""><span class="faint">none yet</span></td>
+    <td class="small" data-v="">–</td></tr>
+  <tr>
+    <td><a href="accounts-22.html" class="strong">Greenway Landscape Builders</a> <span class="badge sample" title="Made-up demo record">sample</span></td>
+    <td><span class="badge dot lane-nur">Nurture</span></td>
+    <td class="small">Unaware</td><td class="small">Signal found</td>
+    <td class="n strong" data-v="40">40</td>
+    <td class="n">0</td><td class="n">0</td>
+    <td class="small" data-v=""><span class="faint">none yet</span></td>
+    <td class="small" data-v="">–</td></tr>
+  
+  </tbody></table></div>
+</div>
+
+    </main>
+  </div>
+</div>
+<script src="app.js" defer></script>
+</body></html>

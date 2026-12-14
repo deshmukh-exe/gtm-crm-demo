@@ -3,959 +3,983 @@
 <title>Activity · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
 <body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
 
-<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
-
-<header>
-  <span class="brand">CFOLogic GTM CRM</span>
-  
-  <nav>
-    <a href="index.html" class="">Dashboard</a>
-    <a href="calls.html" class="">Call list</a>
-    <a href="approvals.html" class="">Approvals</a>
-    <a href="pipeline.html" class="">Pipeline</a>
-    <a href="accounts.html" class="">Companies</a>
-    <a href="activity.html" class="on">Activity</a>
-    <span class="navsep">|</span>
-    <a href="newsletter.html" class="">Newsletter</a>
-    <a href="communities.html" class="">Communities</a>
-    <a href="landing-pages.html" class="">Landing pages</a>
-    <a href="case-studies.html" class="">Case studies</a>
-    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
-    <a href="settings.html" class="">Settings</a>
-  </nav>
-  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
-    <span>Kalpesh <span class="pill">Admin</span></span>
-    <button class="ghost small-btn">Log out</button>
-  </form>
-</header>
-<main>
 
 
-
-<h1>Activity</h1>
-<p class="small muted">Everything the team and the engine did. Calls you log on a company page show up here automatically; use the form for anything else. The dashboard scorecard counts from this list.</p>
+<div class="shell">
+  <aside class="side" aria-label="Main navigation">
+    <div class="brand"><span class="mark">C</span><span>CFOLogic GTM<small>Pipeline CRM</small></span></div>
+    <div class="navgroup">Work</div>
+    <a class="nav" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span>Dashboard</span></a>
+    <a class="nav" href="calls.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span>Call list</span><span class="count" title="4 waiting">4</span></a>
+    <a class="nav" href="approvals.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span>Approvals</span><span class="count" title="6 waiting">6</span></a>
+    <a class="nav" href="pipeline.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="11" rx="1"/><rect x="17" y="4" width="4" height="7" rx="1"/></svg><span>Pipeline</span></a>
+    <a class="nav" href="accounts.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg><span>Companies</span></a>
+    <a class="nav on" href="activity.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Activity</span></a>
+    <div class="navgroup">Nurture</div>
+    <a class="nav" href="newsletter.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Newsletter</span></a>
+    <a class="nav" href="communities.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15 14a5 5 0 016 6"/></svg><span>Communities</span></a>
+    <a class="nav" href="landing-pages.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg><span>Landing pages</span></a>
+    <a class="nav" href="case-studies.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><span>Case studies</span></a>
+    <div class="navgroup">Admin</div>
+    <a class="nav" href="engine.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span>Engine</span></a>
+    <a class="nav" href="settings.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><span>Settings</span></a>
+    <div class="me">
+      <span class="avatar" aria-hidden="true">K</span>
+      <span>Kalpesh<br><span class="xs muted">Admin</span></span>
+      <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" data-no-busy><button class="ghost sm" title="Log out">Log out</button></form>
+    </div>
+  </aside>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="mainwrap">
+    <div class="topbar">
+      <button class="ghost sm" type="button" data-nav-toggle aria-label="Open menu">☰ Menu</button>
+      <span class="strong">CFOLogic GTM</span>
+      <span class="avatar" style="margin-left:auto" title="Kalpesh">K</span>
+    </div>
+    
+    <div class="banner"><b>Test mode (dry run).</b> Nothing leaves this system: emails go to the Outbox and the newsletter is export-only. Records marked <span class="badge sample">sample</span> are made up for the demo.</div>
+    
+    <main>
+    
+    
+    
+<div class="ph">
+  <div>
+    
+    <h1>Activity</h1>
+    <div class="sub">Everything the team and the engine did. Calls you log on a company page show up here automatically; use the form for anything else. The dashboard scorecard counts from this list.</div>
+  </div>
+  <div class="actions">
+  <a class="btn ghost" href="inbound-new.html">+ Add inbound lead</a>
+</div>
+</div>
 
 <div class="card">
-<h2>Log an activity</h2>
+<div class="card-h"><h2>Log an activity</h2></div>
 <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/activity" class="formgrid">
   <div><label>What</label><select name="kind"><option value="call">Call</option><option value="meeting">Meeting</option><option value="email_sent">Email (sent by hand)</option><option value="newsletter">Newsletter</option><option value="community">Community</option><option value="note">Note</option></select></div>
   <div><label>Company</label><select name="account_id"><option value="">none</option><option value="13">Bayside Restoration Group</option><option value="18">Blue Hill Electrical</option><option value="4">Brightwater Plumbing &amp; Heating</option><option value="15">Cedar Ridge Home Services</option><option value="17">Clearview Insulation</option><option value="10">Coastal Home Comfort</option><option value="24">Corner Shop Handyman</option><option value="3">Granite State Electric</option><option value="22">Greenway Landscape Builders</option><option value="2">Harborline Builders</option><option value="23">Hilltop Masonry</option><option value="6">Hudson Valley Site Works</option><option value="12">Ironwood Framing</option><option value="1">Keystone Mechanical Group</option><option value="21">Lakeshore Heating &amp; Air</option><option value="8">Liberty Concrete Partners</option><option value="16">Metro Glass &amp; Glazing</option><option value="14">Northfield Paving</option><option value="19">Old Mill Carpentry</option><option value="9">Pioneer Climate Systems</option><option value="11">Riverbend Contractors</option><option value="20">Sterling Fire Protection</option><option value="7">Summit Roofing Co.</option><option value="5">Tri-County HVAC Services</option></select></div>
-  <div><label>Outcome (calls: pick one; meetings: booked / held / no-show)</label>
-    <input name="outcome" list="outcomes" placeholder="e.g. booked"><datalist id="outcomes"><option value="no_answer">No answer</option><option value="voicemail">Left a voicemail</option><option value="gatekeeper">Spoke to someone else (gatekeeper)</option><option value="interested">Spoke: interested</option><option value="meeting_booked">Spoke: meeting booked</option><option value="not_now">Spoke: not now</option><option value="wrong_person">Wrong person</option><option value="not_interested">Spoke: not interested</option><option value="do_not_call">Asked us not to contact them</option><option value="bad_number">Wrong or dead number</option><option value="booked"><option value="held"></datalist></div>
+  <div><label>Outcome</label>
+    <input name="outcome" list="outcomes" placeholder="e.g. booked"><datalist id="outcomes"><option value="no_answer">No answer</option><option value="voicemail">Left a voicemail</option><option value="gatekeeper">Spoke to someone else (gatekeeper)</option><option value="interested">Spoke: interested</option><option value="meeting_booked">Spoke: meeting booked</option><option value="not_now">Spoke: not now</option><option value="wrong_person">Wrong person</option><option value="not_interested">Spoke: not interested</option><option value="do_not_call">Asked us not to contact them</option><option value="bad_number">Wrong or dead number</option><option value="booked"><option value="held"></datalist><div class="help">Calls: pick one. Meetings: booked / held / no-show.</div></div>
   <div class="wide"><label>Notes</label><input name="notes"></div>
-  <div><br><button>Log it</button></div>
+  <div class="actions"><button>Log it</button></div>
 </form>
 </div>
 
-<form onsubmit="alert('Demo copy: buttons are switched off.');return false;" class="row" method="get" style="margin-bottom:10px">
-  <select name="who" style="width:auto"><option value="">Everyone</option><option >Engine</option><option >Kalpesh</option><option >Lily</option></select>
-  <select name="kind" style="width:auto"><option value="">All kinds</option><option value="call" >Call</option><option value="meeting" >Meeting</option><option value="email_sent" >Email (sent by hand)</option><option value="newsletter" >Newsletter</option><option value="community" >Community</option><option value="note" >Note</option><option value="inbound" >Inbound</option></select>
+<form onsubmit="alert('Demo copy: buttons are switched off.');return false;" class="toolbar" method="get">
+  <select name="who" aria-label="Who"><option value="">Everyone</option><option >Engine</option><option >Kalpesh</option><option >Lily</option></select>
+  <select name="kind" aria-label="Kind"><option value="">All kinds</option><option value="call" >Call</option><option value="meeting" >Meeting</option><option value="email_sent" >Email (sent by hand)</option><option value="newsletter" >Newsletter</option><option value="community" >Community</option><option value="note" >Note</option><option value="inbound" >Inbound</option></select>
   <button class="ghost">Filter</button>
+  <input type="search" class="search" placeholder="Search this list" data-filter="activity-table" aria-label="Search this list">
+  <span class="count" data-count-for="activity-table">300 rows</span>
 </form>
-<div class="card"><table>
-<tr><th>When</th><th>Who</th><th>What</th><th>Outcome</th><th>Company</th><th>Person</th><th>Notes</th></tr>
-<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<div class="card flush"><div class="tablewrap"><table id="activity-table" data-table>
+<thead><tr><th data-sort="text">When</th><th data-sort="text">Who</th><th data-sort="text">What</th><th>Outcome</th><th data-sort="text">Company</th><th>Person</th><th>Notes</th></tr></thead><tbody>
+<tr><td class="small" data-v="2026-12-14T12:12:53+00:00" style="white-space:nowrap">Dec 14, 2026 · 12:12 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-1.html">Keystone Mechanical Group</a></td><td class="small">Dana Alder</td><td class="small">The open finance role at Keystone Mechanical Group</td></tr>
-<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-14T12:12:53+00:00" style="white-space:nowrap">Dec 14, 2026 · 12:12 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">The open finance role at Tri-County HVAC Services</td></tr>
-<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
-<td class="small">test outbox</td>
-<td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">The open finance role at Riverbend Contractors</td></tr>
-<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-14T12:12:53+00:00" style="white-space:nowrap">Dec 14, 2026 · 12:12 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">The open finance role at Summit Roofing Co.</td></tr>
-<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-14T12:12:53+00:00" style="white-space:nowrap">Dec 14, 2026 · 12:12 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
+<td class="small">test outbox</td>
+<td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">The open finance role at Riverbend Contractors</td></tr>
+<tr><td class="small" data-v="2026-12-14T12:12:53+00:00" style="white-space:nowrap">Dec 14, 2026 · 12:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small"></td></tr>
-<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-12-14T12:12:53+00:00" style="white-space:nowrap">Dec 14, 2026 · 12:12 UTC</td><td>Lily</td><td><span class="badge neg">inbound</span></td>
 <td class="small">demo request</td>
 <td><a href="accounts-1.html">Keystone Mechanical Group</a></td><td class="small">Dana Alder</td><td class="small">Asked for a call about month-end close and job costing</td></tr>
-<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-14T12:12:53+00:00" style="white-space:nowrap">Dec 14, 2026 · 12:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">sample</td></tr>
-<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-14T12:12:53+00:00" style="white-space:nowrap">Dec 14, 2026 · 12:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample</td></tr>
-<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-14T12:12:53+00:00" style="white-space:nowrap">Dec 14, 2026 · 12:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample</td></tr>
-<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-14T12:12:53+00:00" style="white-space:nowrap">Dec 14, 2026 · 12:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample</td></tr>
-<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-14T12:12:53+00:00" style="white-space:nowrap">Dec 14, 2026 · 12:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample</td></tr>
-<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-14T12:12:53+00:00" style="white-space:nowrap">Dec 14, 2026 · 12:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample</td></tr>
-<tr><td class="small">14 Dec 2026, 11:55 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-14T12:12:53+00:00" style="white-space:nowrap">Dec 14, 2026 · 12:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">sample</td></tr>
-<tr><td class="small">13 Dec 2026, 15:21 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-13T15:21:00+00:00" style="white-space:nowrap">Dec 13, 2026 · 15:21 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">sample</td></tr>
-<tr><td class="small">13 Dec 2026, 15:18 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-13T15:18:00+00:00" style="white-space:nowrap">Dec 13, 2026 · 15:18 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">The open finance role at Hudson Valley Site Works</td></tr>
-<tr><td class="small">13 Dec 2026, 15:18 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-13T15:18:00+00:00" style="white-space:nowrap">Dec 13, 2026 · 15:18 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">Controller left in October; wants the FFIS link</td></tr>
-<tr><td class="small">13 Dec 2026, 15:02 UTC</td><td>Lily</td><td><span class="pill">note</span></td>
+<tr><td class="small" data-v="2026-12-13T15:02:00+00:00" style="white-space:nowrap">Dec 13, 2026 · 15:02 UTC</td><td>Lily</td><td><span class="badge ">note</span></td>
 <td class="small"></td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">Referral: their controller knows our client&#39;s CFO. Call Monday.</td></tr>
-<tr><td class="small">13 Dec 2026, 14:45 UTC</td><td>Lily</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-12-13T14:45:00+00:00" style="white-space:nowrap">Dec 13, 2026 · 14:45 UTC</td><td>Lily</td><td><span class="badge neg">inbound</span></td>
 <td class="small">referral</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">Referred by a current client&#39;s controller (sample)</td></tr>
-<tr><td class="small">13 Dec 2026, 14:08 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-13T14:08:00+00:00" style="white-space:nowrap">Dec 13, 2026 · 14:08 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-1.html">Keystone Mechanical Group</a></td><td class="small">Dana Alder</td><td class="small">sample</td></tr>
-<tr><td class="small">12 Dec 2026, 15:40 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-12T15:40:00+00:00" style="white-space:nowrap">Dec 12, 2026 · 15:40 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: meeting booked</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">Close takes 14 days; agreed to a priority call next Tuesday</td></tr>
-<tr><td class="small">12 Dec 2026, 15:40 UTC</td><td>Lily</td><td><span class="pill">meeting</span></td>
+<tr><td class="small" data-v="2026-12-12T15:40:00+00:00" style="white-space:nowrap">Dec 12, 2026 · 15:40 UTC</td><td>Lily</td><td><span class="badge pos">meeting</span></td>
 <td class="small">booked</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">Close takes 14 days; agreed to a priority call next Tuesday</td></tr>
-<tr><td class="small">12 Dec 2026, 14:10 UTC</td><td>Lily</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-12-12T14:10:00+00:00" style="white-space:nowrap">Dec 12, 2026 · 14:10 UTC</td><td>Lily</td><td><span class="badge neg">inbound</span></td>
 <td class="small">diagnostic</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">Completed the FFIS diagnostic (sample result)</td></tr>
-<tr><td class="small">11 Dec 2026, 21:26 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-11T21:26:00+00:00" style="white-space:nowrap">Dec 11, 2026 · 21:26 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Dec 2026, 16:10 UTC</td><td>Lily</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-12-11T16:10:00+00:00" style="white-space:nowrap">Dec 11, 2026 · 16:10 UTC</td><td>Lily</td><td><span class="badge neg">inbound</span></td>
 <td class="small">content download</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Dec 2026, 15:29 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-11T15:29:00+00:00" style="white-space:nowrap">Dec 11, 2026 · 15:29 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Dec 2026, 14:12 UTC</td><td>Lily</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-12-11T14:12:00+00:00" style="white-space:nowrap">Dec 11, 2026 · 14:12 UTC</td><td>Lily</td><td><span class="badge neg">inbound</span></td>
 <td class="small">trial</td>
 <td><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a></td><td class="small">Casey Vance</td><td class="small">Started a Navigator trial (sample)</td></tr>
-<tr><td class="small">11 Dec 2026, 14:12 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-11T14:12:00+00:00" style="white-space:nowrap">Dec 11, 2026 · 14:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Dec 2026, 13:40 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-11T13:40:00+00:00" style="white-space:nowrap">Dec 11, 2026 · 13:40 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Dec 2026, 13:31 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-11T13:31:00+00:00" style="white-space:nowrap">Dec 11, 2026 · 13:31 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a></td><td class="small">Casey Vance</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Dec 2026, 13:27 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-11T13:27:00+00:00" style="white-space:nowrap">Dec 11, 2026 · 13:27 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Dec 2026, 13:15 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-11T13:15:00+00:00" style="white-space:nowrap">Dec 11, 2026 · 13:15 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Dec 2026, 13:06 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-11T13:06:00+00:00" style="white-space:nowrap">Dec 11, 2026 · 13:06 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Dec 2026, 21:13 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-10T21:13:00+00:00" style="white-space:nowrap">Dec 10, 2026 · 21:13 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Dec 2026, 19:28 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-10T19:28:00+00:00" style="white-space:nowrap">Dec 10, 2026 · 19:28 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-8.html">Liberty Concrete Partners</a></td><td class="small">Jamie Brook</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Dec 2026, 18:17 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-10T18:17:00+00:00" style="white-space:nowrap">Dec 10, 2026 · 18:17 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Dec 2026, 17:56 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-10T17:56:00+00:00" style="white-space:nowrap">Dec 10, 2026 · 17:56 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Dec 2026, 14:33 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-10T14:33:00+00:00" style="white-space:nowrap">Dec 10, 2026 · 14:33 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Dec 2026, 13:23 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-10T13:23:00+00:00" style="white-space:nowrap">Dec 10, 2026 · 13:23 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Dec 2026, 13:00 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-10T13:00:00+00:00" style="white-space:nowrap">Dec 10, 2026 · 13:00 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Dec 2026, 21:54 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-09T21:54:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 21:54 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: meeting booked</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Dec 2026, 21:02 UTC</td><td>Lily</td><td><span class="pill">meeting</span></td>
+<tr><td class="small" data-v="2026-12-09T21:02:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 21:02 UTC</td><td>Lily</td><td><span class="badge pos">meeting</span></td>
 <td class="small">booked</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Dec 2026, 19:02 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-09T19:02:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 19:02 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Dec 2026, 17:28 UTC</td><td>Kalpesh</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-12-09T17:28:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 17:28 UTC</td><td>Kalpesh</td><td><span class="badge neg">inbound</span></td>
 <td class="small">community event</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">Owners Circle: Roundtable: cash flow on long jobs</td></tr>
-<tr><td class="small">09 Dec 2026, 17:23 UTC</td><td>Kalpesh</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-12-09T17:23:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 17:23 UTC</td><td>Kalpesh</td><td><span class="badge neg">inbound</span></td>
 <td class="small">community event</td>
 <td><a href="accounts-18.html">Blue Hill Electrical</a></td><td class="small">Cameron Yardley</td><td class="small">Owners Circle: Roundtable: cash flow on long jobs</td></tr>
-<tr><td class="small">09 Dec 2026, 17:07 UTC</td><td>Kalpesh</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-12-09T17:07:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 17:07 UTC</td><td>Kalpesh</td><td><span class="badge neg">inbound</span></td>
 <td class="small">community event</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">Owners Circle: Roundtable: cash flow on long jobs</td></tr>
-<tr><td class="small">09 Dec 2026, 17:07 UTC</td><td>Kalpesh</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-12-09T17:07:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 17:07 UTC</td><td>Kalpesh</td><td><span class="badge neg">inbound</span></td>
 <td class="small">community event</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">Owners Circle: Roundtable: cash flow on long jobs</td></tr>
-<tr><td class="small">09 Dec 2026, 16:36 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-09T16:36:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 16:36 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Dec 2026, 16:24 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-09T16:24:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 16:24 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Dec 2026, 14:19 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-09T14:19:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 14:19 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Dec 2026, 13:44 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-09T13:44:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 13:44 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Dec 2026, 13:41 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-09T13:41:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 13:41 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Dec 2026, 13:31 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-09T13:31:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 13:31 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Dec 2026, 13:28 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-09T13:28:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 13:28 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Dec 2026, 13:19 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-09T13:19:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 13:19 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Dec 2026, 13:10 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-09T13:10:00+00:00" style="white-space:nowrap">Dec 9, 2026 · 13:10 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">sample history</td></tr>
-<tr><td class="small">08 Dec 2026, 21:32 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-08T21:32:00+00:00" style="white-space:nowrap">Dec 8, 2026 · 21:32 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">08 Dec 2026, 21:32 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-08T21:32:00+00:00" style="white-space:nowrap">Dec 8, 2026 · 21:32 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">sample history</td></tr>
-<tr><td class="small">08 Dec 2026, 19:42 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-08T19:42:00+00:00" style="white-space:nowrap">Dec 8, 2026 · 19:42 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">08 Dec 2026, 19:14 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-08T19:14:00+00:00" style="white-space:nowrap">Dec 8, 2026 · 19:14 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">08 Dec 2026, 17:31 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-08T17:31:00+00:00" style="white-space:nowrap">Dec 8, 2026 · 17:31 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">08 Dec 2026, 13:54 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-08T13:54:00+00:00" style="white-space:nowrap">Dec 8, 2026 · 13:54 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">08 Dec 2026, 13:37 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-08T13:37:00+00:00" style="white-space:nowrap">Dec 8, 2026 · 13:37 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">08 Dec 2026, 13:33 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-08T13:33:00+00:00" style="white-space:nowrap">Dec 8, 2026 · 13:33 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">sample history</td></tr>
-<tr><td class="small">08 Dec 2026, 13:31 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-08T13:31:00+00:00" style="white-space:nowrap">Dec 8, 2026 · 13:31 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">07 Dec 2026, 21:41 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-07T21:41:00+00:00" style="white-space:nowrap">Dec 7, 2026 · 21:41 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">07 Dec 2026, 20:54 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-07T20:54:00+00:00" style="white-space:nowrap">Dec 7, 2026 · 20:54 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-1.html">Keystone Mechanical Group</a></td><td class="small">Dana Alder</td><td class="small">sample history</td></tr>
-<tr><td class="small">07 Dec 2026, 18:50 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-07T18:50:00+00:00" style="white-space:nowrap">Dec 7, 2026 · 18:50 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">07 Dec 2026, 17:50 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-07T17:50:00+00:00" style="white-space:nowrap">Dec 7, 2026 · 17:50 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">07 Dec 2026, 16:07 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-07T16:07:00+00:00" style="white-space:nowrap">Dec 7, 2026 · 16:07 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">07 Dec 2026, 14:34 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-07T14:34:00+00:00" style="white-space:nowrap">Dec 7, 2026 · 14:34 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a></td><td class="small">Casey Vance</td><td class="small">sample history</td></tr>
-<tr><td class="small">07 Dec 2026, 13:51 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-07T13:51:00+00:00" style="white-space:nowrap">Dec 7, 2026 · 13:51 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-1.html">Keystone Mechanical Group</a></td><td class="small">Dana Alder</td><td class="small">sample history</td></tr>
-<tr><td class="small">07 Dec 2026, 13:35 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-07T13:35:00+00:00" style="white-space:nowrap">Dec 7, 2026 · 13:35 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">07 Dec 2026, 13:26 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-07T13:26:00+00:00" style="white-space:nowrap">Dec 7, 2026 · 13:26 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">07 Dec 2026, 13:21 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-07T13:21:00+00:00" style="white-space:nowrap">Dec 7, 2026 · 13:21 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">07 Dec 2026, 13:15 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-07T13:15:00+00:00" style="white-space:nowrap">Dec 7, 2026 · 13:15 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">sample history</td></tr>
-<tr><td class="small">07 Dec 2026, 13:12 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-07T13:12:00+00:00" style="white-space:nowrap">Dec 7, 2026 · 13:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">04 Dec 2026, 14:50 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-04T14:50:00+00:00" style="white-space:nowrap">Dec 4, 2026 · 14:50 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">sample history</td></tr>
-<tr><td class="small">04 Dec 2026, 13:59 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-04T13:59:00+00:00" style="white-space:nowrap">Dec 4, 2026 · 13:59 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-8.html">Liberty Concrete Partners</a></td><td class="small">Jamie Brook</td><td class="small">sample history</td></tr>
-<tr><td class="small">04 Dec 2026, 13:37 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-04T13:37:00+00:00" style="white-space:nowrap">Dec 4, 2026 · 13:37 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">04 Dec 2026, 13:32 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-04T13:32:00+00:00" style="white-space:nowrap">Dec 4, 2026 · 13:32 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">04 Dec 2026, 13:07 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-04T13:07:00+00:00" style="white-space:nowrap">Dec 4, 2026 · 13:07 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 20:59 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-03T20:59:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 20:59 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 20:29 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-03T20:29:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 20:29 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 19:52 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-03T19:52:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 19:52 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 19:42 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-03T19:42:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 19:42 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 18:04 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-03T18:04:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 18:04 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 17:28 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-03T17:28:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 17:28 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-8.html">Liberty Concrete Partners</a></td><td class="small">Jamie Brook</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 17:12 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-03T17:12:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 17:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 16:53 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-03T16:53:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 16:53 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 16:42 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-03T16:42:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 16:42 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 15:12 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-03T15:12:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 15:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 14:29 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-03T14:29:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 14:29 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 13:47 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-03T13:47:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 13:47 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 13:44 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-03T13:44:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 13:44 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 13:43 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-03T13:43:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 13:43 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 13:25 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-03T13:25:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 13:25 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 13:24 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-03T13:24:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 13:24 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 13:18 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-03T13:18:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 13:18 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a></td><td class="small">Casey Vance</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Dec 2026, 13:09 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-03T13:09:00+00:00" style="white-space:nowrap">Dec 3, 2026 · 13:09 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-8.html">Liberty Concrete Partners</a></td><td class="small">Jamie Brook</td><td class="small">sample history</td></tr>
-<tr><td class="small">02 Dec 2026, 21:45 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-02T21:45:00+00:00" style="white-space:nowrap">Dec 2, 2026 · 21:45 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">02 Dec 2026, 18:00 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-02T18:00:00+00:00" style="white-space:nowrap">Dec 2, 2026 · 18:00 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">02 Dec 2026, 17:16 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-02T17:16:00+00:00" style="white-space:nowrap">Dec 2, 2026 · 17:16 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">02 Dec 2026, 15:33 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-02T15:33:00+00:00" style="white-space:nowrap">Dec 2, 2026 · 15:33 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">sample history</td></tr>
-<tr><td class="small">02 Dec 2026, 14:16 UTC</td><td>Lily</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-12-02T14:16:00+00:00" style="white-space:nowrap">Dec 2, 2026 · 14:16 UTC</td><td>Lily</td><td><span class="badge neg">inbound</span></td>
 <td class="small">newsletter signup</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">Subscribed from the roundtable page</td></tr>
-<tr><td class="small">02 Dec 2026, 13:54 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-02T13:54:00+00:00" style="white-space:nowrap">Dec 2, 2026 · 13:54 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">02 Dec 2026, 13:47 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-02T13:47:00+00:00" style="white-space:nowrap">Dec 2, 2026 · 13:47 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">02 Dec 2026, 13:16 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-02T13:16:00+00:00" style="white-space:nowrap">Dec 2, 2026 · 13:16 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">02 Dec 2026, 13:14 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-02T13:14:00+00:00" style="white-space:nowrap">Dec 2, 2026 · 13:14 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">01 Dec 2026, 20:28 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-01T20:28:00+00:00" style="white-space:nowrap">Dec 1, 2026 · 20:28 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">01 Dec 2026, 18:38 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-01T18:38:00+00:00" style="white-space:nowrap">Dec 1, 2026 · 18:38 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">01 Dec 2026, 18:08 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-01T18:08:00+00:00" style="white-space:nowrap">Dec 1, 2026 · 18:08 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">01 Dec 2026, 17:22 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-01T17:22:00+00:00" style="white-space:nowrap">Dec 1, 2026 · 17:22 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">01 Dec 2026, 16:05 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-01T16:05:00+00:00" style="white-space:nowrap">Dec 1, 2026 · 16:05 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">01 Dec 2026, 14:47 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-01T14:47:00+00:00" style="white-space:nowrap">Dec 1, 2026 · 14:47 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">01 Dec 2026, 13:57 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-12-01T13:57:00+00:00" style="white-space:nowrap">Dec 1, 2026 · 13:57 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-8.html">Liberty Concrete Partners</a></td><td class="small">Jamie Brook</td><td class="small">sample history</td></tr>
-<tr><td class="small">01 Dec 2026, 13:52 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-01T13:52:00+00:00" style="white-space:nowrap">Dec 1, 2026 · 13:52 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">01 Dec 2026, 13:40 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-01T13:40:00+00:00" style="white-space:nowrap">Dec 1, 2026 · 13:40 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">01 Dec 2026, 13:15 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-12-01T13:15:00+00:00" style="white-space:nowrap">Dec 1, 2026 · 13:15 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 21:33 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-30T21:33:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 21:33 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 21:26 UTC</td><td>Lily</td><td><span class="pill">meeting</span></td>
+<tr><td class="small" data-v="2026-11-30T21:26:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 21:26 UTC</td><td>Lily</td><td><span class="badge pos">meeting</span></td>
 <td class="small">booked</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 21:25 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-30T21:25:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 21:25 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 20:24 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-30T20:24:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 20:24 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-1.html">Keystone Mechanical Group</a></td><td class="small">Dana Alder</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 16:10 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-30T16:10:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 16:10 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 15:54 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-30T15:54:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 15:54 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 13:50 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-30T13:50:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 13:50 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 13:43 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-30T13:43:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 13:43 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 13:36 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-30T13:36:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 13:36 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 13:33 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-30T13:33:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 13:33 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: meeting booked</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 13:32 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-30T13:32:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 13:32 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 13:27 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-30T13:27:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 13:27 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 13:25 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-30T13:25:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 13:25 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">30 Nov 2026, 13:14 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-30T13:14:00+00:00" style="white-space:nowrap">Nov 30, 2026 · 13:14 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">sample history</td></tr>
-<tr><td class="small">27 Nov 2026, 18:37 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-27T18:37:00+00:00" style="white-space:nowrap">Nov 27, 2026 · 18:37 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">27 Nov 2026, 18:24 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-27T18:24:00+00:00" style="white-space:nowrap">Nov 27, 2026 · 18:24 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">sample history</td></tr>
-<tr><td class="small">27 Nov 2026, 13:05 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-27T13:05:00+00:00" style="white-space:nowrap">Nov 27, 2026 · 13:05 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-8.html">Liberty Concrete Partners</a></td><td class="small">Jamie Brook</td><td class="small">sample history</td></tr>
-<tr><td class="small">26 Nov 2026, 21:53 UTC</td><td>Lily</td><td><span class="pill">meeting</span></td>
+<tr><td class="small" data-v="2026-11-26T21:53:00+00:00" style="white-space:nowrap">Nov 26, 2026 · 21:53 UTC</td><td>Lily</td><td><span class="badge pos">meeting</span></td>
 <td class="small">booked</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">26 Nov 2026, 21:12 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-26T21:12:00+00:00" style="white-space:nowrap">Nov 26, 2026 · 21:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">26 Nov 2026, 18:37 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-26T18:37:00+00:00" style="white-space:nowrap">Nov 26, 2026 · 18:37 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">26 Nov 2026, 17:40 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-26T17:40:00+00:00" style="white-space:nowrap">Nov 26, 2026 · 17:40 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">26 Nov 2026, 14:13 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-26T14:13:00+00:00" style="white-space:nowrap">Nov 26, 2026 · 14:13 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: meeting booked</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">26 Nov 2026, 13:55 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-26T13:55:00+00:00" style="white-space:nowrap">Nov 26, 2026 · 13:55 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">26 Nov 2026, 13:52 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-26T13:52:00+00:00" style="white-space:nowrap">Nov 26, 2026 · 13:52 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">sample history</td></tr>
-<tr><td class="small">26 Nov 2026, 13:32 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-26T13:32:00+00:00" style="white-space:nowrap">Nov 26, 2026 · 13:32 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">26 Nov 2026, 13:15 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-26T13:15:00+00:00" style="white-space:nowrap">Nov 26, 2026 · 13:15 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">26 Nov 2026, 13:05 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-26T13:05:00+00:00" style="white-space:nowrap">Nov 26, 2026 · 13:05 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">25 Nov 2026, 20:21 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-25T20:21:00+00:00" style="white-space:nowrap">Nov 25, 2026 · 20:21 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-1.html">Keystone Mechanical Group</a></td><td class="small">Dana Alder</td><td class="small">sample history</td></tr>
-<tr><td class="small">25 Nov 2026, 20:08 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-25T20:08:00+00:00" style="white-space:nowrap">Nov 25, 2026 · 20:08 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-1.html">Keystone Mechanical Group</a></td><td class="small">Dana Alder</td><td class="small">sample history</td></tr>
-<tr><td class="small">25 Nov 2026, 18:44 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-25T18:44:00+00:00" style="white-space:nowrap">Nov 25, 2026 · 18:44 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">sample history</td></tr>
-<tr><td class="small">25 Nov 2026, 18:40 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-25T18:40:00+00:00" style="white-space:nowrap">Nov 25, 2026 · 18:40 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">25 Nov 2026, 17:24 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-25T17:24:00+00:00" style="white-space:nowrap">Nov 25, 2026 · 17:24 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">25 Nov 2026, 13:55 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-25T13:55:00+00:00" style="white-space:nowrap">Nov 25, 2026 · 13:55 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">25 Nov 2026, 13:37 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-25T13:37:00+00:00" style="white-space:nowrap">Nov 25, 2026 · 13:37 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">24 Nov 2026, 21:15 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-24T21:15:00+00:00" style="white-space:nowrap">Nov 24, 2026 · 21:15 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">sample history</td></tr>
-<tr><td class="small">24 Nov 2026, 20:43 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-24T20:43:00+00:00" style="white-space:nowrap">Nov 24, 2026 · 20:43 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">24 Nov 2026, 18:50 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-24T18:50:00+00:00" style="white-space:nowrap">Nov 24, 2026 · 18:50 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">24 Nov 2026, 16:38 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-24T16:38:00+00:00" style="white-space:nowrap">Nov 24, 2026 · 16:38 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">24 Nov 2026, 15:42 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-24T15:42:00+00:00" style="white-space:nowrap">Nov 24, 2026 · 15:42 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">24 Nov 2026, 15:27 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-24T15:27:00+00:00" style="white-space:nowrap">Nov 24, 2026 · 15:27 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">24 Nov 2026, 13:51 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-24T13:51:00+00:00" style="white-space:nowrap">Nov 24, 2026 · 13:51 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">24 Nov 2026, 13:50 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-24T13:50:00+00:00" style="white-space:nowrap">Nov 24, 2026 · 13:50 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">sample history</td></tr>
-<tr><td class="small">24 Nov 2026, 13:31 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-24T13:31:00+00:00" style="white-space:nowrap">Nov 24, 2026 · 13:31 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">sample history</td></tr>
-<tr><td class="small">24 Nov 2026, 13:30 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-24T13:30:00+00:00" style="white-space:nowrap">Nov 24, 2026 · 13:30 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">24 Nov 2026, 13:28 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-24T13:28:00+00:00" style="white-space:nowrap">Nov 24, 2026 · 13:28 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">24 Nov 2026, 13:02 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-24T13:02:00+00:00" style="white-space:nowrap">Nov 24, 2026 · 13:02 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">sample history</td></tr>
-<tr><td class="small">23 Nov 2026, 20:53 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-23T20:53:00+00:00" style="white-space:nowrap">Nov 23, 2026 · 20:53 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">23 Nov 2026, 18:37 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-23T18:37:00+00:00" style="white-space:nowrap">Nov 23, 2026 · 18:37 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">23 Nov 2026, 15:04 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-23T15:04:00+00:00" style="white-space:nowrap">Nov 23, 2026 · 15:04 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">23 Nov 2026, 13:45 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-23T13:45:00+00:00" style="white-space:nowrap">Nov 23, 2026 · 13:45 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">23 Nov 2026, 13:00 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-23T13:00:00+00:00" style="white-space:nowrap">Nov 23, 2026 · 13:00 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">21 Nov 2026, 15:23 UTC</td><td>Kalpesh</td><td><span class="pill">community</span></td>
+<tr><td class="small" data-v="2026-11-21T15:23:00+00:00" style="white-space:nowrap">Nov 21, 2026 · 15:23 UTC</td><td>Kalpesh</td><td><span class="badge ">community</span></td>
 <td class="small">joined</td>
 <td><a href="accounts-20.html">Sterling Fire Protection</a></td><td class="small">Elliot Norcross</td><td class="small">Northeast Contractors Owners Circle (sample)</td></tr>
-<tr><td class="small">20 Nov 2026, 21:20 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-20T21:20:00+00:00" style="white-space:nowrap">Nov 20, 2026 · 21:20 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">20 Nov 2026, 19:58 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-20T19:58:00+00:00" style="white-space:nowrap">Nov 20, 2026 · 19:58 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">20 Nov 2026, 18:59 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-20T18:59:00+00:00" style="white-space:nowrap">Nov 20, 2026 · 18:59 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">20 Nov 2026, 17:05 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-20T17:05:00+00:00" style="white-space:nowrap">Nov 20, 2026 · 17:05 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">20 Nov 2026, 15:53 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-20T15:53:00+00:00" style="white-space:nowrap">Nov 20, 2026 · 15:53 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">20 Nov 2026, 15:00 UTC</td><td>Kalpesh</td><td><span class="pill">community</span></td>
+<tr><td class="small" data-v="2026-11-20T15:00:00+00:00" style="white-space:nowrap">Nov 20, 2026 · 15:00 UTC</td><td>Kalpesh</td><td><span class="badge ">community</span></td>
 <td class="small">joined</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">Northeast Contractors Owners Circle (sample)</td></tr>
-<tr><td class="small">20 Nov 2026, 13:52 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-20T13:52:00+00:00" style="white-space:nowrap">Nov 20, 2026 · 13:52 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-1.html">Keystone Mechanical Group</a></td><td class="small">Dana Alder</td><td class="small">sample history</td></tr>
-<tr><td class="small">20 Nov 2026, 13:41 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-20T13:41:00+00:00" style="white-space:nowrap">Nov 20, 2026 · 13:41 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">20 Nov 2026, 13:38 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-20T13:38:00+00:00" style="white-space:nowrap">Nov 20, 2026 · 13:38 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">20 Nov 2026, 13:16 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-20T13:16:00+00:00" style="white-space:nowrap">Nov 20, 2026 · 13:16 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">20 Nov 2026, 13:11 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-20T13:11:00+00:00" style="white-space:nowrap">Nov 20, 2026 · 13:11 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">19 Nov 2026, 20:25 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-19T20:25:00+00:00" style="white-space:nowrap">Nov 19, 2026 · 20:25 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">19 Nov 2026, 17:44 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-19T17:44:00+00:00" style="white-space:nowrap">Nov 19, 2026 · 17:44 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">sample history</td></tr>
-<tr><td class="small">19 Nov 2026, 16:30 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-19T16:30:00+00:00" style="white-space:nowrap">Nov 19, 2026 · 16:30 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">19 Nov 2026, 15:50 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-19T15:50:00+00:00" style="white-space:nowrap">Nov 19, 2026 · 15:50 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-8.html">Liberty Concrete Partners</a></td><td class="small">Jamie Brook</td><td class="small">sample history</td></tr>
-<tr><td class="small">19 Nov 2026, 15:29 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-19T15:29:00+00:00" style="white-space:nowrap">Nov 19, 2026 · 15:29 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">sample history</td></tr>
-<tr><td class="small">19 Nov 2026, 14:57 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-19T14:57:00+00:00" style="white-space:nowrap">Nov 19, 2026 · 14:57 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">19 Nov 2026, 14:11 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-19T14:11:00+00:00" style="white-space:nowrap">Nov 19, 2026 · 14:11 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-1.html">Keystone Mechanical Group</a></td><td class="small">Dana Alder</td><td class="small">sample history</td></tr>
-<tr><td class="small">19 Nov 2026, 13:51 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-19T13:51:00+00:00" style="white-space:nowrap">Nov 19, 2026 · 13:51 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">18 Nov 2026, 21:56 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-18T21:56:00+00:00" style="white-space:nowrap">Nov 18, 2026 · 21:56 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">18 Nov 2026, 21:54 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-18T21:54:00+00:00" style="white-space:nowrap">Nov 18, 2026 · 21:54 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">18 Nov 2026, 19:57 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-18T19:57:00+00:00" style="white-space:nowrap">Nov 18, 2026 · 19:57 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">18 Nov 2026, 19:32 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-18T19:32:00+00:00" style="white-space:nowrap">Nov 18, 2026 · 19:32 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">sample history</td></tr>
-<tr><td class="small">18 Nov 2026, 19:07 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-18T19:07:00+00:00" style="white-space:nowrap">Nov 18, 2026 · 19:07 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">18 Nov 2026, 18:34 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-18T18:34:00+00:00" style="white-space:nowrap">Nov 18, 2026 · 18:34 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">18 Nov 2026, 18:19 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-18T18:19:00+00:00" style="white-space:nowrap">Nov 18, 2026 · 18:19 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">sample history</td></tr>
-<tr><td class="small">18 Nov 2026, 17:12 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-18T17:12:00+00:00" style="white-space:nowrap">Nov 18, 2026 · 17:12 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a></td><td class="small">Casey Vance</td><td class="small">sample history</td></tr>
-<tr><td class="small">18 Nov 2026, 16:16 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-18T16:16:00+00:00" style="white-space:nowrap">Nov 18, 2026 · 16:16 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a></td><td class="small">Casey Vance</td><td class="small">sample history</td></tr>
-<tr><td class="small">18 Nov 2026, 13:28 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-18T13:28:00+00:00" style="white-space:nowrap">Nov 18, 2026 · 13:28 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a></td><td class="small">Casey Vance</td><td class="small">sample history</td></tr>
-<tr><td class="small">18 Nov 2026, 13:16 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-18T13:16:00+00:00" style="white-space:nowrap">Nov 18, 2026 · 13:16 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">sample history</td></tr>
-<tr><td class="small">17 Nov 2026, 19:24 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-17T19:24:00+00:00" style="white-space:nowrap">Nov 17, 2026 · 19:24 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">17 Nov 2026, 18:56 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-17T18:56:00+00:00" style="white-space:nowrap">Nov 17, 2026 · 18:56 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">17 Nov 2026, 13:57 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-17T13:57:00+00:00" style="white-space:nowrap">Nov 17, 2026 · 13:57 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">17 Nov 2026, 13:49 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-17T13:49:00+00:00" style="white-space:nowrap">Nov 17, 2026 · 13:49 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a></td><td class="small">Casey Vance</td><td class="small">sample history</td></tr>
-<tr><td class="small">17 Nov 2026, 13:48 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-17T13:48:00+00:00" style="white-space:nowrap">Nov 17, 2026 · 13:48 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-8.html">Liberty Concrete Partners</a></td><td class="small">Jamie Brook</td><td class="small">sample history</td></tr>
-<tr><td class="small">17 Nov 2026, 13:42 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-17T13:42:00+00:00" style="white-space:nowrap">Nov 17, 2026 · 13:42 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">17 Nov 2026, 13:18 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-17T13:18:00+00:00" style="white-space:nowrap">Nov 17, 2026 · 13:18 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">17 Nov 2026, 13:11 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-17T13:11:00+00:00" style="white-space:nowrap">Nov 17, 2026 · 13:11 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">16 Nov 2026, 21:57 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-16T21:57:00+00:00" style="white-space:nowrap">Nov 16, 2026 · 21:57 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">16 Nov 2026, 20:49 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-16T20:49:00+00:00" style="white-space:nowrap">Nov 16, 2026 · 20:49 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">sample history</td></tr>
-<tr><td class="small">16 Nov 2026, 20:37 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-16T20:37:00+00:00" style="white-space:nowrap">Nov 16, 2026 · 20:37 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">16 Nov 2026, 20:22 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-16T20:22:00+00:00" style="white-space:nowrap">Nov 16, 2026 · 20:22 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">16 Nov 2026, 16:24 UTC</td><td>Lily</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-11-16T16:24:00+00:00" style="white-space:nowrap">Nov 16, 2026 · 16:24 UTC</td><td>Lily</td><td><span class="badge neg">inbound</span></td>
 <td class="small">content download</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">16 Nov 2026, 15:53 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-16T15:53:00+00:00" style="white-space:nowrap">Nov 16, 2026 · 15:53 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">16 Nov 2026, 13:43 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-16T13:43:00+00:00" style="white-space:nowrap">Nov 16, 2026 · 13:43 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">16 Nov 2026, 13:33 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-16T13:33:00+00:00" style="white-space:nowrap">Nov 16, 2026 · 13:33 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">16 Nov 2026, 13:24 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-16T13:24:00+00:00" style="white-space:nowrap">Nov 16, 2026 · 13:24 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">16 Nov 2026, 13:00 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-16T13:00:00+00:00" style="white-space:nowrap">Nov 16, 2026 · 13:00 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">14 Nov 2026, 15:56 UTC</td><td>Kalpesh</td><td><span class="pill">community</span></td>
+<tr><td class="small" data-v="2026-11-14T15:56:00+00:00" style="white-space:nowrap">Nov 14, 2026 · 15:56 UTC</td><td>Kalpesh</td><td><span class="badge ">community</span></td>
 <td class="small">joined</td>
 <td><a href="accounts-18.html">Blue Hill Electrical</a></td><td class="small">Cameron Yardley</td><td class="small">Northeast Contractors Owners Circle (sample)</td></tr>
-<tr><td class="small">13 Nov 2026, 21:28 UTC</td><td>Lily</td><td><span class="pill">meeting</span></td>
+<tr><td class="small" data-v="2026-11-13T21:28:00+00:00" style="white-space:nowrap">Nov 13, 2026 · 21:28 UTC</td><td>Lily</td><td><span class="badge pos">meeting</span></td>
 <td class="small">booked</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">13 Nov 2026, 19:04 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-13T19:04:00+00:00" style="white-space:nowrap">Nov 13, 2026 · 19:04 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">13 Nov 2026, 18:57 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-13T18:57:00+00:00" style="white-space:nowrap">Nov 13, 2026 · 18:57 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a></td><td class="small">Casey Vance</td><td class="small">sample history</td></tr>
-<tr><td class="small">13 Nov 2026, 17:48 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-13T17:48:00+00:00" style="white-space:nowrap">Nov 13, 2026 · 17:48 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: meeting booked</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">13 Nov 2026, 17:17 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-13T17:17:00+00:00" style="white-space:nowrap">Nov 13, 2026 · 17:17 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">13 Nov 2026, 16:08 UTC</td><td>Lily</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-11-13T16:08:00+00:00" style="white-space:nowrap">Nov 13, 2026 · 16:08 UTC</td><td>Lily</td><td><span class="badge neg">inbound</span></td>
 <td class="small">content download</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">13 Nov 2026, 15:04 UTC</td><td>Kalpesh</td><td><span class="pill">community</span></td>
+<tr><td class="small" data-v="2026-11-13T15:04:00+00:00" style="white-space:nowrap">Nov 13, 2026 · 15:04 UTC</td><td>Kalpesh</td><td><span class="badge ">community</span></td>
 <td class="small">joined</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">Northeast Contractors Owners Circle (sample)</td></tr>
-<tr><td class="small">13 Nov 2026, 14:24 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-13T14:24:00+00:00" style="white-space:nowrap">Nov 13, 2026 · 14:24 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">13 Nov 2026, 13:47 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-13T13:47:00+00:00" style="white-space:nowrap">Nov 13, 2026 · 13:47 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">13 Nov 2026, 13:47 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-13T13:47:00+00:00" style="white-space:nowrap">Nov 13, 2026 · 13:47 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">13 Nov 2026, 13:27 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-13T13:27:00+00:00" style="white-space:nowrap">Nov 13, 2026 · 13:27 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-11.html">Riverbend Contractors</a></td><td class="small">Rowan Whitcomb</td><td class="small">sample history</td></tr>
-<tr><td class="small">13 Nov 2026, 13:21 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-13T13:21:00+00:00" style="white-space:nowrap">Nov 13, 2026 · 13:21 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a></td><td class="small">Casey Vance</td><td class="small">sample history</td></tr>
-<tr><td class="small">13 Nov 2026, 13:18 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-13T13:18:00+00:00" style="white-space:nowrap">Nov 13, 2026 · 13:18 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">12 Nov 2026, 21:45 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-12T21:45:00+00:00" style="white-space:nowrap">Nov 12, 2026 · 21:45 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">12 Nov 2026, 20:35 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-12T20:35:00+00:00" style="white-space:nowrap">Nov 12, 2026 · 20:35 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">12 Nov 2026, 19:56 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-12T19:56:00+00:00" style="white-space:nowrap">Nov 12, 2026 · 19:56 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">12 Nov 2026, 18:17 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-12T18:17:00+00:00" style="white-space:nowrap">Nov 12, 2026 · 18:17 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">12 Nov 2026, 15:09 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-12T15:09:00+00:00" style="white-space:nowrap">Nov 12, 2026 · 15:09 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">sample history</td></tr>
-<tr><td class="small">12 Nov 2026, 13:44 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-12T13:44:00+00:00" style="white-space:nowrap">Nov 12, 2026 · 13:44 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">12 Nov 2026, 13:35 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-12T13:35:00+00:00" style="white-space:nowrap">Nov 12, 2026 · 13:35 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">12 Nov 2026, 13:24 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-12T13:24:00+00:00" style="white-space:nowrap">Nov 12, 2026 · 13:24 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">12 Nov 2026, 13:06 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-12T13:06:00+00:00" style="white-space:nowrap">Nov 12, 2026 · 13:06 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Nov 2026, 19:11 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-11T19:11:00+00:00" style="white-space:nowrap">Nov 11, 2026 · 19:11 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Nov 2026, 17:42 UTC</td><td>Kalpesh</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-11-11T17:42:00+00:00" style="white-space:nowrap">Nov 11, 2026 · 17:42 UTC</td><td>Kalpesh</td><td><span class="badge neg">inbound</span></td>
 <td class="small">community event</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">Owners Circle: Roundtable: closing the month faster</td></tr>
-<tr><td class="small">11 Nov 2026, 17:32 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-11T17:32:00+00:00" style="white-space:nowrap">Nov 11, 2026 · 17:32 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Nov 2026, 17:21 UTC</td><td>Kalpesh</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-11-11T17:21:00+00:00" style="white-space:nowrap">Nov 11, 2026 · 17:21 UTC</td><td>Kalpesh</td><td><span class="badge neg">inbound</span></td>
 <td class="small">community event</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">Owners Circle: Roundtable: closing the month faster</td></tr>
-<tr><td class="small">11 Nov 2026, 17:12 UTC</td><td>Kalpesh</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-11-11T17:12:00+00:00" style="white-space:nowrap">Nov 11, 2026 · 17:12 UTC</td><td>Kalpesh</td><td><span class="badge neg">inbound</span></td>
 <td class="small">community event</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">Owners Circle: Roundtable: closing the month faster</td></tr>
-<tr><td class="small">11 Nov 2026, 15:21 UTC</td><td>Kalpesh</td><td><span class="pill">community</span></td>
+<tr><td class="small" data-v="2026-11-11T15:21:00+00:00" style="white-space:nowrap">Nov 11, 2026 · 15:21 UTC</td><td>Kalpesh</td><td><span class="badge ">community</span></td>
 <td class="small">joined</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">HVAC and Home Services Owners Group (sample)</td></tr>
-<tr><td class="small">11 Nov 2026, 13:53 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-11T13:53:00+00:00" style="white-space:nowrap">Nov 11, 2026 · 13:53 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Nov 2026, 13:51 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-11T13:51:00+00:00" style="white-space:nowrap">Nov 11, 2026 · 13:51 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Nov 2026, 13:34 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-11T13:34:00+00:00" style="white-space:nowrap">Nov 11, 2026 · 13:34 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Nov 2026, 13:21 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-11T13:21:00+00:00" style="white-space:nowrap">Nov 11, 2026 · 13:21 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Nov 2026, 13:20 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-11T13:20:00+00:00" style="white-space:nowrap">Nov 11, 2026 · 13:20 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">11 Nov 2026, 13:07 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-11T13:07:00+00:00" style="white-space:nowrap">Nov 11, 2026 · 13:07 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: not now</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Nov 2026, 21:29 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-10T21:29:00+00:00" style="white-space:nowrap">Nov 10, 2026 · 21:29 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Nov 2026, 20:28 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-10T20:28:00+00:00" style="white-space:nowrap">Nov 10, 2026 · 20:28 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Nov 2026, 19:17 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-10T19:17:00+00:00" style="white-space:nowrap">Nov 10, 2026 · 19:17 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Nov 2026, 18:24 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-10T18:24:00+00:00" style="white-space:nowrap">Nov 10, 2026 · 18:24 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Nov 2026, 15:53 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-10T15:53:00+00:00" style="white-space:nowrap">Nov 10, 2026 · 15:53 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Nov 2026, 13:25 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-10T13:25:00+00:00" style="white-space:nowrap">Nov 10, 2026 · 13:25 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-8.html">Liberty Concrete Partners</a></td><td class="small">Jamie Brook</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Nov 2026, 13:10 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-10T13:10:00+00:00" style="white-space:nowrap">Nov 10, 2026 · 13:10 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-8.html">Liberty Concrete Partners</a></td><td class="small">Jamie Brook</td><td class="small">sample history</td></tr>
-<tr><td class="small">10 Nov 2026, 13:03 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-10T13:03:00+00:00" style="white-space:nowrap">Nov 10, 2026 · 13:03 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Nov 2026, 18:02 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-09T18:02:00+00:00" style="white-space:nowrap">Nov 9, 2026 · 18:02 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-5.html">Tri-County HVAC Services</a></td><td class="small">Riley Ellery</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Nov 2026, 17:56 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-09T17:56:00+00:00" style="white-space:nowrap">Nov 9, 2026 · 17:56 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Nov 2026, 16:22 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-09T16:22:00+00:00" style="white-space:nowrap">Nov 9, 2026 · 16:22 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-8.html">Liberty Concrete Partners</a></td><td class="small">Jamie Brook</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Nov 2026, 16:04 UTC</td><td>Lily</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-11-09T16:04:00+00:00" style="white-space:nowrap">Nov 9, 2026 · 16:04 UTC</td><td>Lily</td><td><span class="badge neg">inbound</span></td>
 <td class="small">diagnostic</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Nov 2026, 15:30 UTC</td><td>Kalpesh</td><td><span class="pill">community</span></td>
+<tr><td class="small" data-v="2026-11-09T15:30:00+00:00" style="white-space:nowrap">Nov 9, 2026 · 15:30 UTC</td><td>Kalpesh</td><td><span class="badge ">community</span></td>
 <td class="small">joined</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">Northeast Contractors Owners Circle (sample)</td></tr>
-<tr><td class="small">09 Nov 2026, 15:21 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-09T15:21:00+00:00" style="white-space:nowrap">Nov 9, 2026 · 15:21 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Nov 2026, 15:13 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-09T15:13:00+00:00" style="white-space:nowrap">Nov 9, 2026 · 15:13 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Nov 2026, 14:38 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-09T14:38:00+00:00" style="white-space:nowrap">Nov 9, 2026 · 14:38 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Nov 2026, 13:43 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-09T13:43:00+00:00" style="white-space:nowrap">Nov 9, 2026 · 13:43 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Nov 2026, 13:32 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-09T13:32:00+00:00" style="white-space:nowrap">Nov 9, 2026 · 13:32 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-16.html">Metro Glass &amp; Glazing</a></td><td class="small">Finley Jessup</td><td class="small">sample history</td></tr>
-<tr><td class="small">09 Nov 2026, 13:13 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-09T13:13:00+00:00" style="white-space:nowrap">Nov 9, 2026 · 13:13 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">06 Nov 2026, 21:35 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-06T21:35:00+00:00" style="white-space:nowrap">Nov 6, 2026 · 21:35 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke: interested</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">06 Nov 2026, 21:21 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-06T21:21:00+00:00" style="white-space:nowrap">Nov 6, 2026 · 21:21 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">06 Nov 2026, 20:14 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-06T20:14:00+00:00" style="white-space:nowrap">Nov 6, 2026 · 20:14 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">06 Nov 2026, 19:45 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-06T19:45:00+00:00" style="white-space:nowrap">Nov 6, 2026 · 19:45 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">06 Nov 2026, 18:39 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-06T18:39:00+00:00" style="white-space:nowrap">Nov 6, 2026 · 18:39 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">06 Nov 2026, 16:02 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-06T16:02:00+00:00" style="white-space:nowrap">Nov 6, 2026 · 16:02 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">06 Nov 2026, 15:45 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-06T15:45:00+00:00" style="white-space:nowrap">Nov 6, 2026 · 15:45 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">06 Nov 2026, 15:44 UTC</td><td>Kalpesh</td><td><span class="pill">community</span></td>
+<tr><td class="small" data-v="2026-11-06T15:44:00+00:00" style="white-space:nowrap">Nov 6, 2026 · 15:44 UTC</td><td>Kalpesh</td><td><span class="badge ">community</span></td>
 <td class="small">joined</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">Northeast Contractors Owners Circle (sample)</td></tr>
-<tr><td class="small">06 Nov 2026, 13:48 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-06T13:48:00+00:00" style="white-space:nowrap">Nov 6, 2026 · 13:48 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-7.html">Summit Roofing Co.</a></td><td class="small">Taylor Sutter</td><td class="small">sample history</td></tr>
-<tr><td class="small">06 Nov 2026, 13:33 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-06T13:33:00+00:00" style="white-space:nowrap">Nov 6, 2026 · 13:33 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-9.html">Pioneer Climate Systems</a></td><td class="small">Quinn Ingram</td><td class="small">sample history</td></tr>
-<tr><td class="small">05 Nov 2026, 15:27 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-05T15:27:00+00:00" style="white-space:nowrap">Nov 5, 2026 · 15:27 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">05 Nov 2026, 14:08 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-05T14:08:00+00:00" style="white-space:nowrap">Nov 5, 2026 · 14:08 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">sample history</td></tr>
-<tr><td class="small">05 Nov 2026, 13:53 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-05T13:53:00+00:00" style="white-space:nowrap">Nov 5, 2026 · 13:53 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">05 Nov 2026, 13:49 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-05T13:49:00+00:00" style="white-space:nowrap">Nov 5, 2026 · 13:49 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">05 Nov 2026, 13:20 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-05T13:20:00+00:00" style="white-space:nowrap">Nov 5, 2026 · 13:20 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-14.html">Northfield Paving</a></td><td class="small">Parker Tremont</td><td class="small">sample history</td></tr>
-<tr><td class="small">05 Nov 2026, 13:17 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-05T13:17:00+00:00" style="white-space:nowrap">Nov 5, 2026 · 13:17 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Spoke to someone else (gatekeeper)</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">05 Nov 2026, 13:10 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-05T13:10:00+00:00" style="white-space:nowrap">Nov 5, 2026 · 13:10 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-2.html">Harborline Builders</a></td><td class="small">Morgan Hollis</td><td class="small">sample history</td></tr>
-<tr><td class="small">04 Nov 2026, 20:00 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-04T20:00:00+00:00" style="white-space:nowrap">Nov 4, 2026 · 20:00 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Left a voicemail</td>
 <td><a href="accounts-13.html">Bayside Restoration Group</a></td><td class="small">Hayden Marlow</td><td class="small">sample history</td></tr>
-<tr><td class="small">04 Nov 2026, 16:34 UTC</td><td>Lily</td><td><span class="pill">inbound</span></td>
+<tr><td class="small" data-v="2026-11-04T16:34:00+00:00" style="white-space:nowrap">Nov 4, 2026 · 16:34 UTC</td><td>Lily</td><td><span class="badge neg">inbound</span></td>
 <td class="small">content download</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">04 Nov 2026, 13:47 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-04T13:47:00+00:00" style="white-space:nowrap">Nov 4, 2026 · 13:47 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-15.html">Cedar Ridge Home Services</a></td><td class="small">Emerson Calder</td><td class="small">sample history</td></tr>
-<tr><td class="small">04 Nov 2026, 13:29 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-04T13:29:00+00:00" style="white-space:nowrap">Nov 4, 2026 · 13:29 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-3.html">Granite State Electric</a></td><td class="small">Jordan Oakes</td><td class="small">sample history</td></tr>
-<tr><td class="small">04 Nov 2026, 13:22 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-04T13:22:00+00:00" style="white-space:nowrap">Nov 4, 2026 · 13:22 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-12.html">Ironwood Framing</a></td><td class="small">Skyler Fairbanks</td><td class="small">sample history</td></tr>
-<tr><td class="small">04 Nov 2026, 13:19 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-04T13:19:00+00:00" style="white-space:nowrap">Nov 4, 2026 · 13:19 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Reese Pemberton</td><td class="small">sample history</td></tr>
-<tr><td class="small">04 Nov 2026, 13:12 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-04T13:12:00+00:00" style="white-space:nowrap">Nov 4, 2026 · 13:12 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a></td><td class="small">Casey Vance</td><td class="small">sample history</td></tr>
-<tr><td class="small">04 Nov 2026, 13:03 UTC</td><td>Engine <span class="pill">auto</span></td><td><span class="pill">email sent</span></td>
+<tr><td class="small" data-v="2026-11-04T13:03:00+00:00" style="white-space:nowrap">Nov 4, 2026 · 13:03 UTC</td><td>Engine <span class="badge ">auto</span></td><td><span class="badge ">email sent</span></td>
 <td class="small">test outbox</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Nov 2026, 21:56 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-03T21:56:00+00:00" style="white-space:nowrap">Nov 3, 2026 · 21:56 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-6.html">Hudson Valley Site Works</a></td><td class="small">Avery Lindqvist</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Nov 2026, 21:52 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-03T21:52:00+00:00" style="white-space:nowrap">Nov 3, 2026 · 21:52 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">No answer</td>
 <td><a href="accounts-4.html">Brightwater Plumbing &amp; Heating</a></td><td class="small">Casey Vance</td><td class="small">sample history</td></tr>
-<tr><td class="small">03 Nov 2026, 21:22 UTC</td><td>Lily</td><td><span class="pill">call</span></td>
+<tr><td class="small" data-v="2026-11-03T21:22:00+00:00" style="white-space:nowrap">Nov 3, 2026 · 21:22 UTC</td><td>Lily</td><td><span class="badge brand">call</span></td>
 <td class="small">Wrong person</td>
 <td><a href="accounts-17.html">Clearview Insulation</a></td><td class="small">Blake Quill</td><td class="small">sample history</td></tr>
 
-</table></div>
+</tbody></table></div></div>
 
-</main>
+    </main>
+  </div>
+</div>
+<script src="app.js" defer></script>
 </body></html>

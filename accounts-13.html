@@ -3,44 +3,56 @@
 <title>Bayside Restoration Group · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
 <body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
 
-<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
-
-<header>
-  <span class="brand">CFOLogic GTM CRM</span>
-  
-  <nav>
-    <a href="index.html" class="">Dashboard</a>
-    <a href="calls.html" class="">Call list</a>
-    <a href="approvals.html" class="">Approvals</a>
-    <a href="pipeline.html" class="">Pipeline</a>
-    <a href="accounts.html" class="on">Companies</a>
-    <a href="activity.html" class="">Activity</a>
-    <span class="navsep">|</span>
-    <a href="newsletter.html" class="">Newsletter</a>
-    <a href="communities.html" class="">Communities</a>
-    <a href="landing-pages.html" class="">Landing pages</a>
-    <a href="case-studies.html" class="">Case studies</a>
-    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
-    <a href="settings.html" class="">Settings</a>
-  </nav>
-  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
-    <span>Kalpesh <span class="pill">Admin</span></span>
-    <button class="ghost small-btn">Log out</button>
-  </form>
-</header>
-<main>
 
 
+<div class="shell">
+  <aside class="side" aria-label="Main navigation">
+    <div class="brand"><span class="mark">C</span><span>CFOLogic GTM<small>Pipeline CRM</small></span></div>
+    <div class="navgroup">Work</div>
+    <a class="nav" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span>Dashboard</span></a>
+    <a class="nav" href="calls.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span>Call list</span><span class="count" title="4 waiting">4</span></a>
+    <a class="nav" href="approvals.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span>Approvals</span><span class="count" title="6 waiting">6</span></a>
+    <a class="nav" href="pipeline.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="11" rx="1"/><rect x="17" y="4" width="4" height="7" rx="1"/></svg><span>Pipeline</span></a>
+    <a class="nav on" href="accounts.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg><span>Companies</span></a>
+    <a class="nav" href="activity.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Activity</span></a>
+    <div class="navgroup">Nurture</div>
+    <a class="nav" href="newsletter.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Newsletter</span></a>
+    <a class="nav" href="communities.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15 14a5 5 0 016 6"/></svg><span>Communities</span></a>
+    <a class="nav" href="landing-pages.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg><span>Landing pages</span></a>
+    <a class="nav" href="case-studies.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><span>Case studies</span></a>
+    <div class="navgroup">Admin</div>
+    <a class="nav" href="engine.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span>Engine</span></a>
+    <a class="nav" href="settings.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><span>Settings</span></a>
+    <div class="me">
+      <span class="avatar" aria-hidden="true">K</span>
+      <span>Kalpesh<br><span class="xs muted">Admin</span></span>
+      <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" data-no-busy><button class="ghost sm" title="Log out">Log out</button></form>
+    </div>
+  </aside>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="mainwrap">
+    <div class="topbar">
+      <button class="ghost sm" type="button" data-nav-toggle aria-label="Open menu">☰ Menu</button>
+      <span class="strong">CFOLogic GTM</span>
+      <span class="avatar" style="margin-left:auto" title="Kalpesh">K</span>
+    </div>
+    
+    <div class="banner"><b>Test mode (dry run).</b> Nothing leaves this system: emails go to the Outbox and the newsletter is export-only. Records marked <span class="badge sample">sample</span> are made up for the demo.</div>
+    
+    <main>
+    
+    
+    
 
-<div class="row" style="justify-content:space-between">
-  <h1>Bayside Restoration Group <span class="pill lane-nur">Nurture</span>
-  <span class="pill">Problem Aware</span> <span class="pill">Signal found</span> <span class="pill">priority 95</span>
-  <span class="pill warn">made-up sample company</span></h1>
+<div class="ph">
+  <div>
+    <div class="crumb"><a href="accounts.html">Companies</a> /</div>
+    <h1>Bayside Restoration Group</h1>
+    <div class="row" style="margin-top:8px"><span class="badge dot lane-nur">Nurture</span><span class="badge brand">Problem Aware</span><span class="badge ">Signal found</span><span class="badge" title="Fit + signals + intent">priority <b class="tnum">95</b></span><span class="badge sample">made-up sample company</span>
+    </div>
+    <div class="sub">Construction - restoration · New Haven, Connecticut · about 150 employees · <a href="https://bayside-restoration-group.example">bayside-restoration-group.example</a></div>
+  </div>
 </div>
-<p class="muted" style="margin-top:-8px">Construction - restoration · New Haven, Connecticut · about 150 employees · <a href="https://bayside-restoration-group.example">bayside-restoration-group.example</a>
-
-
-</p>
 
 <div class="two">
 <div>
@@ -52,55 +64,57 @@
     <label>Person</label><select name="contact_id"><option value="13">Hayden Marlow (CFO)</option></select>
     <label>Outcome</label><select name="outcome"><option value="no_answer">No answer</option><option value="voicemail">Left a voicemail</option><option value="gatekeeper">Spoke to someone else (gatekeeper)</option><option value="interested">Spoke: interested</option><option value="meeting_booked">Spoke: meeting booked</option><option value="not_now">Spoke: not now</option><option value="wrong_person">Wrong person</option><option value="not_interested">Spoke: not interested</option><option value="do_not_call">Asked us not to contact them</option><option value="bad_number">Wrong or dead number</option></select>
     <label>Notes</label><textarea name="notes"></textarea>
-    <div class="row" style="margin-top:6px">
-      <div style="flex:1"><label>Next step agreed</label><select name="next_step_id"><option value="">none</option><option value="NS-FFIS">Free Finance Function Impact Score (15-minute diagnostic)</option><option value="NS-PRIORITY">Call: first-90-days priority assessment</option><option value="NS-PILOT">Call to scope a paid pilot on one initiative</option></select></div>
-      <div style="flex:1"><label>Follow up on</label><input type="date" name="follow_up_at"></div>
-    </div><br><button class="ghost">Save call</button>
+    <div class="formgrid">
+      <div><label>Next step agreed</label><select name="next_step_id"><option value="">none</option><option value="NS-FFIS">Free Finance Function Impact Score (15-minute diagnostic)</option><option value="NS-PRIORITY">Call: first-90-days priority assessment</option><option value="NS-PILOT">Call to scope a paid pilot on one initiative</option></select></div>
+      <div><label>Follow up on</label><input type="date" name="follow_up_at"></div>
+    </div><div class="row" style="margin-top:12px"><button class="ghost">Save call</button></div>
   </form>
 </div>
 
 
 <div class="card">
   <h2>Brief</h2>
-  <p class="muted">No brief yet. It is written after the company is shortlisted.</p>
+  <div class="empty"><b>No brief yet</b>It is written after the company is shortlisted.</div>
 </div>
 
 <div class="card">
   <h2>Emails</h2>
   
   
-  <p class="muted">No email yet.</p>
+  <div class="empty"><b>No email yet</b>Drafts appear after the company is accepted.</div>
 </div>
 </div>
 
 <div>
 <div class="card">
   <h2>Why now</h2>
-  <p class="small" style="margin:4px 0"><span class="pill">PE-owned or new platform company</span><br>Acquired by a private equity firm as a platform company (sample press release) <span class="muted">· found 39 days ago</span></p>
+  <p class="small" style="margin:4px 0"><span class="badge brand">PE-owned or new platform company</span><br>Acquired by a private equity firm as a platform company (sample press release) <span class="muted">· found 39 days ago</span></p>
   
   <details><summary class="small">Add a signal you found (job post, news, PE deal, loan)</summary>
   <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/accounts/13/signal">
     <label>Type</label><select name="signal_id"><option value="SIG-NEWCFO">New CFO or finance head in the last 6 months</option><option value="SIG-JOBPOST">Finance job (controller / senior accountant / FP&amp;A) open 30+ days</option><option value="SIG-ERP">ERP change (NetSuite or similar named in job posts)</option><option value="SIG-PE">PE-owned or new platform company</option><option value="SIG-MULTI">Multi-entity growth or acquisition</option><option value="SIG-DEBT">Debt raise or lender covenants</option></select>
     <label>What you saw</label><input name="evidence" required placeholder="e.g. Senior Staff Accountant job, re-posted on ZipRecruiter">
     <label>Link (optional)</label><input name="url">
-    <label>Posted or seen on (optional; freshness counts from this date)</label><input type="date" name="seen_on"><br><br><button class="ghost">Add signal</button>
+    <label>Posted or seen on (optional; freshness counts from this date)</label><input type="date" name="seen_on"><div class="row" style="margin-top:12px"><button class="ghost">Add signal</button></div>
   </form></details>
 </div>
 
-<div class="card"><h2>Scorecard</h2>
-<div class="scorecard mini">
-  <div class="sc"><div class="sc-label">Fit</div><div class="sc-num">50 <span class="muted">/ 50</span></div></div>
-  <div class="sc"><div class="sc-label">Signals</div><div class="sc-num">25 <span class="muted">/ 50</span></div></div>
-  <div class="sc"><div class="sc-label">Intent</div><div class="sc-num">20 <span class="muted">/ 100</span></div></div>
-  <div class="sc ok"><div class="sc-label">Priority</div><div class="sc-num">95</div></div>
+<div class="card"><div class="card-h"><h2>Priority score</h2><span class="hint">Fit + signals + intent</span></div>
+<div class="row" style="align-items:baseline;gap:6px"><span class="tnum" style="font-size:30px;font-weight:650;letter-spacing:-.02em">95</span><span class="muted">/ 200</span></div>
+
+<div class="score-split" title="Fit 50 · Signals 25 · Intent 20"><i class="f" style="width:25.0%"></i><i class="s" style="width:12.5%"></i><i class="t" style="width:10.0%"></i></div>
+<div class="scorecard mini" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+  <div class="sc"><div class="sc-label"><i style="display:inline-block;width:8px;height:8px;border-radius:2px;background:#94a3b8"></i> Fit</div><div class="sc-num">50 <span class="muted">/ 50</span></div></div>
+  <div class="sc"><div class="sc-label"><i style="display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--brand)"></i> Signals</div><div class="sc-num">25 <span class="muted">/ 50</span></div></div>
+  <div class="sc"><div class="sc-label"><i style="display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--pos)"></i> Intent</div><div class="sc-num">20 <span class="muted">/ 100</span></div></div>
 </div>
-<p class="small">size +15 · state +10 · industry +15 · title +10 · PE-owned or new platform company +25.0 · </p>
+<p class="xs muted" style="margin-top:10px">size +15 · state +10 · industry +15 · title +10 · PE-owned or new platform company +25.0 · </p>
 <p class="small muted">Awareness: <b>Problem Aware</b>. Not ready yet: newsletter (if opted in) and communities, rechecked weekly.</p>
 </div>
 
 <div class="card"><h2>Inbound</h2>
-<p class="small" style="margin:4px 0"><span class="pill ok">Attended a community roundtable or event</span><br>Hayden Marlow · Owners Circle: Roundtable: cash flow on long jobs <span class="muted">· community: Northeast Contractors Owners Circle (sample) · 4 days ago</span></p>
-<p class="small" style="margin:4px 0"><span class="pill ok">Attended a community roundtable or event</span><br>Hayden Marlow · Owners Circle: Roundtable: closing the month faster <span class="muted">· community: Northeast Contractors Owners Circle (sample) · 32 days ago</span></p>
+<p class="small" style="margin:4px 0"><span class="badge pos">Attended a community roundtable or event</span><br>Hayden Marlow · Owners Circle: Roundtable: cash flow on long jobs <span class="muted">· community: Northeast Contractors Owners Circle (sample) · 4 days ago</span></p>
+<p class="small" style="margin:4px 0"><span class="badge pos">Attended a community roundtable or event</span><br>Hayden Marlow · Owners Circle: Roundtable: closing the month faster <span class="muted">· community: Northeast Contractors Owners Circle (sample) · 32 days ago</span></p>
 
 <h3>Communities and newsletter</h3>
 <p class="small" style="margin:2px 0">Hayden is in <b>Northeast Contractors Owners Circle (sample)</b></p>
@@ -108,8 +122,8 @@
 </div>
 
 <div class="card"><h2>People</h2>
-<p class="small" style="margin:6px 0"><b>Hayden Marlow</b>, CFO <span class="pill">champion</span><br>
-hayden.marlow@bayside-restoration-group.example <span class="pill ok">verified</span> · +1 555-0212-6209
+<p class="small" style="margin:6px 0"><b>Hayden Marlow</b>, CFO <span class="badge ">champion</span><br>
+hayden.marlow@bayside-restoration-group.example <span class="badge pos">verified</span> · +1 555-0212-6209
 
 <br><span class="muted">source: sample data</span></p>
 </div>
@@ -122,43 +136,46 @@ hayden.marlow@bayside-restoration-group.example <span class="pill ok">verified</
   <label>What</label><select name="kind"><option value="meeting">Meeting</option><option value="email_sent">Email sent by hand</option><option value="community">Community</option><option value="note">Note</option></select>
   <label>Person</label><select name="contact_id"><option value="">-</option><option value="13">Hayden Marlow</option></select>
   <label>Outcome (for a meeting: booked, held or no-show)</label><input name="outcome" placeholder="e.g. booked">
-  <label>Notes</label><textarea name="notes"></textarea><br><button class="ghost">Log it</button>
+  <label>Notes</label><textarea name="notes"></textarea><div class="row" style="margin-top:12px"><button class="ghost">Log it</button></div>
 </form></details>
-<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Hayden · Engine · <span class="muted">11 Dec 2026, 13:40 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>no answer</b> · Hayden · Lily · <span class="muted">10 Dec 2026, 18:17 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">inbound</span> <b>community event</b> · Hayden · Kalpesh · <span class="muted">09 Dec 2026, 17:07 UTC</span><br>Owners Circle: Roundtable: cash flow on long jobs</p>
-<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Hayden · Engine · <span class="muted">09 Dec 2026, 13:41 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>no answer</b> · Hayden · Lily · <span class="muted">01 Dec 2026, 14:47 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">meeting</span> <b>booked</b> · Hayden · Lily · <span class="muted">30 Nov 2026, 21:26 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>meeting booked</b> · Hayden · Lily · <span class="muted">30 Nov 2026, 13:33 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Hayden · Engine · <span class="muted">23 Nov 2026, 13:00 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>voicemail</b> · Hayden · Lily · <span class="muted">16 Nov 2026, 21:57 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Hayden · Engine · <span class="muted">16 Nov 2026, 13:43 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Hayden · Engine · <span class="muted">13 Nov 2026, 13:18 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">inbound</span> <b>community event</b> · Hayden · Kalpesh · <span class="muted">11 Nov 2026, 17:21 UTC</span><br>Owners Circle: Roundtable: closing the month faster</p>
-<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Hayden · Engine · <span class="muted">11 Nov 2026, 13:34 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">inbound</span> <b>diagnostic</b> · Hayden · Lily · <span class="muted">09 Nov 2026, 16:04 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>gatekeeper</b> · Hayden · Lily · <span class="muted">09 Nov 2026, 15:21 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">community</span> <b>joined</b> · Hayden · Kalpesh · <span class="muted">06 Nov 2026, 15:44 UTC</span><br>Northeast Contractors Owners Circle (sample)</p>
-<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Hayden · Engine · <span class="muted">05 Nov 2026, 13:49 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">call</span> <b>voicemail</b> · Hayden · Lily · <span class="muted">04 Nov 2026, 20:00 UTC</span><br>sample history</p>
-<p class="small" style="margin:4px 0"><span class="pill">email sent</span> <b>test outbox</b> · Hayden · Engine · <span class="muted">02 Nov 2026, 13:56 UTC</span><br>sample history</p>
-
+<ul class="feed"><li><span class="ico email_sent">E</span><span class="what">Email sent: <b>test outbox</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Engine</span></span><span class="when" title="Dec 11, 2026 · 13:40 UTC">2 days ago</span></li>
+<li><span class="ico call">C</span><span class="what">Call: <b>no answer</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Lily</span></span><span class="when" title="Dec 10, 2026 · 18:17 UTC">3 days ago</span></li>
+<li><span class="ico inbound">IN</span><span class="what">Inbound: <b>community event</b> · Hayden<span class="sub">Owners Circle: Roundtable: cash flow on long jobs</span><span class="sub xs faint">Kalpesh</span></span><span class="when" title="Dec 9, 2026 · 17:07 UTC">4 days ago</span></li>
+<li><span class="ico email_sent">E</span><span class="what">Email sent: <b>test outbox</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Engine</span></span><span class="when" title="Dec 9, 2026 · 13:41 UTC">4 days ago</span></li>
+<li><span class="ico call">C</span><span class="what">Call: <b>no answer</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Lily</span></span><span class="when" title="Dec 1, 2026 · 14:47 UTC">12 days ago</span></li>
+<li><span class="ico meeting">M</span><span class="what">Meeting: <b>booked</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Lily</span></span><span class="when" title="Nov 30, 2026 · 21:26 UTC">13 days ago</span></li>
+<li><span class="ico call">C</span><span class="what">Call: <b>meeting booked</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Lily</span></span><span class="when" title="Nov 30, 2026 · 13:33 UTC">13 days ago</span></li>
+<li><span class="ico email_sent">E</span><span class="what">Email sent: <b>test outbox</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Engine</span></span><span class="when" title="Nov 23, 2026 · 13:00 UTC">20 days ago</span></li>
+<li><span class="ico call">C</span><span class="what">Call: <b>voicemail</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Lily</span></span><span class="when" title="Nov 16, 2026 · 21:57 UTC">27 days ago</span></li>
+<li><span class="ico email_sent">E</span><span class="what">Email sent: <b>test outbox</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Engine</span></span><span class="when" title="Nov 16, 2026 · 13:43 UTC">27 days ago</span></li>
+<li><span class="ico email_sent">E</span><span class="what">Email sent: <b>test outbox</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Engine</span></span><span class="when" title="Nov 13, 2026 · 13:18 UTC">30 days ago</span></li>
+<li><span class="ico inbound">IN</span><span class="what">Inbound: <b>community event</b> · Hayden<span class="sub">Owners Circle: Roundtable: closing the month faster</span><span class="sub xs faint">Kalpesh</span></span><span class="when" title="Nov 11, 2026 · 17:21 UTC">32 days ago</span></li>
+<li><span class="ico email_sent">E</span><span class="what">Email sent: <b>test outbox</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Engine</span></span><span class="when" title="Nov 11, 2026 · 13:34 UTC">32 days ago</span></li>
+<li><span class="ico inbound">IN</span><span class="what">Inbound: <b>diagnostic</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Lily</span></span><span class="when" title="Nov 9, 2026 · 16:04 UTC">34 days ago</span></li>
+<li><span class="ico call">C</span><span class="what">Call: <b>gatekeeper</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Lily</span></span><span class="when" title="Nov 9, 2026 · 15:21 UTC">34 days ago</span></li>
+<li><span class="ico community">CO</span><span class="what">Community: <b>joined</b> · Hayden<span class="sub">Northeast Contractors Owners Circle (sample)</span><span class="sub xs faint">Kalpesh</span></span><span class="when" title="Nov 6, 2026 · 15:44 UTC">37 days ago</span></li>
+<li><span class="ico email_sent">E</span><span class="what">Email sent: <b>test outbox</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Engine</span></span><span class="when" title="Nov 5, 2026 · 13:49 UTC">38 days ago</span></li>
+<li><span class="ico call">C</span><span class="what">Call: <b>voicemail</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Lily</span></span><span class="when" title="Nov 4, 2026 · 20:00 UTC">39 days ago</span></li>
+<li><span class="ico email_sent">E</span><span class="what">Email sent: <b>test outbox</b> · Hayden<span class="sub">sample history</span><span class="sub xs faint">Engine</span></span><span class="when" title="Nov 2, 2026 · 13:56 UTC">41 days ago</span></li>
+</ul>
 </div>
 
-<div class="card"><h2>Move stage</h2>
+<div class="card"><h2>Move stage</h2><label>Stage</label>
 <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/accounts/13/stage">
 <select name="stage"><option selected>Signal found</option><option >Shortlisted</option><option >Brief ready</option><option >Approved</option><option >Contacted</option><option >Replied</option><option >Meeting booked</option><option >Diagnostic/Trial</option><option >Proposal/Pilot</option><option >Won</option><option >Lost</option><option >Nurture</option></select>
 <label>Note</label><input name="note">
-<label>Loss reason (if Lost)</label><select name="lost_reason"><option value="">-</option><option>need solved</option><option>price-led</option><option>no budget</option><option>timing</option><option>no response</option><option>wrong fit</option><option>other</option></select><br><br>
-<button class="ghost">Save</button></form></div>
+<label>Loss reason (if Lost)</label><select name="lost_reason"><option value="">-</option><option>need solved</option><option>price-led</option><option>no budget</option><option>timing</option><option>no response</option><option>wrong fit</option><option>other</option></select>
+<div class="row" style="margin-top:12px"><button class="ghost">Save</button></div></form></div>
 
 <div class="card"><h2>History</h2>
-<p class="small" style="margin:3px 0">25 Oct 2026, 15:12 UTC · new → <b>Signal found</b> · engine · sample data</p>
+<p class="small" style="margin:3px 0">Oct 25, 2026 · 15:12 UTC · new → <b>Signal found</b> · engine · sample data</p>
 
 </div>
 </div>
 </div>
 
-</main>
+    </main>
+  </div>
+</div>
+<script src="app.js" defer></script>
 </body></html>

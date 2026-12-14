@@ -3,66 +3,91 @@
 <title>Approvals · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
 <body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
 
-<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
 
-<header>
-  <span class="brand">CFOLogic GTM CRM</span>
+
+<div class="shell">
+  <aside class="side" aria-label="Main navigation">
+    <div class="brand"><span class="mark">C</span><span>CFOLogic GTM<small>Pipeline CRM</small></span></div>
+    <div class="navgroup">Work</div>
+    <a class="nav" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span>Dashboard</span></a>
+    <a class="nav" href="calls.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span>Call list</span><span class="count" title="4 waiting">4</span></a>
+    <a class="nav on" href="approvals.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span>Approvals</span><span class="count" title="6 waiting">6</span></a>
+    <a class="nav" href="pipeline.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="11" rx="1"/><rect x="17" y="4" width="4" height="7" rx="1"/></svg><span>Pipeline</span></a>
+    <a class="nav" href="accounts.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg><span>Companies</span></a>
+    <a class="nav" href="activity.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Activity</span></a>
+    <div class="navgroup">Nurture</div>
+    <a class="nav" href="newsletter.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Newsletter</span></a>
+    <a class="nav" href="communities.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15 14a5 5 0 016 6"/></svg><span>Communities</span></a>
+    <a class="nav" href="landing-pages.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg><span>Landing pages</span></a>
+    <a class="nav" href="case-studies.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><span>Case studies</span></a>
+    <div class="navgroup">Admin</div>
+    <a class="nav" href="engine.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span>Engine</span></a>
+    <a class="nav" href="settings.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><span>Settings</span></a>
+    <div class="me">
+      <span class="avatar" aria-hidden="true">K</span>
+      <span>Kalpesh<br><span class="xs muted">Admin</span></span>
+      <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" data-no-busy><button class="ghost sm" title="Log out">Log out</button></form>
+    </div>
+  </aside>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="mainwrap">
+    <div class="topbar">
+      <button class="ghost sm" type="button" data-nav-toggle aria-label="Open menu">☰ Menu</button>
+      <span class="strong">CFOLogic GTM</span>
+      <span class="avatar" style="margin-left:auto" title="Kalpesh">K</span>
+    </div>
+    
+    <div class="banner"><b>Test mode (dry run).</b> Nothing leaves this system: emails go to the Outbox and the newsletter is export-only. Records marked <span class="badge sample">sample</span> are made up for the demo.</div>
+    
+    <main>
+    
+    
+    
+
+<div class="ph">
+  <div>
+    
+    <h1>Approvals</h1>
+    <div class="sub">Nothing goes out without a person saying yes. Companies first, then emails (Lily), then content (Prasad).</div>
+  </div>
   
-  <nav>
-    <a href="index.html" class="">Dashboard</a>
-    <a href="calls.html" class="">Call list</a>
-    <a href="approvals.html" class="on">Approvals</a>
-    <a href="pipeline.html" class="">Pipeline</a>
-    <a href="accounts.html" class="">Companies</a>
-    <a href="activity.html" class="">Activity</a>
-    <span class="navsep">|</span>
-    <a href="newsletter.html" class="">Newsletter</a>
-    <a href="communities.html" class="">Communities</a>
-    <a href="landing-pages.html" class="">Landing pages</a>
-    <a href="case-studies.html" class="">Case studies</a>
-    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
-    <a href="settings.html" class="">Settings</a>
-  </nav>
-  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
-    <span>Kalpesh <span class="pill">Admin</span></span>
-    <button class="ghost small-btn">Log out</button>
-  </form>
-</header>
-<main>
+</div>
 
 
 
-<h1>Approvals</h1>
+<div class="kpis" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+  <a class="kpi secondary" href="#companies"><div class="k-label">1. Companies to accept</div><div class="k-value">1</div><div class="k-foot"><span>Admin or reviewer</span><span class="badge warn">Waiting</span></div></a>
+  <a class="kpi secondary" href="#emails"><div class="k-label">2. Emails to approve</div><div class="k-value">2</div><div class="k-foot"><span>Lily approves</span><span class="badge warn">Waiting</span></div></a>
+  <a class="kpi secondary" href="#content"><div class="k-label">3. Content to review</div><div class="k-value">3</div><div class="k-foot"><span>Prasad reviews</span><span class="badge warn">Waiting</span></div></a>
+</div>
 
-
-
-<div class="card">
-<h2>1. Companies to accept (1)</h2>
+<div class="card" id="companies">
+<div class="card-h"><h2>1. Companies to accept <span class="badge">1</span></h2></div>
 <p class="small muted">Is this company worth pursuing? Accepting lets the engine look up emails (Apollo credits) and write drafts.</p>
 
-<div style="border-top:1px solid #dfe3e8;padding:12px 0">
-  <div class="row"><b><a href="accounts-10.html">Coastal Home Comfort</a></b> <span class="pill">score 75</span>
-  <span class="pill ok">confidence 65%</span>
+<div style="border-top:1px solid var(--line-2);padding:14px 0">
+  <div class="spread"><div class="row"><a href="accounts-10.html" class="strong">Coastal Home Comfort</a><span class="badge ">score 75</span>
+  <span class="badge pos">confidence 65%</span></div>
   <span class="small muted">Portland, Maine · 75 employees</span></div>
-  <p class="small">Coastal Home Comfort is a Construction - HVAC and home services business in Maine with about 75 employees. Why now: Senior Accountant job open 41 days (sample job board listing). Likely pain: finance can&#39;t hire its way to capacity.</p>
-  <p class="small"><span class="pill">Finance can&#39;t hire its way to capacity</span> </p>
+  <p class="small" style="margin-top:8px">Coastal Home Comfort is a Construction - HVAC and home services business in Maine with about 75 employees. Why now: Senior Accountant job open 41 days (sample job board listing). Likely pain: finance can&#39;t hire its way to capacity.</p>
+  <div class="row small"><span class="badge ">Finance can&#39;t hire its way to capacity</span></div>
   
-  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/accounts/10/review" class="row">
-    <input name="note" placeholder="Note (optional, e.g. reason for reject)" style="width:320px">
-    <button name="decision" value="accepted">Accept</button>
+  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/accounts/10/review" class="row" style="margin-top:10px">
+    <input name="note" placeholder="Note (optional, e.g. reason for reject)" style="width:320px;max-width:100%">
+    <button name="decision" value="accepted" class="pos">Accept</button>
     <button name="decision" value="rejected" class="bad">Reject</button>
   </form>
 </div>
 
 </div>
 
-<div class="card">
-<h2>2. Emails to approve (2)</h2>
+<div class="card" id="emails">
+<div class="card-h"><h2>2. Emails to approve <span class="badge">2</span></h2></div>
 <p class="small muted">Lily approves every email. Nothing is sent without that. You can edit the text; it is checked again when you approve. The footer (sender, postal address, opt-out line) is added at send time.</p>
 
-<div style="border-top:1px solid #dfe3e8;padding:12px 0">
-  <div class="row"><span><b>To Jamie Brook</b>, Controller at <a href="accounts-8.html">Liberty Concrete Partners</a> · <span class="small muted">jamie.brook@liberty-concrete-partners.example</span></span>
-  <span class="pill ok">check: pass</span></div>
+<div style="border-top:1px solid var(--line-2);padding:14px 0">
+  <div class="spread"><span><b>To Jamie Brook</b>, Controller at <a href="accounts-8.html">Liberty Concrete Partners</a> · <span class="small muted">jamie.brook@liberty-concrete-partners.example</span></span>
+  <span class="badge pos dot">check: pass</span></div>
   
   <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/drafts/9/decide">
     <label>Subject</label><input name="subject" value="The open finance role at Liberty Concrete Partners">
@@ -75,16 +100,16 @@ When finance can&#39;t hire its way to capacity, the close gets managed and the 
 A simple first step is the free Finance Function Impact Score (15-minute diagnostic): https://ffis.cfologic.com
 
 Would it be worth a 20-minute call to see if it fits?</textarea>
-    <p class="small muted">Written by mock (rule-based, no AI) · rule-based_v1</p>
-    <div class="row"><input name="note" placeholder="Note (optional)" style="width:320px">
-    <button name="decision" value="approved">Approve</button>
+    <p class="xs muted" style="margin-top:4px">Written by mock (rule-based, no AI) · rule-based_v1</p>
+    <div class="row"><input name="note" placeholder="Note (optional)" style="width:320px;max-width:100%">
+    <button name="decision" value="approved" class="pos">Approve</button>
     <button name="decision" value="rejected" class="bad">Reject</button></div>
   </form>
 </div>
 
-<div style="border-top:1px solid #dfe3e8;padding:12px 0">
-  <div class="row"><span><b>To Quinn Ingram</b>, VP Finance at <a href="accounts-9.html">Pioneer Climate Systems</a> · <span class="small muted">quinn.ingram@pioneer-climate-systems.example</span></span>
-  <span class="pill ok">check: pass</span></div>
+<div style="border-top:1px solid var(--line-2);padding:14px 0">
+  <div class="spread"><span><b>To Quinn Ingram</b>, VP Finance at <a href="accounts-9.html">Pioneer Climate Systems</a> · <span class="small muted">quinn.ingram@pioneer-climate-systems.example</span></span>
+  <span class="badge pos dot">check: pass</span></div>
   
   <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/drafts/11/decide">
     <label>Subject</label><input name="subject" value="The open finance role at Pioneer Climate Systems">
@@ -97,25 +122,28 @@ When finance can&#39;t hire its way to capacity, the close gets managed and the 
 A simple first step is the free Finance Function Impact Score (15-minute diagnostic): https://ffis.cfologic.com
 
 Would it be worth a 20-minute call to see if it fits?</textarea>
-    <p class="small muted">Written by mock (rule-based, no AI) · rule-based_v1</p>
-    <div class="row"><input name="note" placeholder="Note (optional)" style="width:320px">
-    <button name="decision" value="approved">Approve</button>
+    <p class="xs muted" style="margin-top:4px">Written by mock (rule-based, no AI) · rule-based_v1</p>
+    <div class="row"><input name="note" placeholder="Note (optional)" style="width:320px;max-width:100%">
+    <button name="decision" value="approved" class="pos">Approve</button>
     <button name="decision" value="rejected" class="bad">Reject</button></div>
   </form>
 </div>
 
 </div>
 
-<div class="card" id="content">
-<h2>3. Content waiting for Prasad (3)</h2>
-<p class="small muted">Newsletter issues, landing pages and case studies are used only after Prasad (or Kalpesh) approves them.</p>
-<table><tr><th>Type</th><th>Title</th><th>Check</th><th></th></tr>
-<tr><td>Newsletter</td><td>Finance notes for owners and CFOs: December 2026</td><td><span class="pill ok">pass</span></td><td><a class="btn" href="newsletter-2.html">Review</a></td></tr>
-<tr><td>Landing page</td><td>HVAC owners roundtable invite (sample)</td><td><span class="pill ok">pass</span></td><td><a class="btn" href="landing-pages-2.html">Review</a></td></tr>
-<tr><td>Case study</td><td>An HVAC company moves to NetSuite without losing a month</td><td><span class="pill ok">pass</span></td><td><a class="btn" href="#">Review</a></td></tr>
+<div class="card flush" id="content">
+<div class="card-h"><h2>3. Content waiting for Prasad <span class="badge">3</span></h2></div>
+<p class="small muted" style="padding:0 24px">Newsletter issues, landing pages and case studies are used only after Prasad (or Kalpesh) approves them.</p>
+<div class="tablewrap"><table><thead><tr><th>Type</th><th>Title</th><th>Check</th><th></th></tr></thead><tbody>
+<tr><td><span class="badge brand">Newsletter</span></td><td>Finance notes for owners and CFOs: December 2026</td><td><span class="badge pos dot">pass</span></td><td class="n"><a class="btn sm ghost" href="newsletter-2.html">Review</a></td></tr>
+<tr><td><span class="badge brand">Landing page</span></td><td>HVAC owners roundtable invite (sample)</td><td><span class="badge pos dot">pass</span></td><td class="n"><a class="btn sm ghost" href="landing-pages-2.html">Review</a></td></tr>
+<tr><td><span class="badge brand">Case study</span></td><td>An HVAC company moves to NetSuite without losing a month</td><td><span class="badge pos dot">pass</span></td><td class="n"><a class="btn sm ghost" href="#">Review</a></td></tr>
 
-</table>
+</tbody></table></div>
 </div>
 
-</main>
+    </main>
+  </div>
+</div>
+<script src="app.js" defer></script>
 </body></html>

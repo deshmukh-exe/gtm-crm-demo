@@ -3,46 +3,60 @@
 <title>Construction CFOs: finance capacity (sample) · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
 <body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
 
-<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
-
-<header>
-  <span class="brand">CFOLogic GTM CRM</span>
-  
-  <nav>
-    <a href="index.html" class="">Dashboard</a>
-    <a href="calls.html" class="">Call list</a>
-    <a href="approvals.html" class="">Approvals</a>
-    <a href="pipeline.html" class="">Pipeline</a>
-    <a href="accounts.html" class="">Companies</a>
-    <a href="activity.html" class="">Activity</a>
-    <span class="navsep">|</span>
-    <a href="newsletter.html" class="">Newsletter</a>
-    <a href="communities.html" class="">Communities</a>
-    <a href="landing-pages.html" class="on">Landing pages</a>
-    <a href="case-studies.html" class="">Case studies</a>
-    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
-    <a href="settings.html" class="">Settings</a>
-  </nav>
-  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
-    <span>Kalpesh <span class="pill">Admin</span></span>
-    <button class="ghost small-btn">Log out</button>
-  </form>
-</header>
-<main>
 
 
+<div class="shell">
+  <aside class="side" aria-label="Main navigation">
+    <div class="brand"><span class="mark">C</span><span>CFOLogic GTM<small>Pipeline CRM</small></span></div>
+    <div class="navgroup">Work</div>
+    <a class="nav" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span>Dashboard</span></a>
+    <a class="nav" href="calls.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span>Call list</span><span class="count" title="4 waiting">4</span></a>
+    <a class="nav" href="approvals.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span>Approvals</span><span class="count" title="6 waiting">6</span></a>
+    <a class="nav" href="pipeline.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="11" rx="1"/><rect x="17" y="4" width="4" height="7" rx="1"/></svg><span>Pipeline</span></a>
+    <a class="nav" href="accounts.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg><span>Companies</span></a>
+    <a class="nav" href="activity.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Activity</span></a>
+    <div class="navgroup">Nurture</div>
+    <a class="nav" href="newsletter.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Newsletter</span></a>
+    <a class="nav" href="communities.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15 14a5 5 0 016 6"/></svg><span>Communities</span></a>
+    <a class="nav on" href="landing-pages.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg><span>Landing pages</span></a>
+    <a class="nav" href="case-studies.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><span>Case studies</span></a>
+    <div class="navgroup">Admin</div>
+    <a class="nav" href="engine.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span>Engine</span></a>
+    <a class="nav" href="settings.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><span>Settings</span></a>
+    <div class="me">
+      <span class="avatar" aria-hidden="true">K</span>
+      <span>Kalpesh<br><span class="xs muted">Admin</span></span>
+      <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" data-no-busy><button class="ghost sm" title="Log out">Log out</button></form>
+    </div>
+  </aside>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="mainwrap">
+    <div class="topbar">
+      <button class="ghost sm" type="button" data-nav-toggle aria-label="Open menu">☰ Menu</button>
+      <span class="strong">CFOLogic GTM</span>
+      <span class="avatar" style="margin-left:auto" title="Kalpesh">K</span>
+    </div>
+    
+    <div class="banner"><b>Test mode (dry run).</b> Nothing leaves this system: emails go to the Outbox and the newsletter is export-only. Records marked <span class="badge sample">sample</span> are made up for the demo.</div>
+    
+    <main>
+    
+    
+    
 
-<p class="small"><a href="landing-pages.html">Landing pages</a></p>
-<h1>Construction CFOs: finance capacity (sample) <span class="pill ok">published</span> <span class="pill warn">sample</span></h1>
+<div class="ph"><div><div class="crumb"><a href="landing-pages.html">Landing pages</a> /</div><h1>Construction CFOs: finance capacity (sample) 
+<span class="badge dot pos">published</span> <span class="badge sample" title="Made-up demo record">sample</span></h1>
+<div class="sub">/p/construction-finance-capacity · 65 views</div></div></div>
 
 <div class="two">
 <div class="card">
+<div class="card-h"><h2>Page content</h2></div>
 <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/landing-pages/1">
   <fieldset  style="border:0;padding:0;margin:0">
   <label>Title (internal)</label><input name="title" value="Construction CFOs: finance capacity (sample)" required>
   <label>Web address: /p/...</label><input name="slug" value="construction-finance-capacity" required placeholder="construction-finance-capacity">
-  <div class="row"><div style="flex:1"><label>Segment</label><select name="segment_id"><option value="S2" selected>CFO Success Partners</option><option value="S1" >CEO Navigator</option></select></div>
-  <div style="flex:1"><label>Written for</label><select name="awareness_stage"><option >Unaware</option><option >Problem Aware</option><option selected>Solution Aware</option><option >Product Aware</option><option >Most Aware</option></select></div></div>
+  <div class="formgrid"><div><label>Segment</label><select name="segment_id"><option value="S2" selected>CFO Success Partners</option><option value="S1" >CEO Navigator</option></select></div>
+  <div><label>Written for</label><select name="awareness_stage"><option >Unaware</option><option >Problem Aware</option><option selected>Solution Aware</option><option >Product Aware</option><option >Most Aware</option></select></div></div>
   <label>Headline</label><input name="headline" value="Your controller job has been open for months. The close can&#39;t wait." required>
   <label>Body (plain text; a blank line starts a new paragraph; lines starting with "- " become bullets)</label><textarea name="body" rows="12" required>Construction finance teams are stretched: job costing, WIP schedules, lender reports and a close that keeps slipping while a key role sits open.
 
@@ -51,9 +65,9 @@ CFOLogic Success Partners is a retained team that works alongside your CFO and o
 - A named lead who knows construction finance
 - A team that takes the close checklist and reporting off your plate
 - Start with a short paid pilot on one initiative</textarea>
-  <div class="row"><div style="flex:1"><label>Button text</label><input name="cta_label" value="Book a 20-minute call" required></div>
-  <div style="flex:1"><label>The form records it as</label><select name="cta_kind"><option value="demo_request" selected>Asked for a call or demo</option><option value="referral" >Referred by a client or partner</option><option value="trial" >Started a Navigator trial or Health Check</option><option value="diagnostic" >Completed a free diagnostic (FFIS / FIQ / FinQ)</option><option value="content_download" >Downloaded a guide or case study from a landing page</option><option value="replied_later" >Replied or said not now but open later</option><option value="community_event" >Attended a community roundtable or event</option><option value="newsletter_signup" >Subscribed to the newsletter</option></select></div></div>
-  <br><button>Save as draft</button>
+  <div class="formgrid"><div><label>Button text</label><input name="cta_label" value="Book a 20-minute call" required></div>
+  <div><label>The form records it as</label><select name="cta_kind"><option value="demo_request" selected>Asked for a call or demo</option><option value="referral" >Referred by a client or partner</option><option value="trial" >Started a Navigator trial or Health Check</option><option value="diagnostic" >Completed a free diagnostic (FFIS / FIQ / FinQ)</option><option value="content_download" >Downloaded a guide or case study from a landing page</option><option value="replied_later" >Replied or said not now but open later</option><option value="community_event" >Attended a community roundtable or event</option><option value="newsletter_signup" >Subscribed to the newsletter</option></select></div></div>
+  <div class="row" style="margin-top:14px"><button>Save as draft</button></div>
   </fieldset>
 </form>
 </div>
@@ -61,7 +75,7 @@ CFOLogic Success Partners is a retained team that works alongside your CFO and o
   <h2>Approval</h2>
   
     <p class="small">Live at <a href="p-construction-finance-capacity.html" target="_blank">/p/construction-finance-capacity</a> · 65 views.</p>
-      <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/landing-pages/1/status"><button name="status" value="draft" class="bad">Take offline</button></form>
+      <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/landing-pages/1/status"><button name="status" value="draft" class="bad" data-confirm="Take this page offline? The public address stops working until it is published again.">Take offline</button></form>
     
     <h3>Preview</h3><div class="preview"><h2>Your controller job has been open for months. The close can&#39;t wait.</h2><p class="small">Construction finance teams are stretched: job costing, WIP schedules, lender reports and a close that keeps slipping while a key role sits open.</p><p class="small">CFOLogic Success Partners is a retained team that works alongside your CFO and owns delivery of two or three priority initiatives.</p><p class="small">- A named lead who knows construction finance
 - A team that takes the close checklist and reporting off your plate
@@ -70,5 +84,8 @@ CFOLogic Success Partners is a retained team that works alongside your CFO and o
 </div>
 </div>
 
-</main>
+    </main>
+  </div>
+</div>
+<script src="app.js" defer></script>
 </body></html>

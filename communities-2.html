@@ -3,60 +3,75 @@
 <title>HVAC and Home Services Owners Group (sample) · CFOLogic</title><link rel="stylesheet" href="style.css"></head>
 <body><div class="banner" style="background:#e4eefa;border-color:#b6cdec"><b>Click-through demo of the CFOLogic GTM CRM.</b> All data is made up. Read-only: buttons and forms are switched off. Shown as the admin; the real CRM has logins for the admin, the caller and the reviewer.</div>
 
-<div class="banner"><b>TEST MODE (dry run).</b> Nothing leaves this system: emails go to the Outbox, the newsletter is export-only. Records marked <span class="pill warn">sample</span> are made up for the demo.</div>
-
-<header>
-  <span class="brand">CFOLogic GTM CRM</span>
-  
-  <nav>
-    <a href="index.html" class="">Dashboard</a>
-    <a href="calls.html" class="">Call list</a>
-    <a href="approvals.html" class="">Approvals</a>
-    <a href="pipeline.html" class="">Pipeline</a>
-    <a href="accounts.html" class="">Companies</a>
-    <a href="activity.html" class="">Activity</a>
-    <span class="navsep">|</span>
-    <a href="newsletter.html" class="">Newsletter</a>
-    <a href="communities.html" class="on">Communities</a>
-    <a href="landing-pages.html" class="">Landing pages</a>
-    <a href="case-studies.html" class="">Case studies</a>
-    <span class="navsep">|</span><a href="engine.html" class="">Engine</a>
-    <a href="settings.html" class="">Settings</a>
-  </nav>
-  <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" class="who">
-    <span>Kalpesh <span class="pill">Admin</span></span>
-    <button class="ghost small-btn">Log out</button>
-  </form>
-</header>
-<main>
 
 
+<div class="shell">
+  <aside class="side" aria-label="Main navigation">
+    <div class="brand"><span class="mark">C</span><span>CFOLogic GTM<small>Pipeline CRM</small></span></div>
+    <div class="navgroup">Work</div>
+    <a class="nav" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><span>Dashboard</span></a>
+    <a class="nav" href="calls.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span>Call list</span><span class="count" title="4 waiting">4</span></a>
+    <a class="nav" href="approvals.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span>Approvals</span><span class="count" title="6 waiting">6</span></a>
+    <a class="nav" href="pipeline.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="11" rx="1"/><rect x="17" y="4" width="4" height="7" rx="1"/></svg><span>Pipeline</span></a>
+    <a class="nav" href="accounts.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg><span>Companies</span></a>
+    <a class="nav" href="activity.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Activity</span></a>
+    <div class="navgroup">Nurture</div>
+    <a class="nav" href="newsletter.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Newsletter</span></a>
+    <a class="nav on" href="communities.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15 14a5 5 0 016 6"/></svg><span>Communities</span></a>
+    <a class="nav" href="landing-pages.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/></svg><span>Landing pages</span></a>
+    <a class="nav" href="case-studies.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><span>Case studies</span></a>
+    <div class="navgroup">Admin</div>
+    <a class="nav" href="engine.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span>Engine</span></a>
+    <a class="nav" href="settings.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><span>Settings</span></a>
+    <div class="me">
+      <span class="avatar" aria-hidden="true">K</span>
+      <span>Kalpesh<br><span class="xs muted">Admin</span></span>
+      <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/logout" data-no-busy><button class="ghost sm" title="Log out">Log out</button></form>
+    </div>
+  </aside>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="mainwrap">
+    <div class="topbar">
+      <button class="ghost sm" type="button" data-nav-toggle aria-label="Open menu">☰ Menu</button>
+      <span class="strong">CFOLogic GTM</span>
+      <span class="avatar" style="margin-left:auto" title="Kalpesh">K</span>
+    </div>
+    
+    <div class="banner"><b>Test mode (dry run).</b> Nothing leaves this system: emails go to the Outbox and the newsletter is export-only. Records marked <span class="badge sample">sample</span> are made up for the demo.</div>
+    
+    <main>
+    
+    
+    
 
-<p class="small"><a href="communities.html">Communities</a></p>
-<h1>HVAC and Home Services Owners Group (sample) <span class="pill warn">planned</span> <span class="pill warn">sample</span></h1>
-<p class="muted">Our owners-only group · HVAC, home services · platform not chosen yet · Planned for Q1: owners of HVAC and home services firms.</p>
+<div class="ph"><div><div class="crumb"><a href="communities.html">Communities</a> /</div><h1>HVAC and Home Services Owners Group (sample) 
+<span class="badge dot warn">planned</span> <span class="badge sample" title="Made-up demo record">sample</span></h1>
+<div class="sub">Our owners-only group · HVAC, home services · platform not chosen yet · Planned for Q1: owners of HVAC and home services firms.</div></div></div>
 <div class="two">
-<div class="card"><h2>Members (2)</h2>
-<table><tr><th>Person</th><th>Company</th><th>Lane</th><th>Joined</th></tr>
-<tr><td>Reese Pemberton<br><span class="small muted">CFO</span></td><td><a href="accounts-10.html">Coastal Home Comfort</a></td><td class="small">Outbound</td><td class="small">32 days ago</td></tr>
-<tr><td>Harper Underhill<br><span class="small muted">VP Finance</span></td><td><a href="accounts-21.html">Lakeshore Heating &amp; Air</a></td><td class="small">Nurture</td><td class="small">44 days ago</td></tr>
-</table>
+<div class="card"><div class="card-h"><h2>Members <span class="badge">2</span></h2></div>
+<div class="tablewrap"><table class="compact plain"><thead><tr><th>Person</th><th>Company</th><th>Lane</th><th>Joined</th></tr></thead><tbody>
+<tr><td>Reese Pemberton<br><span class="small muted">CFO</span></td><td><a href="accounts-10.html">Coastal Home Comfort</a></td><td><span class="badge dot lane-out">Outbound</span></td><td class="small">32 days ago</td></tr>
+<tr><td>Harper Underhill<br><span class="small muted">VP Finance</span></td><td><a href="accounts-21.html">Lakeshore Heating &amp; Air</a></td><td><span class="badge dot lane-nur">Nurture</span></td><td class="small">44 days ago</td></tr>
+</tbody></table></div>
 <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/communities/2/members" class="row" style="margin-top:10px">
-<select name="contact_id" style="width:320px"><option value="13">Hayden Marlow, Bayside Restoration Group</option><option value="18">Cameron Yardley, Blue Hill Electrical</option><option value="4">Casey Vance, Brightwater Plumbing &amp; Heating</option><option value="15">Emerson Calder, Cedar Ridge Home Services</option><option value="17">Blake Quill, Clearview Insulation</option><option value="24">Sage Rowley, Corner Shop Handyman</option><option value="3">Jordan Oakes, Granite State Electric</option><option value="22">Kendall Dunmore, Greenway Landscape Builders</option><option value="2">Morgan Hollis, Harborline Builders</option><option value="23">Logan Kellner, Hilltop Masonry</option><option value="6">Avery Lindqvist, Hudson Valley Site Works</option><option value="12">Skyler Fairbanks, Ironwood Framing</option><option value="1">Dana Alder, Keystone Mechanical Group</option><option value="8">Jamie Brook, Liberty Concrete Partners</option><option value="16">Finley Jessup, Metro Glass &amp; Glazing</option><option value="14">Parker Tremont, Northfield Paving</option><option value="19">Drew Garrow, Old Mill Carpentry</option><option value="9">Quinn Ingram, Pioneer Climate Systems</option><option value="11">Rowan Whitcomb, Riverbend Contractors</option><option value="20">Elliot Norcross, Sterling Fire Protection</option><option value="7">Taylor Sutter, Summit Roofing Co.</option><option value="5">Riley Ellery, Tri-County HVAC Services</option></select>
+<select name="contact_id" style="width:320px;max-width:100%" aria-label="Person"><option value="13">Hayden Marlow, Bayside Restoration Group</option><option value="18">Cameron Yardley, Blue Hill Electrical</option><option value="4">Casey Vance, Brightwater Plumbing &amp; Heating</option><option value="15">Emerson Calder, Cedar Ridge Home Services</option><option value="17">Blake Quill, Clearview Insulation</option><option value="24">Sage Rowley, Corner Shop Handyman</option><option value="3">Jordan Oakes, Granite State Electric</option><option value="22">Kendall Dunmore, Greenway Landscape Builders</option><option value="2">Morgan Hollis, Harborline Builders</option><option value="23">Logan Kellner, Hilltop Masonry</option><option value="6">Avery Lindqvist, Hudson Valley Site Works</option><option value="12">Skyler Fairbanks, Ironwood Framing</option><option value="1">Dana Alder, Keystone Mechanical Group</option><option value="8">Jamie Brook, Liberty Concrete Partners</option><option value="16">Finley Jessup, Metro Glass &amp; Glazing</option><option value="14">Parker Tremont, Northfield Paving</option><option value="19">Drew Garrow, Old Mill Carpentry</option><option value="9">Quinn Ingram, Pioneer Climate Systems</option><option value="11">Rowan Whitcomb, Riverbend Contractors</option><option value="20">Elliot Norcross, Sterling Fire Protection</option><option value="7">Taylor Sutter, Summit Roofing Co.</option><option value="5">Riley Ellery, Tri-County HVAC Services</option></select>
 <button class="ghost">Add member</button></form>
 </div>
-<div class="card"><h2>Events</h2>
-<p class="muted small">No events yet.</p>
+<div class="card"><div class="card-h"><h2>Events <span class="badge">0</span></h2></div>
+<ul class="feed"><li style="display:block"><div class="empty"><b>No events yet</b></div></li></ul>
 <details><summary class="small">Log an event</summary>
 <form onsubmit="alert('Demo copy: buttons are switched off.');return false;" method="post" action="/communities/2/events">
 <label>Title</label><input name="title" required placeholder="Roundtable: closing the month faster">
 <label>Date</label><input type="date" name="date" required>
 <label>Who attended (each gets +20 intent on their company)</label>
 <label class="check"><input type="checkbox" name="attended" value="10"> Reese Pemberton, Coastal Home Comfort</label><label class="check"><input type="checkbox" name="attended" value="21"> Harper Underhill, Lakeshore Heating &amp; Air</label>
-<label>Notes</label><input name="notes"><br><br><button class="ghost">Log event</button>
+<label>Notes</label><input name="notes"><div class="row" style="margin-top:12px"><button class="ghost">Log event</button></div>
 </form></details>
 </div>
 </div>
 
-</main>
+    </main>
+  </div>
+</div>
+<script src="app.js" defer></script>
 </body></html>
